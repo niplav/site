@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-08-31, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-01, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
@@ -613,6 +613,8 @@ namely what the working of [The Great Web of
 Causality](https://www.lesswrong.com/rationality/entangled-truths-contagious-lies)
 are, which actions steer the world in which directions, to which degree, how and how much
 a Purpose can be achieved.
+
+<!--TODO: maybe this is the issue in Alice's & Bob's assignment? Not that it wasn't Purposeful, but that it just… wasn't hard enough???-->
 
 ### Peak ~~Oil~~ Purpose
 
