@@ -14,18 +14,20 @@ brierscore(o, p)=mean((p.-o).^2)
 
 logit(p)=log(p/(1-p))
 
-# Fisher-Rao coordinate on the Bernoulli family, φ=2·asin(√p) ∈ [0,π].
+# Which coordinate? The one induced by the scoring rule.
 #
-# The Fisher information of a Bernoulli is 1/(p(1-p)), so the line
-# element is ds²=dp²/(p(1-p))=dφ². Confusing p with a neighbour at
-# distance Δφ therefore costs ~Δφ²/2 nats of expected log-score
-# (=KL to second order), *the same everywhere on [0,1]*.
+# A proper scoring rule has a convex generalised entropy G, and the
+# expected loss from confusing p with p+Δp is the Bregman divergence
+# ≈G''(p)·Δp²/2. So the coordinate in which a confusion of fixed size
+# costs the same everywhere on [0,1] is ∫√G''(p) dp (Dawid 2007):
+#	Brier	G''=const.	→ p itself
+#	log	G''=1/(p(1-p))	→ φ=2·asin(√p) ∈ [0,π], Fisher-Rao
+# Log-odds matches no common scoring rule: under log-score a confusion
+# of Δx costs ~p(1-p)·Δx²/2, vanishing in the tails, so a log-odds
+# sweep under-penalises sloppy extreme forecasts. Log-odds is the
+# right coordinate for *updating* (Bayes=addition), not for perturbing.
 #
-# Log-odds lacks this property: there the same confusion costs
-# ~p(1-p)·Δx²/2, maximal at p=1/2 and vanishing in the tails, so a
-# log-odds noise sweep under-penalises sloppy extreme forecasts.
-# Log-odds is the right coordinate for *updating* (Bayes=addition),
-# not for *perturbing*.
+# Everything below scores with Brier, hence space=:prob by default.
 fisher(p)=2*asin(sqrt(clamp(p, 0, 1)))
 unfisher(φ)=sin(clamp(φ, 0, π)/2)^2
 
@@ -140,7 +142,7 @@ end
 # (which also avoids clamping noised values into artificial ties at
 # the boundary). The coordinate's only job is to say which forecasts
 # count as "close".
-function noised_xval_bs(f, y, σ; space=:fisher, reps=20, k=5, rng=Random.default_rng())
+function noised_xval_bs(f, y, σ; space=:prob, reps=20, k=5, rng=Random.default_rng())
 	u=to_coord(f, space)
 	mean(1:reps) do _
 		xval_bs(u.+σ.*randn(rng, length(u)), y; k=k, rng=rng)
@@ -154,7 +156,7 @@ end
 #
 # Default tol: an upper bound on 1 SE of the Brier score (per-item
 # squared errors lie in [0,1], so by Bhatia–Davis Var≤b(1-b)).
-function sigma_star(f, y; space=:fisher, tol=nothing, σs=exp10.(-2.5:0.125:0.5),
+function sigma_star(f, y; space=:prob, tol=nothing, σs=exp10.(-2.5:0.125:0.5),
 		reps=20, k=5, rng=Random.default_rng())
 	base=xval_bs(f, y; k=k, rng=rng)
 	tol===nothing && (tol=sqrt(base*(1-base)/length(f)))
@@ -174,7 +176,7 @@ end
 
 # δ: median gap between adjacent distinct reported values, in the same
 # coordinate as σ*. Median rather than minimum, for robustness.
-function report_scale(f; space=:fisher)
+function report_scale(f; space=:prob)
 	u=sort(unique(round.(to_coord(f, space), digits=9)))
 	length(u)<2 && return Inf
 	return median(diff(u))
@@ -196,7 +198,7 @@ end
 # second forecaster, a later revision. A negative log2(σ*/δ) just means
 # "reports coarsely, tolerates lots of noise", which is what a
 # calibrated low-resolution forecaster looks like.
-function overprecision(f, y; space=:fisher, k=5, reps=20, rng=Random.default_rng())
+function overprecision(f, y; space=:prob, k=5, reps=20, rng=Random.default_rng())
 	σ, base, curve=sigma_star(f, y; space=space, k=k, reps=reps, rng=rng)
 	δ=report_scale(f; space=space)
 	lv=iso_levels(f, y)

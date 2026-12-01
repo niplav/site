@@ -133,10 +133,35 @@ with the activity. Craft, in my mind, is associated with the image of
 a highly skilled blacksmith or weaver whose body and mind have been changed
 by decades of engaging in their profession, who have intricate and embodied
 understandings of the materials and tool of their craft, and whose eyes and hands
-and feet are intuitively involved in the activity. I feel myself reaching for
+and feet are intuitively involved in the activity[^mastery]. I feel myself reaching for
 [Heideggerian](https://en.wikipedia.org/wiki/Martin_Heidegger) terms such
 as "Zuhandenheit" and "In-der-Welt-sein" to describe a human engaged in
 a craft, though I'm not sure they're fully applicable here.
+
+[^mastery]: Craft can end in Mastery.
+
+    > Very few will aspire to real mastery themselves. Very few will take the
+    time to learn even the basics of meditation theory. Even fewer will go on
+    retreats. Of those that do, only a handful will get their concentration
+    strong enough to attain to basic jhanas or ñanas. Of these, only a
+    couple will be able to cross the A&P, handle and investigate the Dark
+    Night, attain Equanimity, and get stream entry. Of those who attain
+    stream entry, a reasonable number will progress to the middle paths,
+    but not many will attain arahantship. Call me cynical, but this was true
+    in the Buddha's time and it remains true today.
+
+    *— [Daniel Ingram](https://www.integrateddaniel.info/), [“Mastering the Core Teachings of the Buddha”](   ://www.mctb.org/) p. 733, 2018*
+
+    > Improving your game is really really hard. It may be the hardest thing
+    you ever attempt. I'd estimate only 20% of men are even capable of
+    processing the basic concepts to reach an understanding of Game. Of
+    those men who theoretically "get" the idea of Game, probably only 20%
+    of them will do enough in-field work to become better with women. Of that
+    tiny sample, probably only 10% will actually become Good With Women. This
+    means that only 1 out of 250 men will even reach the intermediate level of
+    Game. Even those odds likely overstate the number of Players in the world.
+
+    *— [Nick Krauser](https://krauserpua.com/), [“Daygame Mastery”](https://www.goodreads.com/book/show/31021519-daygame-mastery) p. 432, 2014*
 
 Instead of further defining "craft", I'll instead satellite it
 [extensionally](https://www.lesswrong.com/rationality/extensions-and-intensions),
@@ -202,7 +227,7 @@ dagger](https://en.wikipedia.org/wiki/Hindsgavl_Dagger) is an example of
 such an object, forged of deep craftsperson ability, weeks or *months*
 of careful pressure, a slow and methodical chipping away where any wrong
 pressure breaks the damn substrate, to have start again. A Platonic
-dagger flaked out of a volcanoes cooled blood.
+dagger flaked out of a volcano's cooled blood.
 
 ![](./img/golden/hindsgavl_daggers.jpg)
 
@@ -210,7 +235,7 @@ dagger flaked out of a volcanoes cooled blood.
 they're not a simple geometric shape (a blade), but delicate statues? Is
 the [Nike of Samothrace](https://en.wikipedia.org/wiki/Nike_of_Samothrace)
 not infinitely more impressive than the Hindsgavl daggers? And is this not
-an argument against your case, since we have skulptors *today* who can make
+an argument against your case, since we have sculptors *today* who can make
 status that are as impressive as the Nike?"
 
 Thank you, hypothetical interlocutor! I do find marble statues to
@@ -220,15 +245,15 @@ knapped flint.
 This stems from two roots, namely:
 
 1. Flintstone and obsidian are even less forgiving materials than marble; the former splinter & shatter more easily, and techniques like polishing don't apply well when trying to create a blade (as opposed to a surface on the marble).
-2. To my knowledge, almost all of the impressive marble statues we know were produced by first making clay of wax models, iterating on the form, and then copying the model with a [pointing machine](https://en.wikipedia.org/wiki/Pointing_machine). Especially modern skulptors almost never create statues by [direct carving](https://en.wikipedia.org/wiki/Direct_carving), or when they do the resulting statue is far less sophisticated.
+2. To my knowledge, almost all of the impressive marble statues we know were produced by first making clay of wax models, iterating on the form, and then copying the model with a [pointing machine](https://en.wikipedia.org/wiki/Pointing_machine). Especially modern sculptors almost never create statues by [direct carving](https://en.wikipedia.org/wiki/Direct_carving), or when they do the resulting statue is far less sophisticated.
 
-Arguably, creating stone skulptures is still a respectable craft (though
-slightly impressive when done with a pointing machine, and direct carving
-a full complicated statue is afaik dead as a craft).
+Arguably, creating stone sculptures is still a respectable craft (though
+slightly less impressive when done with a pointing machine, and direct
+carving a full complicated statue is afaik dead as a craft).
 
-Knapping reached its roccoco height in the [eccentric
-flints](https://en.wikipedia.org/wiki/Eccentric_flint)
-created by Maya maestri, possibly spurred on by the [relative lack of
+Knapping reached its rococo height in the [eccentric
+flints](https://en.wikipedia.org/wiki/Eccentric_flint) created
+by Maya maestri, possibly spurred on by the [relative lack of
 metallurgy](https://en.wikipedia.org/wiki/Mesoamerican_chronology#Postclassical_period)
 in pre-Columbian meso-America. I do not find these beautiful, per
 se; my aesthetic is one of simplicity: please give me the stark
@@ -352,14 +377,18 @@ you really had to be there.
 *— [John Loeber](https://nitter.poast.org/johnloeber), [Tweet](https://nitter.poast.org/johnloeber/status/2029335095077945565), 2026*
 
 I was recently rewatching [Silicon
-Valley](https://en.wikipedia.org/wiki/Silicon_Valley_(series)),
-and was surprised by the *pride* that Richard & Dinesh & Gilfoyle
-put on their technical ability in software engineering and systems
-architecture, in algorithm design and reliability engineering. That
-had been my aspirational pride, too, after reading [Eric S. Raymond's
-FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html) as a 14-year old,
-and decided I wanted to become a great hacker, in the [hacker culture
-sense](https://en.wikipedia.org/wiki/Hacker_Culture).
+Valley](https://en.wikipedia.org/wiki/Silicon_Valley_(series)), and was
+surprised by the *pride* that Richard & Dinesh & Gilfoyle<!--TODO:
+links--> put on their technical ability in software engineering
+and systems architecture, in algorithm design and reliability
+engineering. That had been my aspirational pride, too, after reading
+[Eric S. Raymond's FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html)
+as a 14-year old, and decided I wanted to become a great hacker, in the
+[hacker culture sense](https://en.wikipedia.org/wiki/Hacker_Culture).
+
+[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duffs device](https://en.wikipedia.org/wiki/Duff's_device). Maxwell's equations of software<!--TODO: find wayback link-->. [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
+
+[^joke]: Let's ignore, for a moment, that the essay is probably sarkastic.
 
 I think I'd forgotten this part of my psyche, swept by
 the Gezeiten[^tides] of AI progress around me, silently
@@ -380,12 +409,13 @@ gave it a simple task of setting up an oneline form, and sent Sonnet
 grinding away. We watched Claude work (surprisingly slowly, compared
 to Claude Code!) away on it while we were cuddling.<!--TODO: that meme
 where the couple is cuddling and watching something from the bed?-->
-It felt… irreal. Watching something important sublimate in the middle of its existence.
+It felt… irreal. Watching something important [sublimate](https://en.wikipedia.org/wiki/Sublimation) in the middle
+of its existence.
 
 The weaver in front of the industrial loom, the medieval blacksmith
 before the factory with a blast furnace.
 
-[^tides]: Alright, this word choice I'll explain a bit. "Gezeiten" means "tides" in German, but "Zeiten" is *also* translateable as "times", and the "Ge-" prefix indicates something that is occurring/being done. So the best translation her would be "tidal times-ings", but even that's not perfect. Forgive my attempts at load-bearing multilingual puns.
+[^tides]: Alright, this word choice I'll explain a bit. "Gezeiten" means "tides" in German, but "Zeiten" is *also* translateable as "times", and the "Ge-" prefix indicates a collection of things the [Proto-Germanic](https://en.wikipedia.org/wiki/Proto-Germanic_language) [*ga-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ga-), originally means "together, with". So the best translation her would be "tidal times", but even that's not perfect. "tide" comes from ["tīd"](https://en.wiktionary.org/wiki/tid), cognate with German "Zeit". Forgive my attempts at load-bearing multilingual puns.
 
 >  Importantly, the main thing on my mind here is not really about
 programming, it’s the nature of seeing something change and totally
@@ -403,15 +433,24 @@ and |disempowerent⟩+|Deep Utopia⟩, then we will lose all basis of craft.
 
 *A new star is rising on the firmament*
 
-This type of loss is not new, per se. I've named two crafts that
-have ~completely disappeared, and there are many others (reciting the
-Iliad or the Vedas from memory<!--TODO: link-->, marine navigation by
-stars, blacksmithing…) The loss of craft is one of the [diseases of the
+This type of loss is not new, per se. I've named two crafts
+that have ~completely disappeared, and there are many others
+([reciting](https://www.tiktok.com/@simmiasofthebes/video/7108268593418079493?lang=en)
+the full Iliad or the [Vedas](https://en.wikipedia.org/wiki/Vedas) [from
+memory](https://forum.artofmemory.com/t/vedic-systematic-organised-recitation-method/87516),
+[polynesian maritime
+navigation](https://en.wikipedia.org/wiki/Polynesian_navigation)
+by stars and birds and swells and clouds and
+[te lapa](https://en.wikipedia.org/wiki/Te_Lapa)
+and *magic*, blacksmithing, the daygamers of
+London…) The loss of craft is one of the [diseases of the
 soul](./notes.html#Forager_Society_is_a_Disease_of_the_Flesh_Industrial_Society_is_a_Disease_of_the_Soul)
 that the golden goose of civilization demands from us. But, so far,
 as far as I can tell, one wasn't expected to deal with more than one
 loss of craft in ones lifetime, not to speak of the *whole damn rug*
 being pulled away from under oneself.
+
+![](./img/golden/hokule_a.jpg)
 
 Every now and then reality jerks your craft away from what is necessary,
 see Short Kwi, the flintknappers, the Iliad-singers, the weavers and
@@ -439,7 +478,9 @@ senses his real conditions of life"
 Sie sitzen am Webstuhl und fletschen die Zähne:  
 Deutschland, wir weben dein Leichentuch,  
 Wir weben hinein den dreifachen Fluch -  
-Wir weben, wir weben!
+Wir weben, wir weben![^german]
+
+[^german]: In this whole text, I will not translate the German to English, as doing so would damage something fragile in the meaning I'm trying to get across. I recommend (but do not mandate) that you consult your favourite large language model to find you an adequate translation. (Footnote not in the original text, *obviously*.)
 
 Sometimes (okay, *almost always*) the attachment to a particular craft does
 not go quietly.
@@ -479,10 +520,10 @@ Wir weben, wir weben!
 
 Because this is me, and this is my essay, I shall illustrate this with
 a German poem. The context for this poem is that during the industrial
-revolution, the [silesian](https://en.wikipedia.org/wiki/Silesian)
+revolution, the [Silesian](https://en.wikipedia.org/wiki/Silesian)
 artisan weavers were being automated, and the poet [Heinrich
 Heine](https://en.wikipedia.org/wiki/Heinrich_Heine) wrote an fiery war
-cry in their name[^german].
+cry in their name.
 
 > Das Schiffchen fliegt, der Webstuhl kracht,  
 Wir weben emsig Tag und Nacht -  
@@ -498,11 +539,12 @@ doubling-down on the very thing that has no power anymore. Ihr webt,
 ihr webt, but what use does that have? The mechanical loom over there
 could be coping much harder than you, too.
 
-I've felt this cope (and seen it in others!), multiple times, seeing
-the LLMs flood a skill I have, and then coping "but they can't do X
-yet!!!"; visual artists[^yes] and software engineers and musicians<!--TODO:
-link Adam Neely video--> and mathematicians scream "no! not me! I won't
-be afflicted by the age of mechanical production!"
+I've felt this cope (and seen it in others!), multiple times,
+seeing the LLMs flood a skill I have, and then coping "but they
+can't do X yet!!!"; visual artists[^yes] and software engineers
+and [musicians](https://www.youtube.com/watch?v=U8dcFhF0Dlk) and
+mathematicians scream "no! not me! I won't be afflicted by the age of
+mechanical production! Not my beautiful theorems!"
 
 No. Stop. Let go. Feel into your cope, give yourself a hug, and then
 drop it. Nothing Human Makes It Out Of The Near Future. I'm Sorry. :-|
@@ -512,13 +554,65 @@ drop it. Nothing Human Makes It Out Of The Near Future. I'm Sorry. :-|
 Purpose
 --------
 
-The *other* concept I want to talk about is Purpose. Purpose is, plainly
-speaking, the type of intent that is behind actions that are aimed at
-getting something inherently valuable done.
+> I feel like this is a story as old as time. That there have been
+people who want to do things but what matters is the reason. And then
+there are people who want to do things and the only reason is to have
+done it. And… maybe you need a little bit of both to be a human. But
+time will tell.
+
+*—Michael Stevens, [“Mathematicians Are The Canary Down The Coal Mine”](https://www.youtube.com/watch?v=xuHOralyJao&t=1h3m26s), 2026*
+
+The *other* concept I want to talk about is Purpose.
+
+Purpose is, plainly speaking, is when you do something in order to have
+gotten out of it what can be gotten out of it. If there's a better way
+to get what the activity gets you, cool, *let's switch to that*. It's
+the type of intent that is behind actions that are aimed at getting
+something inherently valuable done.
+
+Purpose is [valuism](https://www.spencergreenberg.com/tag/valuism/).
+Purpose is the non-[terminalisation of instrumental
+sub-goals](https://blog.redwoodresearch.org/p/when-does-training-a-model-change),
+is non-[goal displacement](https://www.jstor.org/stable/2391532);
+Purpose is [founder
+mode](https://paulgraham.com/foundermode.html). Purpose is, in the
+[Carlsmith-interpretation](https://joecarlsmith.com/2024/03/21/on-green/)
+of the [Magic the Gathering
+color-wheel](https://mtg.fandom.com/wiki/Color), basically pitch black.
+
+Purpose can be many things. [Escaping the Permanent
+Underclass](https://www.newyorker.com/culture/infinite-scroll/will-ai-trap-you-in-the-permanent-underclass),
+for example, is Purpose[^confused]. Trying to prevent misaligned AI from
+killing everyone: Yep, Purpose. Same for trying to *build* such AI. Or
+trying to be the best [cyrenaic](https://en.wikipedia.org/wiki/Cyrenaics)
+that you can, in your life, and completely ignoring AI.<!--TODO: feels
+like there could be more examples here.-->
+
+[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated policeforce or military), then you are toast?
+
+There's also a lot of things that aren't Purpose. Craft, mostly, isn't
+purpose. Me writing this essay sure isn't — nothing hinges on me
+finishing/having finished it (thank God, otherwise I'd be in real trouble,
+having started *checks* almost 8 months ago). I hope it's at least an
+expression of high Craft. It's the best I can do, and the AIs can't do
+better.<!--TODO: continue, give frontier model a previous draft, ask it
+to finish, link here.-->
+
+<!--TODO: technically, Bostrom talks about something different when he says "Now is the golden age of purpose", he means that now is the last times when actions *need* to be done.-->
 
 ### Longer Levers
 
+And this period, these Gezeiten we find ourselves in now *supercharges*
+purpose. The Fine Machines, if I'm right, ε-slash into the third
+[imponderable](https://en.wikipedia.org/wiki/The_Imponderable_Questions),
+namely what the working of [The Great Web of
+Causality](https://www.lesswrong.com/rationality/entangled-truths-contagious-lies)
+are, which actions steer the world in which directions, to which degree, how and how much
+a Purpose can be achieved.
+
 ### Peak ~~Oil~~ Purpose
+
+<!--"origamically apotheosises", "thousand-headed beast of burden throws off its lazy rider", "Awkward moment between “not yet” and Singularity"-->
 
 The View of Utopia From Below
 -------------------------------
@@ -551,8 +645,6 @@ Glänzende Götterlüfte
 Rühren euch leicht,  
 Wie die Finger der Künstlerin  
 Heilige Saiten.
-
-[^german]: In this whole text, I will not translate the German to English, as doing so would damage something fragile in the meaning I'm trying to get across. I recommend (but do not mandate) that you consult your favourite large language model to find you an adequate translation.
 
 The Posthumans are cradled by a soft and ubiquitous
 [sysopmind](https://intelligence.org/files/CFAI.pdf#page=199), touched

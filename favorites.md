@@ -46,6 +46,7 @@ Text
 	* "Ehrfurcht"
 	* "Endspurt"
 	* "Bestellerprinzip"
+	* "Rückzugsort"
 
 <!--TODO: Aboriginals used the word "ooga" (staring eyes) for [australite](https://en.wikipedia.org/wiki/Australite) in ceremonies-->
 
