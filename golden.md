@@ -8,6 +8,8 @@
 Now Is The Golden Age Of Purpose
 =================================
 
+<!--TODO: coherent capitalization of "craft" & "purpose"??? How to?-->
+
 In this essay I want to engage and grapple with some questions around the
 interplay of **craft** and **purpose**, in a time when it's plausible
 that much or all of human activity could be automated soon, *and* it's
@@ -60,11 +62,11 @@ developing taste and wisdom.
 
 ### We Need To Supervise the Fine Machines?
 
-I respect this post. I've felt it. And… I want to write a requiem to
-the world in which it applied. I want to grieve that I'll have to leave
-behind a world in which becoming a more capable person is, indeed, one
-of the best things to do with ones time. I want to grieve that ergosphere
-is, as far as I can tell, wrong.
+I respect this post. I've *felt* it. And… I want to write a requiem
+to the world in which it applied. I want to grieve that I'll have to
+leave behind a world in which becoming a more capable person is, indeed,
+one of the best things to do with one's time. I want to grieve that
+ergosphere is, as far as I can tell, wrong.
 
 I also like it because it made me think. Remember that pin we put in it,
 three<!--TODO: update--> paragraphs ago?
@@ -138,7 +140,7 @@ and feet are intuitively involved in the activity[^mastery]. I feel myself reach
 as "Zuhandenheit" and "In-der-Welt-sein" to describe a human engaged in
 a craft, though I'm not sure they're fully applicable here.
 
-[^mastery]: Craft can end in Mastery.
+[^mastery]: Craft can end in **Mastery**.
 
     > Very few will aspire to real mastery themselves. Very few will take the
     time to learn even the basics of meditation theory. Even fewer will go on
@@ -446,9 +448,9 @@ by stars and birds and swells and clouds and
 and *magic*, blacksmithing, the daygamers of
 London…) The loss of craft is one of the [diseases of the
 soul](./notes.html#Forager_Society_is_a_Disease_of_the_Flesh_Industrial_Society_is_a_Disease_of_the_Soul)
-that the golden goose of civilization demands from us. But, so far,
-as far as I can tell, one wasn't expected to deal with more than one
-loss of craft in ones lifetime, not to speak of the *whole damn rug*
+that the golden goose of industrial civilization demands from us. But,
+so far, as far as I can tell, one wasn't expected to deal with more than
+one loss of craft in one's lifetime, not to speak of the *whole damn rug*
 being pulled away from under oneself.
 
 ![](./img/golden/hokule_a.jpg)
@@ -459,7 +461,7 @@ blacksmiths, the software engineers and geometers, this happens rarely
 and slowly enough that a human will experience it at most once in their
 lives, maybe not even that.
 
-Sure, one could technically continue to practice the craft in ones free
+Sure, one could technically continue to practice the craft in one's free
 time, but what a hollow answer! I am a human who wants to turn himself
 into an instrument for a craft, which *is* purpose, as long as it connects
 well enough to reality.
@@ -509,10 +511,11 @@ Wir weben, wir weben!
 "Cope" covers it all, from denying the existence of the fact that one
 might never be truly loved, to (ineffectually) dealing with the fact
 that your neighbour has a cooler car than you; it can function verb,
-noun and imperative; it's not purely dismissive but not exculpatory
-either. I don't know how we managed before 4chan gave it to us.
+noun, imperative and interjection; it's not purely dismissive but not
+exculpatory either. I don't know how we managed before 4chan gave it
+to us.
 
-A common reaction to losing ones craft is cope.
+A common reaction to losing one's craft is cope.
 
 > Ein Fluch dem falschen Vaterlande,  
 Wo nur gedeihen Schmach und Schande,  
@@ -521,16 +524,16 @@ Wo Fäulnis und Moder den Wurm erquickt -
 Wir weben, wir weben!
 
 Because this is me, and this is my essay, I shall
-illustrate this with a German poem[^poetry]. The context
+illustrate this with a German poem[^poetry][^addition]. The context
 for this poem is that during the industrial revolution,
 the [Silesian](https://en.wikipedia.org/wiki/Silesian)
 artisan weavers were being automated, and the poet [Heinrich
 Heine](https://en.wikipedia.org/wiki/Heinrich_Heine) wrote a fiery war
 cry in their name.
 
-[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigan 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1798](https://www.textlog.de/17824.html) (see below) and this [Heine 1844](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)[^addition]. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world.
+[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigan 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1798](https://www.textlog.de/17824.html) (see below) and this [Heine 1844](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)<!--TODO: nested footnotes don't yet work, [^addition] here just fails-->. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world.
 
-[^addition]: Claude Opus 5.5 furthermore suggests [Martinson 1956](https://www.goodreads.com/book/show/1138948.Aniara), [Turner 1988](https://frederickturnerpoet.com/?page_id=166), and some that can be read after the fact (e.g. [Rilke 1922](https://rilkepoetry.com/duino-elegies/first-duino-elegy/) or [Keats 1819](https://www.poetryfoundation.org/poems/44473/hyperion)), I haven't read any of them.
+[^addition]: Claude Opus 5.5 furthermore suggests [Martinson 1956](https://www.goodreads.com/book/show/1138948.Aniara), [Turner 1988](https://frederickturnerpoet.com/?page_id=166) as poems about the singularity, and some that can be read as such after the fact (e.g. [Rilke 1922](https://rilkepoetry.com/duino-elegies/first-duino-elegy/) or [Keats 1819](https://www.poetryfoundation.org/poems/44473/hyperion)), I haven't read any of them.
 
 > Das Schiffchen fliegt, der Webstuhl kracht,  
 Wir weben emsig Tag und Nacht -  
@@ -592,18 +595,18 @@ Underclass](https://www.newyorker.com/culture/infinite-scroll/will-ai-trap-you-i
 for example, is Purpose[^confused]. Trying to prevent misaligned AI from
 killing everyone: Yep, Purpose. Same for trying to *build* such AI. Or
 trying to be the best [cyrenaic](https://en.wikipedia.org/wiki/Cyrenaics)
-that you can, in your life, and completely ignoring AI.<!--TODO: feels
-like there could be more examples here.-->
+that you can, in your life, and completely ignoring AI—also
+Purpose.<!--TODO: feels like there could be more examples here.-->
 
-[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated policeforce or military), then you are toast?
+[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated policeforce or military), then you are, uh, simply toast?
 
-There's also a lot of things that aren't Purpose. Craft, mostly, isn't
-purpose. Me writing this essay sure isn't — nothing hinges on me
-finishing/having finished it (thank God, otherwise I'd be in real trouble,
-having started *checks* almost 8 months ago). I hope it's at least an
-expression of high Craft. It's the best I can do, and the AIs can't do
-better.<!--TODO: continue, give frontier model a previous draft, ask it
-to finish, link here.-->
+There's also a lot of things that aren't Purpose. Craft, mostly,
+isn't purpose. Me writing this essay sure isn't — nothing hinges on
+me finishing/having finished it (thank God, otherwise I'd be in real
+trouble, having started *checks* almost 8 months ago). I hope it's at
+least an expression of high Craft. It's the best I can do, and the AIs
+can't yet do better.<!--TODO: continue, give frontier model a previous
+draft, ask it to finish, link here.-->
 
 <!--TODO: technically, Bostrom talks about something different when he says "Now is the golden age of purpose", he means that now is the last times when actions *need* to be done.-->
 
@@ -612,7 +615,7 @@ to finish, link here.-->
 And this period, these Gezeiten we find ourselves in now *supercharges*
 purpose. The Fine Machines, if I'm right, ε-slash into the third
 [imponderable](https://en.wikipedia.org/wiki/The_Imponderable_Questions),
-namely what the working of [The Great Web of
+namely what the workings of [The Great Web of
 Causality](https://www.lesswrong.com/rationality/entangled-truths-contagious-lies)
 are, which actions steer the world in which directions, to which degree, how and how much
 a Purpose can be achieved.
@@ -642,7 +645,8 @@ only one<!--TODO: link @yashkaf who reports similarly-->.
 Another one of my favourite pieces of writing is [Hyperions
 Schicksalslied](https://www.textlog.de/17824.html)
 by the German romantic [Friedrich
-Hölderlin](https://en.wikipedia.org/wiki/Friedrich_Hölderlin).
+Hölderlin](https://en.wikipedia.org/wiki/Friedrich_Hölderlin), set to
+[music](https://www.youtube.com/watch?v=yC8CNpFu_7Q) by Johannes Brahms.
 
 It is the [dual](https://en.wikipedia.org/wiki/Dual_(mathematics)) of the
 Letter, which speaks to us in the voice of the Posthumans.  Hölderlin,
@@ -675,7 +679,7 @@ No Purpose drives them, no Need propels. Purpose has been handed off
 and completely spent; the world has reached a final orbit, and its
 inhabitants reside in fatelessness and eternal clarity. Craft is even
 *less* necessary than Purpose, now hidden somewhere deep inside the
-machinery that underpins the new world.
+engine that underpins the new world.
 
 Whether such a world is a *good* world, and what the posthuman
 *Genien* would be doing, exactly, is the purpose of [another
@@ -691,7 +695,7 @@ for the circuit of the lightcone, the switches for the machinery of night.
 
 We are, as the saying goes, in that awkward phase between being born and
 dying, but we are also (if I'm correct[^disclaimer]) about to enter that
-awkward phase between losing Craft and losing Purpose.
+strange period between losing Craft and losing Purpose.
 
 [^disclaimer]: I may still be wrong! Oh god please
 
