@@ -849,30 +849,6 @@ Texts
 	* Most problems get solved far too often, create (or maintain, or support) canonical resources
 		* wasted motion
 	* Long content and its curation
-* Mastery is Exceedingly Rare
-
-> Very few will aspire to real mastery themselves. Very few will take the
-time to learn even the basics of meditation theory. Even fewer will go on
-retreats. Of those that do, only a handful will get their concentration
-strong enough to attain to basic jhanas or ñanas. Of these, only a
-couple will be able to cross the A&P, handle and investigate the Dark
-Night, attain Equanimity, and get stream entry. Of those who attain
-stream entry, a reasonable number will progress to the middle paths,
-but not many will attain arahantship. Call me cynical, but this was true
-in the Buddha's time and it remains true today.
-
-*— Daniel Ingram, “Mastering the Core Teachings of the Buddha”, 2018*
-
-> Improving your game is really really hard. It may be the hardest thing
-you ever attempt. I'd estimate only 20% of men are even capable of
-processing the basic concepts to reach an understanding of Game. Of
-those men who theoretically "get" the idea of Game, probably only 20%
-of them will do enough in-field work to become better with women. Of that
-tiny sample, probably only 10% will actually become Good With Women. This
-means that only 1 out of 250 men will even reach the intermediate level of
-Game. Even those odds likely overstate the number of Players in the world.
-
-*— Nick Krauser, “Daygame Mastery”, 2014*
 
 #### On Pickup
 
