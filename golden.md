@@ -236,7 +236,7 @@ they're not a simple geometric shape (a blade), but delicate statues? Is
 the [Nike of Samothrace](https://en.wikipedia.org/wiki/Nike_of_Samothrace)
 not infinitely more impressive than the Hindsgavl daggers? And is this not
 an argument against your case, since we have sculptors *today* who can make
-status that are as impressive as the Nike?"
+statues that are as impressive as the Nike?"
 
 Thank you, hypothetical interlocutor! I do find marble statues to
 be pretty impressive, but not *more* (or at least not *much* more) than
@@ -386,9 +386,9 @@ engineering. That had been my aspirational pride, too, after reading
 as a 14-year old, and decided I wanted to become a great hacker, in the
 [hacker culture sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
-[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duffs device](https://en.wikipedia.org/wiki/Duff's_device). Maxwell's equations of software<!--TODO: find wayback link-->. [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
+[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). Maxwell's equations of software<!--TODO: find wayback link-->. [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
 
-[^joke]: Let's ignore, for a moment, that the essay is probably sarkastic.
+[^joke]: Let's ignore, for a moment, that the essay is probably sarcastic.
 
 I think I'd forgotten this part of my psyche, swept by
 the Gezeiten[^tides] of AI progress around me, silently
@@ -403,14 +403,15 @@ in early 2025.
 I had been robbed of the opportunity to become
 [Mel](http://www.catb.org/jargon/html/story-of-mel.html).
 
-There was another, similar, moment when I installed Claude Cowork for my
-partner on their work laptop to test how good it'd be at their job. We
-gave it a simple task of setting up an oneline form, and sent Sonnet
-grinding away. We watched Claude work (surprisingly slowly, compared
-to Claude Code!) away on it while we were cuddling.<!--TODO: that meme
-where the couple is cuddling and watching something from the bed?-->
-It felt… irreal. Watching something important [sublimate](https://en.wikipedia.org/wiki/Sublimation) in the middle
-of its existence.
+There was another, similar, moment when I installed Claude Cowork
+for my partner on their work laptop to test how good it'd be at their
+job. We gave it a simple task of setting up an online form, and sent
+Sonnet grinding away. We watched Claude work (surprisingly slowly,
+compared to Claude Code!) away on it while we were cuddling.<!--TODO:
+that meme where the couple is cuddling and watching something
+from the bed?--> It felt… irreal. Watching something important
+[sublimate](https://en.wikipedia.org/wiki/Sublimation) in the middle of
+its existence.
 
 The weaver in front of the industrial loom, the medieval blacksmith
 before the factory with a blast furnace.
@@ -468,9 +469,10 @@ skill was lost, such incredible finesse! LOOK AT THE HINDSGAVL DAGGERS!
 
 …
 
-And now, the whole thing. "All that is solid melts into air, all that
-is holy is profaned, and man is at last compelled to face with sober
-senses his real conditions of life"
+And now, the whole thing. ["All that is solid melts into
+air, all that is holy is profaned, and man is at last
+compelled to face with sober senses his real conditions of
+life"](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm)
 
 #### Cope
 
@@ -518,14 +520,15 @@ Wo jede Blume früh geknickt,
 Wo Fäulnis und Moder den Wurm erquickt -  
 Wir weben, wir weben!
 
-Because this is me, and this is my essay, I shall illustrate this with
-a German poem[^poetry]. The context for this poem is that during the industrial
-revolution, the [Silesian](https://en.wikipedia.org/wiki/Silesian)
+Because this is me, and this is my essay, I shall
+illustrate this with a German poem[^poetry]. The context
+for this poem is that during the industrial revolution,
+the [Silesian](https://en.wikipedia.org/wiki/Silesian)
 artisan weavers were being automated, and the poet [Heinrich
-Heine](https://en.wikipedia.org/wiki/Heinrich_Heine) wrote an fiery war
+Heine](https://en.wikipedia.org/wiki/Heinrich_Heine) wrote a fiery war
 cry in their name.
 
-[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigam 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1797](https://www.textlog.de/17824.html) (see below) and this [Heine 1845](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)[^addition]. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world.
+[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigan 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1798](https://www.textlog.de/17824.html) (see below) and this [Heine 1844](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)[^addition]. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world.
 
 [^addition]: Claude Opus 5.5 furthermore suggests [Martinson 1956](https://www.goodreads.com/book/show/1138948.Aniara), [Turner 1988](https://frederickturnerpoet.com/?page_id=166), and some that can be read after the fact (e.g. [Rilke 1922](https://rilkepoetry.com/duino-elegies/first-duino-elegy/) or [Keats 1819](https://www.poetryfoundation.org/poems/44473/hyperion)), I haven't read any of them.
 
@@ -535,7 +538,7 @@ Altdeutschland, wir weben dein Leichentuch,
 Wir weben hinein den dreifachen Fluch,  
 Wir weben, wir weben!"
 
-*— Heinrich Heine, [“Die schlesischen Weber”](https://www.deutschelyrik.de/die-schlesischen-weber.407.html), 1845*
+*— Heinrich Heine, [“Die schlesischen Weber”](https://www.deutschelyrik.de/die-schlesischen-weber.407.html), 1844*
 
 Heine inadvertently describes the cope perfectly: The reaction to the
 rising tide is not nimble action, but denial and accusations and a
@@ -568,7 +571,7 @@ time will tell.
 
 The *other* concept I want to talk about is Purpose.
 
-Purpose is, plainly speaking, is when you do something in order to have
+Purpose, plainly speaking, is when you do something in order to have
 gotten out of it what can be gotten out of it. If there's a better way
 to get what the activity gets you, cool, *let's switch to that*. It's
 the type of intent that is behind actions that are aimed at getting
@@ -624,7 +627,7 @@ The View of Utopia From Below
 -------------------------------
 
 Nick Bostrom's [Letter from Utopia](https://nickbostrom.com/utopia.html)
-is on of my favourite pieces of writing, ever. It takes the perspective
+is one of my favourite pieces of writing, ever. It takes the perspective
 of distant future posthuman eutopians trying to communicate to us,
 beckoning us to come closer, to *become them*, to join them at the
 [*Festspiel*](https://en.wiktionary.org/wiki/Festspiel) forth
@@ -686,9 +689,9 @@ some point, we'll be enveloped. But not right now. Right now we hold
 the largest levers over the pulleys and cables of history, the dials
 for the circuit of the lightcone, the switches for the machinery of night.
 
-We are, as the saying goes, in that awkward phase between being being
-born and dying, but we are also (if I'm correct[^disclaimer]) about to
-enter that awkward phase between losing Craft and losing Purpose.
+We are, as the saying goes, in that awkward phase between being born and
+dying, but we are also (if I'm correct[^disclaimer]) about to enter that
+awkward phase between losing Craft and losing Purpose.
 
 [^disclaimer]: I may still be wrong! Oh god please
 
