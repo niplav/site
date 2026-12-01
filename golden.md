@@ -519,11 +519,15 @@ Wo Fäulnis und Moder den Wurm erquickt -
 Wir weben, wir weben!
 
 Because this is me, and this is my essay, I shall illustrate this with
-a German poem. The context for this poem is that during the industrial
+a German poem[^poetry]. The context for this poem is that during the industrial
 revolution, the [Silesian](https://en.wikipedia.org/wiki/Silesian)
 artisan weavers were being automated, and the poet [Heinrich
 Heine](https://en.wikipedia.org/wiki/Heinrich_Heine) wrote an fiery war
 cry in their name.
+
+[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigam 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1797](https://www.textlog.de/17824.html) (see below) and this [Heine 1845](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)[^addition]. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world.
+
+[^addition]: Claude Opus 5.5 furthermore suggests [Martinson 1956](https://www.goodreads.com/book/show/1138948.Aniara), [Turner 1988](https://frederickturnerpoet.com/?page_id=166), and some that can be read after the fact (e.g. [Rilke 1922](https://rilkepoetry.com/duino-elegies/first-duino-elegy/) or [Keats 1819](https://www.poetryfoundation.org/poems/44473/hyperion)), I haven't read any of them.
 
 > Das Schiffchen fliegt, der Webstuhl kracht,  
 Wir weben emsig Tag und Nacht -  
