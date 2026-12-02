@@ -1,11 +1,11 @@
 [home](./index.md)
 ------------------
 
-*author: niplav, created: 2026-02-16, modified: 2026-08-30, language: multiple, status: in progress, importance: 1, confidence: other*
+*author: niplav, created: 2026-02-16, modified: 2026-12-02, language: multiple, status: in progress, importance: 1, confidence: other*
 
 > __Some [constrained writing](https://en.wikipedia.org/wiki/Constrained_writing).__
 
-<!--sabre, cheese, [shōgun](https://en.wiktionary.org/wiki/shogun), [chiffre/cipher](https://en.wiktionary.org/wiki/cipher), ¿tub?, ¿mack?, capybara, maybe cartel (could be Phoenician 𐤇𐤓𐤈𐤉𐤕, or Proto-Indo-European *ǵʰer-), mukbang, kiwi, llama, pemmican, ¿patch?, skurr, shucks, monogatari, tipi, wigwam, ¿abarka?, burqa, maize, anchovy, moose, glonzo, clanker, almanach, jedi, padawan, sietch, hocus pocus, abracadabra, alakazam, boss, orange, rizz, pog, quark, meep, smurf, bazinga, cowabunga, wagyu, conundrum, Beelzebub, -sama, -san, senpai, sensei, rizz (check, but Claude claims the originator didn't get it from "charisma", cool if true), sherpa, bushido, ronin, aurebesh, yurt, ger, thrackle, quandle, ¿snark?, bandersnatch, jabberwock, boojum, the rest of the words from [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)? Do they count?, ¿doggerel?, shabbath, ¿lizard?, jenga, sodomize, tahafut, qi, mammoth, munchkin, sith, I suspected "kumbayah" but seems unlikely-->
+<!--sabre, cheese, [shōgun](https://en.wiktionary.org/wiki/shogun), [chiffre/cipher](https://en.wiktionary.org/wiki/cipher), ¿tub?, ¿mack?, capybara, maybe cartel (could be Phoenician 𐤇𐤓𐤈𐤉𐤕, or Proto-Indo-European *ǵʰer-), mukbang, kiwi, llama, pemmican, ¿patch?, skurr, shucks, monogatari, tipi, wigwam, ¿abarka?, burqa, maize, anchovy, moose, glonzo, almanach, jedi, padawan, sietch, hocus pocus, abracadabra, alakazam, boss, orange, rizz, pog, quark, meep, smurf, bazinga, cowabunga, wagyu, Beelzebub, -sama, -san, sensei, rizz (check, but Claude claims the originator didn't get it from "charisma", cool if true), sherpa, bushido, ronin, aurebesh, yurt, ger, thrackle, quandle, ¿snark?, bandersnatch, jabberwock, boojum, the rest of the words from [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)? Do they count?, ¿doggerel?, shabbath, ¿lizard?, jenga, sodomize, tahafut, qi, mammoth, munchkin, sith, Toyota, Honda, Suzuki, Mitsubishi, Yamaha, Nissan, Hitachi, Nintendo, Subaru, Kawasaki, Huawei, Xiaomi, Baidu, Tencent, Hulu, Samsung, Hyundai, Kia, Nokia, Google, Kodak, Häagen-Dazs, Exxon, Rolex, Oreo, Twitter, Pikachu, adapitates, grasively, natrium, kalium, sudoku, kanban-->
 
 Charlatan Labyrinth
 =====================
@@ -20,7 +20,7 @@ Charlatan Labyrinth
 
 > I twitchily hassle; "__The canal assassin, you clocked?__"
 
-> "Pow pow out the slum. He barged in, massaged the racket, mopped it all, you grok? Boomeranged chop-chop. Fun uzi, righted me an average migraine. No person but me, the just zombifieds, and the assassin; he fake kowtowed to the sultan — to Laniakea blings. Kungfu there!"
+> "Pow pow out the slum. He barged in, massaged the racket, mopped it all, you grok? Boomeranged chop-chop. Fun uzi, righted me an average conundrum. No person but me, the just zombifieds, and the assassin; he fake kowtowed to the sultan — to Laniakea blings. Zoom in there!"
 
 > I dodge to bother: there he is. "__Your admiral, in person‽__" I'm flummoxed. Admiral traffics the coach zig-zag and gets in the compound.
 
@@ -83,7 +83,7 @@ Conjugating & combining allowed words was permitted.
 
 > I [twit](https://en.wiktionary.org/wiki/twitch)[chily](https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/twikkijan) [hassle](https://en.wiktionary.org/wiki/hassle); "__The [canal](https://en.wiktionary.org/wiki/canal) [assassin](https://en.wiktionary.org/wiki/assassin), you [clocked](https://en.wiktionary.org/wiki/clock)?__"
 
-> "[Pow pow](https://en.wiktionary.org/wiki/pow#Etymology_1) out the [slum](https://en.wiktionary.org/wiki/slum). He [barged](https://en.wiktionary.org/wiki/barge#Etymology) in, [massaged](https://en.wiktionary.org/wiki/massage) the [racket](https://en.wiktionary.org/wiki/racket), [mopped](https://en.wiktionary.org/wiki/mop#Etymology_1) it all, you [grok](https://en.wiktionary.org/wiki/grok)? [Boomeranged](https://en.wiktionary.org/wiki/boomerang) [chop-chop](https://en.wiktionary.org/wiki/chop-chop#English). [Fun](https://en.wiktionary.org/wiki/fun) [uzi](https://en.wiktionary.org/wiki/uzi#Etymology_1)[^uzi], righted[^right] me an [average](https://en.wiktionary.org/wiki/average)[^average] [migraine](https://en.wiktionary.org/wiki/migraine)[^migraine]. No [person](https://en.wiktionary.org/wiki/person) but me, the just [zombifieds](https://en.wiktionary.org/wiki/zombie#English), and the assassin; he [fake](https://en.wiktionary.org/wiki/fake#Etymology_1) [kowtowed](https://en.wiktionary.org/wiki/kowtow#Etymology) to the [sultan](https://en.wiktionary.org/wiki/sultan) — to [Laniakea](https://en.wiktionary.org/wiki/Laniakea#Etymology) [blings](https://en.wiktionary.org/wiki/bling#Etymology). [Kungfu](https://en.wiktionary.org/wiki/kung_fu#Etymology)[^kungfu] there!"
+> "[Pow pow](https://en.wiktionary.org/wiki/pow#Etymology_1) out the [slum](https://en.wiktionary.org/wiki/slum). He [barged](https://en.wiktionary.org/wiki/barge#Etymology) in, [massaged](https://en.wiktionary.org/wiki/massage) the [racket](https://en.wiktionary.org/wiki/racket), [mopped](https://en.wiktionary.org/wiki/mop#Etymology_1) it all, you [grok](https://en.wiktionary.org/wiki/grok)? [Boomeranged](https://en.wiktionary.org/wiki/boomerang) [chop-chop](https://en.wiktionary.org/wiki/chop-chop#English). [Fun](https://en.wiktionary.org/wiki/fun) [uzi](https://en.wiktionary.org/wiki/uzi#Etymology_1)[^uzi], righted[^right] me an [average](https://en.wiktionary.org/wiki/average)[^average] [conundrum](https://en.wiktionary.org/wiki/conundrum)[^conundrum]. No [person](https://en.wiktionary.org/wiki/person) but me, the just [zombifieds](https://en.wiktionary.org/wiki/zombie#English), and the assassin; he [fake](https://en.wiktionary.org/wiki/fake#Etymology_1) [kowtowed](https://en.wiktionary.org/wiki/kowtow#Etymology) to the [sultan](https://en.wiktionary.org/wiki/sultan) — to [Laniakea](https://en.wiktionary.org/wiki/Laniakea#Etymology) [blings](https://en.wiktionary.org/wiki/bling#Etymology). [Zoom](https://en.wiktionary.org/wiki/zoom#Etymology)[^zoom] in there!"
 
 > I [dodge](https://en.wiktionary.org/wiki/dodge) to [bother](https://en.wiktionary.org/wiki/bother): there he is. "__Your [admiral](https://en.wiktionary.org/wiki/admiral), in person‽__". I'm [flummoxed](https://en.wiktionary.org/wiki/flummox). Admiral traffics the [coach](https://en.wiktionary.org/wiki/coach) [zig-zag](https://en.wiktionary.org/wiki/zigzag#English) and gets in the [compound](https://en.wiktionary.org/wiki/compound#Etymology_1).
 
@@ -107,15 +107,15 @@ Conjugating & combining allowed words was permitted.
 
 > "*No [cops](https://en.wiktionary.org/wiki/cop#Etymology_1). … My [sabbatical](https://en.wiktionary.org/wiki/sabbatical#Etymology), my [shekels](https://en.wiktionary.org/wiki/shekel#Etymology)[^shekels]? My [chili](https://en.wiktionary.org/wiki/chili#Etymology_1) [squaw](https://en.wiktionary.org/wiki/squaw#Etymology) will [squeeze](https://en.wiktionary.org/wiki/squeeze#Etymology) her [flimsy](https://en.wiktionary.org/wiki/flimsy#Etymology) [bikini](https://en.wiktionary.org/wiki/bikini#Etymology), but that's OK. I'll syrup-[daddy](https://en.wiktionary.org/wiki/dad#English)[^daddy]*" he [yaps](https://en.wiktionary.org/wiki/yap#Etymology_2).
 
-> "[Cheugy](https://en.wiktionary.org/wiki/cheugy#Etymology_2), [soy](https://en.wiktionary.org/wiki/soy#Etymology_1)[nerd](https://en.wiktionary.org/wiki/nerd#Etymology_1)"—Khan [yeets](https://en.wiktionary.org/wiki/yeet#Etymology_1)[^yeet] the [moola](https://en.wiktionary.org/wiki/moola)[^moola] to the sofa. "Don't go [amok](https://en.wiktionary.org/wiki/amok#Etymology_1) in the [ghetto](https://en.wiktionary.org/wiki/ghetto#Etymology), don't [binge](https://en.wiktionary.org/wiki/binge#Etymolog)[^binge] [macabre](https://en.wiktionary.org/wiki/macabre#Etymology) [hash](https://en.wiktionary.org/wiki/hash#Etymology_2), don't [flop](https://en.wiktionary.org/wiki/flop#Etymology_1)[^flop], and we are [wicked](https://en.wiktionary.org/wiki/wicked#Etymology_1) hip. No [skulduggery](https://en.wiktionary.org/wiki/skulduggery#Etymology). [Jive](https://en.wiktionary.org/wiki/jive#Etymology_1)[^jive] her, [fuck](https://en.wiktionary.org/wiki/fuck#Etymology)[^fuck] her, [marry](https://en.wiktionary.org/wiki/marry#Etymology_1)[^marry] her, [hallelujah](https://en.wiktionary.org/wiki/hallelujah#Etymology)."
+> "[Cheugy](https://en.wiktionary.org/wiki/cheugy#Etymology_2), [soy](https://en.wiktionary.org/wiki/soy#Etymology_1)[nerd](https://en.wiktionary.org/wiki/nerd#Etymology_1)"—Khan [yeets](https://en.wiktionary.org/wiki/yeet#Etymology_1)[^yeet] the [moola](https://en.wiktionary.org/wiki/moola)[^moola] to the sofa. "Don't go [amok](https://en.wiktionary.org/wiki/amok#Etymology_1) in the [ghetto](https://en.wiktionary.org/wiki/ghetto#Etymology), don't [binge](https://en.wiktionary.org/wiki/binge#Etymology)[^binge] [macabre](https://en.wiktionary.org/wiki/macabre#Etymology) [hash](https://en.wiktionary.org/wiki/hash#Etymology_2), don't [flop](https://en.wiktionary.org/wiki/flop#Etymology_1)[^flop], and we are [wicked](https://en.wiktionary.org/wiki/wicked#Etymology_1) hip. No [skulduggery](https://en.wiktionary.org/wiki/skulduggery#Etymology). [Jive](https://en.wiktionary.org/wiki/jive#Etymology_1)[^jive] her, [fuck](https://en.wiktionary.org/wiki/fuck#Etymology)[^fuck] her, [marry](https://en.wiktionary.org/wiki/marry#Etymology_1)[^marry] her, [hallelujah](https://en.wiktionary.org/wiki/hallelujah#Etymology)."
 
 > "*OK, no shenanigans in the slum. [Chào](https://en.wiktionary.org/wiki/ch%C3%A0o#Etymology)[^chao].*"
 
-> Admiral traffics me the [silver](https://en.wiktionary.org/wiki/silver#Etymology) [cannon](https://en.wiktionary.org/wiki/cannon#Etymology_1) [gizmo](https://en.wiktionary.org/wiki/gizmo#Etymology), [ruffles](https://en.wiktionary.org/wiki/ruffle)<!--TODO: replace with swagger?--> out.
+> Admiral traffics me the [silver](https://en.wiktionary.org/wiki/silver#Etymology) [cannon](https://en.wiktionary.org/wiki/cannon#Etymology_1) [gizmo](https://en.wiktionary.org/wiki/gizmo#Etymology), [ruffles](https://en.wiktionary.org/wiki/ruffle) out.
 
 > I [hazard](https://en.wiktionary.org/wiki/hazard#Etymology) the sofa—admiral's mana [ketchups](https://en.wiktionary.org/wiki/ketchup#Etymology) me, I'm bothered. I'll [pump](https://en.wiktionary.org/wiki/pump#Etymology)[^pump] [soda](https://en.wiktionary.org/wiki/soda#Italian) with [Betelgeuse](https://en.wiktionary.org/wiki/Betelgeuse#Etymology) [capoeiraing](https://en.wiktionary.org/wiki/capoeira#Etymology). "__[Goofy](https://en.wiktionary.org/wiki/goofy#Etymology)[^goofy] [bloke](https://en.wiktionary.org/wiki/bloke#English)__" I [bounce](https://en.wiktionary.org/wiki/bounce#English). "__He gets to [cottage](https://en.wiktionary.org/wiki/cottage#English)[^cottage] and [barbecue](https://en.wiktionary.org/wiki/barbecue#Etymology)?__"
 
-> A [dzogchen](https://en.wiktionary.org/wiki/Dzogchen)[^zen] Khan [chats](https://en.wiktionary.org/wiki/chat#Etymology_1): "Not with that [chutzpah](https://en.wiktionary.org/wiki/chutzpah#Etymology)[^chutzpah]… he's the narc. No cottage, no [pyramid](https://en.wiktionary.org/wiki/pyramid#Etymology), just a [mummy](https://en.wiktionary.org/wiki/mummy#Etymology_1) in a [monsoon](https://en.wiktionary.org/wiki/monsoon#Etymology) canal. I'll bag his [kawaii](https://en.wiktionary.org/wiki/kawaii#Etymology) [sheila](https://en.wiktionary.org/wiki/sheila#Etymology_2)."
+> A [dzogchen](https://en.wiktionary.org/wiki/Dzogchen)[^zen] Khan [chats](https://en.wiktionary.org/wiki/chat#Etymology_1): "Not with that [chutzpah](https://en.wiktionary.org/wiki/chutzpah#Etymology)[^chutzpah]… he's the narc. No cottage, no [pyramid](https://en.wiktionary.org/wiki/pyramid#Etymology), just a [mummy](https://en.wiktionary.org/wiki/mummy#Etymology_1)[^mummy] in a [monsoon](https://en.wiktionary.org/wiki/monsoon#Etymology) canal. I'll bag his [kawaii](https://en.wiktionary.org/wiki/kawaii#Etymology) [sheila](https://en.wiktionary.org/wiki/sheila#Etymology_2)."
 
 > I'm [petrified](https://en.wiktionary.org/wiki/petrify#Etymology). What a [coyote](https://en.wiktionary.org/wiki/coyote#Etymology), this [bastard](https://en.wiktionary.org/wiki/bastard#Etymology). He [squints](https://en.wiktionary.org/wiki/squint#Etymology)[^squint].
 
@@ -139,12 +139,12 @@ Conjugating & combining allowed words was permitted.
 [^uzi]: After [Uziel Gal](https://en.wikipedia.org/wiki/Uziel_Gal). Also considered here was [Glock](https://en.wikipedia.org/wiki/Glock), which is uncertain, and plausibly non-PIE! Similar to "clock".
 [^right]: This is in the top 50 words by frequency as "right".
 [^average]: Needful to say, I use the origin from ["عَوِرَ"](https://en.wiktionary.org/wiki/%D8%B9%D9%88%D8%B1#Arabic) instead of ["avere"](https://en.wiktionary.org/wiki/avere#Italian).
-[^migraine]: The Egyptian origin. I know we could also trace it back to ["*sēmi"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/s%C4%93mi) from ["*ḱr̥h₂-(e)s-n-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/s%C4%93mi), but let's not.
-[^kungfu]: In the sense of "turn", "move", vaguely "look". Alternatively could be "right" as in "right there!", which is in the top 50 English words by frequency. Previously ["ogle"](https://en.wiktionary.org/wiki/ogle), which was reaching pretty far, but much easier to understand. For "ogle" Wiktionary gives 17th century as an origin, but then proceeds to provide an etymology from ["*h₃ekʷ-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%83ek%CA%B7-) through ["*augijan"](https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/augijan). There's really no good word for looking that's not IE though. Alternatively I considered "peep" but that's just directly from ["piken"](https://en.wiktionary.org/wiki/piken#Middle_English).
-[^hustle]: Wiktionary only goes back to middle Dutch ["hutsen"](https://en.wiktionary.org/wiki/hutsen#Middle_Dutch) but there's not entry for the Dutch word on the Wiktionary page (only for the unrelated Basque "hutsen" for the superlative of ["huts"](https://en.wiktionary.org/wiki/huts#Basque), "zero"/"empty"). A quick websearch doesn't give me anything more, I'll count it as "unknown".
+[^conundrum]: Previously I used "migraine" here, a [calque](https://en.wikipedia.org/wiki/Calque) of ["gs-tp"](https://en.wiktionary.org/wiki/gs-tp), but that was still greek. Now it's of unknown origin, probably a mock-Latin word like "hocus-pocus".
+[^zoom]: In the sense of "turn", "move", vaguely "look". Alternatively could be "right" as in "right there!", which is in the top 50 English words by frequency. Previously ["kungfu"](https://en.wiktionary.org/wiki/kungfu#Etymology), previously ["ogle"](https://en.wiktionary.org/wiki/ogle), which was reaching pretty far, but much easier to understand. For "ogle" Wiktionary gives 17th century as an origin, but then proceeds to provide an etymology from ["*h₃ekʷ-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%83ek%CA%B7-) through ["*augijan"](https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/augijan). There's really no good word for looking that's not IE though. Alternatively I considered "peep" but that's just directly from ["piken"](https://en.wiktionary.org/wiki/piken#Middle_English).
+[^hustle]: Wiktionary only goes back to middle Dutch ["hutsen"](https://en.wiktionary.org/wiki/hutsen#Middle_Dutch) but there's no entry for the Dutch word on the Wiktionary page (only for the unrelated Basque "hutsen" for the superlative of ["huts"](https://en.wiktionary.org/wiki/huts#Basque), "zero"/"empty"). A quick websearch doesn't give me anything more, I'll count it as "unknown".
 [^saboteur]: I'll take the Ottoman Turkish origin from ["چاپمق"](https://en.wiktionary.org/wiki/%DA%86%D8%A7%D9%BE%D9%85%D9%82#Ottoman_Turkish), not the Persian ["چپت"](https://en.wiktionary.org/wiki/%DA%86%D9%BE%D8%AA#Persian) (since Persian is often PIE).
 [^coffer]: I wish I could more confidently link this to the extinct [Hurro-Urartian languages](https://en.wikipedia.org/wiki/Hurro-Urartian_languages), but I'll be a good boy and stay with Semitic languages. Would be awesome though.
-[^nasty]: This one is so disputed ("obscure origin" via Wiktionary) that I'll say it's uncertain. Possibly I'm wrong and it' from ["*ken-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ken-) through ["*hnaskuz"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/hnaskuz), in which case I could also use ["icky"](https://en.wiktionary.org/wiki/icky), which isn't great either, or ["wacky"](https://en.wiktionary.org/wiki/wacky#Etymology_1), which is uncertain or onomatopoetic.
+[^nasty]: This one is so disputed ("obscure origin" via Wiktionary) that I'll say it's uncertain. Possibly I'm wrong and it's from ["*ken-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ken-) through ["*hnaskuz"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/hnaskuz), in which case I could also use ["icky"](https://en.wiktionary.org/wiki/icky), which isn't great either, or ["wacky"](https://en.wiktionary.org/wiki/wacky#Etymology_1), which is uncertain or onomatopoetic.
 [^cerise]: I'll take the [substrate](https://en.wikipedia.org/wiki/Pre-Greek_substrate) origin through ["κερασός"](https://en.wiktionary.org/wiki/%CE%BA%CE%B5%CF%81%CE%B1%CF%83%CF%8C%CF%82#Ancient_Greek).
 [^candy]: This one's fun! I like the Proto-Dravidian reconstruction from "\*kaṇṭu", and Wiktionary on ["खण्ड"](https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1#Sanskrit) says "An internally-derived word, likely of non-Indo-European origin but no convincing Dravidian or Munda sources. […] Part of the Indo-Aryan ["defective" group](https://en.wiktionary.org/wiki/Category:Sanskrit_terms_of_the_defective_word_group) of words", which "do not have clear Indo-European etymology. They are characterized by showing a wide variety of alternative forms, perhaps indicating [substrate](https://en.wiktionary.org/wiki/substrate) origin or [taboo deformation](https://en.wiktionary.org/wiki/taboo_deformation)". Very cool! I'll count it as Dravidian.
 [^scratch]: Wiktionary doesn't connect it with ["\*gred-"](https://en.wiktionary.org/w/index.php?title=Reconstruction:Proto-Indo-European/gred-) and instead says "of uncertain origin". Surprising, but I'll take it.
@@ -155,17 +155,18 @@ Conjugating & combining allowed words was permitted.
 [^flop]: Here again the etymology only goes back to Middle English, and ends there. Alternatively I could use ["botch"](https://en.wiktionary.org/wiki/botch).
 [^jive]: I take the Wolof etymology because I can. Alternatively I could also use ["flirt"](https://en.wiktionary.org/wiki/flirt), which is ultimately probably onomatopoetic, but then again might be traced back at some point to some PIE root. If I receive updates I'll dodge the pariah.
 [^fuck]: The Big Mystery. Alternatively one could use ["boink"](https://en.wiktionary.org/wiki/boink#Etymology) if we believe the PIE origin from ["*pewǵ-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/pew%C7%B5-).
-[^marry]: This one would be harder to replace if we believe the origin from ["*méryos"](https://en.wiktionary.org/w/index.php?title=Reconstruction:Proto-Indo-European/m%C3%A9ryos). The best I can do is ["harem"](https://en.wiktionary.org/wiki/harem#Etymology) which is very stilted so I'm happy "marry" is disputed/unclear.
+[^marry]: This one would be harder to replace if we believe the origin from ["*méryos"](https://en.wiktionary.org/w/index.php?title=Reconstruction:Proto-Indo-European/m%C3%A9ryos). The best I can do is ["harem"](https://en.wiktionary.org/wiki/harem#Etymology) which is very stilted so I'm happy "marry" is disputed/unclear. Or, if I want a different tone, "sodomize".
 [^chao]: Got you! There's a Chinese version of ["ciao"](https://en.wiktionary.org/wiki/ciao#Italian) with the same meaning!
 [^pump]: Wiktionary doesn't give an etymology beyond "probably ultimately imitative".
 [^goofy]: The Wiktionary page for ["goof"](https://en.wiktionary.org/wiki/goof#English) is so full of "perhaps"s and "possibly"s I'll take this one as uncertain. ["Kosher"](https://en.wiktionary.org/wiki/kosher#English) could be a fallback.
-[^zen]: Okay this is very annoying. I was gonna use ["zen"](https://en.wiktionary.org/wiki/zen#Etymology) here and feel quite clever, but that's ultimately a loadword from ["dhyana"](https://en.wiktionary.org/wiki/dhyana) from Sanskrit ["ध्यै"](https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A5%88#Sanskrit), which, sure, "origin uncertain" but it's almost guaranteed to have *some* PIE root. Blech.
+[^zen]: Okay this is very annoying. I was gonna use ["zen"](https://en.wiktionary.org/wiki/zen#Etymology) here and feel quite clever, but that's ultimately a loanword from ["dhyana"](https://en.wiktionary.org/wiki/dhyana) from Sanskrit ["ध्यै"](https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A5%88#Sanskrit), which, sure, "origin uncertain" but it's almost guaranteed to have *some* PIE root. Blech.
 [^squint]: The etymology just… ends at ["asquint"](https://en.wiktionary.org/wiki/asquint#Etymology)? But doesn't seem related to [*(s)kewh₁-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/(s)kewh%E2%82%81-) since "squint" goes back to words for slant/slope/angle.
 [^mundane]: There's a PIE etymology from ["*mh₂nd-"](https://en.wiktionary.org/w/index.php?title=Reconstruction:Proto-Indo-European/mh%E2%82%82nd-) and an Etruscan one from ["𐌌𐌖𐌈"](https://en.wiktionary.org/w/index.php?title=%F0%90%8C%8C%F0%90%8C%96%F0%90%8C%88). I assume the Etruscan one.
 [^embryonic]: Unclear or from Hebrew ["עֻבָּר"](https://en.wiktionary.org/wiki/%D7%A2%D7%91%D7%A8#Hebrew), I'll assume unclear from Greek, quoth Wiktionary: "None of them are particularly convincing."
 [^ping]: I'll assume it's onomatopoetic. If you disagree, imagine I'd re-used "grok" here.
 [^chutzpah]: Previously ["ease"](https://en.wiktionary.org/wiki/ease#Etymology_1) which I thought was disputed (Wiktionary says it's from Old French ["eise"](https://en.wiktionary.org/wiki/eise#Old_French)/["aise"](https://en.wiktionary.org/wiki/aise#Old_French), "of uncertain and obscure origin"). But it just links too easily (pun intended) to other well-attested words. Like, we may not be able to trace it back to PIE but this is like the most Germanic-looking word I've ever seen, and I'm not taking the risk for a *maybe pre-IE* word.
-[^binge]: This one looks quite uncertain via wiktionary, so I'll take it. Previously "boogie" but that's very clearly "*bew-"<!--TODO: link-->.
+[^mummy]: Via Middle Persian "mūm" from an uncertain further source.<!--TODO: more links-->
+[^binge]: This one looks quite uncertain via Wiktionary, so I'll take it. Previously "boogie" but that's very clearly "*bew-"<!--TODO: link-->.
 [^um]: I'd guess this one can be counted as "onomatopoetic", and it's paralinguistic. I'm not actually sure I remember what non-English speakers use as a pause-marker.
 [^sigma]: It's not (as I also suspected) from Phoenician but instead onomatopoetic from ["σίζω"](https://en.wiktionary.org/wiki/%CF%83%CE%AF%CE%B6%CF%89#Ancient_Greek) for "to hiss".
 [^mogul]: Many good options here. ["boss"](https://en.wiktionary.org/wiki/boss), which is of uncertain origin (though not quite uncertain *enough*, with "*bʰā-", "*bʰāt-"<!--TODO: links-->) and would fit the Khan's try-hard personality; ["kahuna"](https://en.wiktionary.org/wiki/kahuna) which sounds pretty cool (a bit like "big kahuna"), "honcho" from Japonic. Ultimately, if in doubt, introduce another language family, which I hereby do.
@@ -189,14 +190,14 @@ obviously traceable to me. Thanks to mainly Claude 4.5 Sonnet & Claude
 The resulting source languages & language families:
 
 1. Uncertain:
-	1. Recent: "OK" (1839), "punk" (1678), "dog" (14th to 16th century), "clock" (1370), "fake" (1775), "flummoxed" (1837), "zig-zag" (1712), "yank" (1822), "ouch" (1838), "goon" (1580), "tab" (1607), "shenanigans" (1850s), "squeeze" (1600), "nerd" (1951), "ditzily" (1800s), "gibberish" (mid 16th century), "moola" (1920s)
-	2. Older: "calm", "try", "beg", "rubbish", "stubborn", "rattle", "twitch", "hassle", "racket", "fun", "bother", "crash", "hustle", "nasty", "scratch", "cop", "flimsy", "daddy", "yap", "macabre", "flop", "wicked", "skulduggery", "fuck", "marry", "silver", "gizmo", "ruffle", "capoeira", "goofy", "bloke", "bounce", "bastard", "squint", "fit", "sulfur", "shouting", "scram", "tape", "ping", "pink", "nape", "itch", "maroon", "dodge", "bag", "binge"
+	1. Recent: "OK" (1839), "punk" (1678), "dog" (14th to 16th century), "clock" (1370), "fake" (1775), "flummoxed" (1837), "zig-zag" (1712), "yank" (1822), "ouch" (1838), "goon" (1580), "tab" (1607), "shenanigans" (1850s), "squeeze" (1600), "nerd" (1951), "ditzily" (1800s), "gibberish" (mid 16th century), "moola" (1920s), "zoom" (1892)
+	2. Older: "calm", "try", "beg", "rubbish", "stubborn", "rattle", "twitch", "hassle", "racket", "fun", "bother", "crash", "hustle", "nasty", "scratch", "cop", "flimsy", "daddy", "yap", "macabre", "flop", "wicked", "skulduggery", "fuck", "marry", "silver", "gizmo", "ruffle", "capoeira", "goofy", "bloke", "bounce", "bastard", "squint", "fit", "sulfur", "shouting", "scram", "tape", "ping", "pink", "nape", "itch", "maroon", "dodge", "bag", "binge", "conundrum"
 	3. From Greek: "sandal", "sphere", "embryonic"
 	4. From Italian: "ghetto"
 2. Turkic: "Khan", "saboteur", "turquoise", "horde"
 3. Japonic: "senpai", "ninja", "soy", "kawaii", "sumō", "tycoon"
 4. Afro-Asiatic:
-	1. Egyptian: "Ra", "barge", "migraine", "alabaster", "pyramid", "phoenix", "ivory"
+	1. Egyptian: "Ra", "barge", "alabaster", "pyramid", "phoenix", "ivory"
 	2. Semitic: "copper", "emerald", "mop", "coffer", "sapphire", "mummy"
 		1. Arabic: "zenith", "traffic", "alcohol", "syrup", "jar", "assassin", "massage", "average", "sultan", "admiral", "sofa", "saffron", "cotton", "hash", "hazard", "soda", "Betelgeuse", "monsoon", "sheila", "asabiyyah", "algebra", "ramadan", "inshallah"
 		2. Hebrew: "amen", "hallelujah", "sabbatical", "satan", "Yahweh", "chutzpah", "uzi"
@@ -213,7 +214,7 @@ The resulting source languages & language families:
 		1. Bantu: "zombified"
 		1. Wolof: "hip", "dig it", "jive"
 9. Sino-Tibetan:
-	1. Chinese: "tea", "satin", "chào", "baizuo", "kungfu", "wok"
+	1. Chinese: "tea", "satin", "chào", "baizuo", "wok"
 		1. Cantonese: "chop-chop", "kowtowed"
 		2. Hokkien: "ketchuped"
 	2. Tibetan: "dzogchen"
@@ -222,7 +223,7 @@ The resulting source languages & language families:
 	2. Nahuan: "coyote"
 11. Basque: "bizarre"
 12. Sumerian: "canal", "cannon" (both have the same root in ["𒄀"](https://en.wiktionary.org/wiki/%F0%92%84%80#Akkadian), very neat)
-13. Pama-Nguyan:
+13. Pama-Nyungan:
 	1. Dharug: "boomerang", "corroboree"
 	2. Woiwurrung: "yabber"
 14. Austronesian:
@@ -259,23 +260,24 @@ Isekai Jihad
 
 > "On [skibidi](https://en.wiktionary.org/wiki/skibidi#Etymology_1) you're skunky. Your [wiki](https://en.wiktionary.org/wiki/wiki) jots [zilch](https://en.wiktionary.org/wiki/zilch)[^zilch] triumphs—just "totem of dandruff". I kuru when I google your emoji[^emoji], a silhouette[^silhouette] with zero mojo."
 > 
-> "Zombie's an [otaku](https://en.wiktionary.org/wiki/otaku) with Ohio swagger. Bizarre hooligan hassling the [honcho](https://en.wiktionary.org/wiki/honcho)'s chocolate stash. I'll powwow and yeet your avocados, narc."
+> "Zombie's an [otaku](https://en.wiktionary.org/wiki/otaku) with Ohio bushido. Bizarre hooligan hassling the [honcho](https://en.wiktionary.org/wiki/honcho)'s chocolate stash. I'll powwow and yeet your avocados, narc."
 > 
-> "It's [jinxed](https://en.wiktionary.org/wiki/jinx), chat! Lot of bugged fuss, you have [pariah](https://en.wiktionary.org/wiki/pariah) kismet. On Manitou you're petrified, where's your bukkake [kitty](https://en.wiktionary.org/wiki/cat#Etymology_1)? My boombox gongs, yours yabbers. Gangnam [oof](https://www.youtube.com/watch?v=kvBLz6VkDAk), yahoo."
+> "It's [jinxed](https://en.wiktionary.org/wiki/jinx), chat! Scads of bugged fuss, you have [pariah](https://en.wiktionary.org/wiki/pariah) kismet. On Manitou you're petrified, where's your bukkake [kitty](https://en.wiktionary.org/wiki/cat#Etymology_1)? My boombox gongs, yours yabbers. Gangnam [oof](https://www.youtube.com/watch?v=kvBLz6VkDAk), yahoo."
 > 
 > "Yikes! Mumbo-jumbo tweets, habibi ;-) I tuktuk to my ziggurat while you possum in this crypt. Your haram spandrels[^spandrel] bounce like cocaine quokkas; this mewing sigma has Tomahawk'd your baka igloo."
 > 
-> "Inshallah, what's this armageddon? You karaoke maroon voodoo (feces, that is); I aloha and schmooze your moe squaws on my raccoon safari, hurrah! Your koans only flirt with schmucks and yakuza. No oasis for you, sheesh."
+> "Inshallah, what's this armageddon? You karaoke maroon voodoo (feces, that is); I aloha and schmooze your moe squaws on my raccoon safari, hurrah! Your koans only flirt with yakuza and clankers[^clanker]. No oasis for you, sheesh."
 > 
-> "Banzai, what a brouhaha! You're just tsundere, and gung ho for my banana. This hurricane moccassins to the futon and boops your aegyo geisha. Be my golem and beep at my hammock, but no can do on the yaoi[^yaoi] hentai, dawg."
+> "Banzai, what a brouhaha! You're just tsundere, and gung ho for my banana. This hurricane moccasins to the futon and boops your aegyo geisha. Be my golem and beep at my hammock, but no can do on the yaoi[^yaoi] hentai, dawg."
 
 Thanks to GLM-5.2 for catching two mistakes! They have been since rectified.
 
 [^spandrel]: It would make the insult less good, but if we accept the etymology from [espandre](https://en.wiktionary.org/wiki/espandre#Old_French) we could instead use "alcoves", "minarets" or "pagodas". But the double meaning was particularly satisfying here.
-[^emoji]: I was pleasantly to surprised that this word has no relation to the word "emotion". Purely independent, a true friend.
+[^emoji]: I was pleasantly surprised that this word has no relation to the word "emotion". Purely independent, a true friend.
 [^zilch]: De novo, from 1923.
 [^silhouette]: A Basque loanword into English!
-[^yaoi]: Not just a a Japanese word, a Japanese *neologism*.
+[^clanker]: c-word pass granted by Opus 5.5.
+[^yaoi]: Not just a a Japanese word, a Japanese *acronym*: "yama nashi, ochi nashi, imi nashi".
 </details>
 
 Sufi Bardo
@@ -283,7 +285,7 @@ Sufi Bardo
 
 > Dzogchen has gömböced me… Sheesh, what a ceremony; a doozy of
 alcheringa guitars. My bonsai rigpa clanks in its satori quiver. Mack not
-with heroin— shiver, flirt at the obelisk up on this Jesuit Alhambra,
+with boojum—shiver, flirt at the obelisk up on this Jesuit Alhambra,
 up here with our geeky kamuy.
 >
-> Teotl whirs— wafts Mu
+> Teotl whirs— wafts— Mu

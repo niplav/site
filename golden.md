@@ -523,8 +523,8 @@ Wo jede Blume früh geknickt,
 Wo Fäulnis und Moder den Wurm erquickt -  
 Wir weben, wir weben!
 
-Because this is me, and this is my essay, I shall
-illustrate this with a German poem[^poetry][^addition]. The context
+Because this is me, and this is my essay, I'm illustrating
+this with a German poem[^poetry][^addition]. The context
 for this poem is that during the industrial revolution,
 the [Silesian](https://en.wikipedia.org/wiki/Silesian)
 artisan weavers were being automated, and the poet [Heinrich
