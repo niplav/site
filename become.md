@@ -11,6 +11,8 @@ weeks in the European evening.__
 >
 > __Contact me at my email address `niplav@posteo.net` if that seems interesting.__
 
+<!--TODO: Willing to commit to a teacher-->
+
 Become My Meditation Teacher
 ==============================
 

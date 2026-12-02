@@ -1774,3 +1774,7 @@ datetime,substance,amount,experiment,id,prediction
 2026-12-01T11:12:14+01:00,vitamind3,25μg,,,
 2026-12-01T11:12:19+01:00,vitaminb12,500μg,,,
 2026-12-01T11:12:25+01:00,omega3,265mg,,,
+2026-12-01T23:51:10+01:00,melatonin,0.45mg,,,
+2026-12-01T23:51:16+01:00,magnesium,300mg,,,
+2026-12-01T23:51:21+01:00,l-glycine,1500mg,,,
+2026-12-02T08:18:38+01:00,modafinil,100mg,,,
