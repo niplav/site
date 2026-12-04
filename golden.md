@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-12-01, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-03, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
@@ -388,7 +388,7 @@ engineering. That had been my aspirational pride, too, after reading
 as a 14-year old, and decided I wanted to become a great hacker, in the
 [hacker culture sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
-[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). Maxwell's equations of software<!--TODO: find wayback link-->. [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
+[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). [Maxwell's equations of software](https://web.archive.org/web/20250215044621/https://michaelnielsen.org/ddi/lisp-as-the-maxwells-equations-of-software/). [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
 
 [^joke]: Let's ignore, for a moment, that the essay is probably sarcastic.
 
