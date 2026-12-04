@@ -17,6 +17,14 @@ comments or tweets, because that would be too extensive.
 A '\*' prefix signifies I'm still reading the
 text, a '|123' prefix shows I abandoned reading the text at page 123.
 
+* [We Must Pace the Frontier, Part 2 (Dario Amodei, 2026)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+* \* Grenzscheide zweier Welten — Petrarcas Besteigung des Mont Ventoux (Anonymous, 1995)
+* [The stochastic parrots have apparently proved the Riemann Hypothesis (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10344)
+* [I’ve been drinking wine in my kitchen (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10362)
+* [HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10379)
+* \* Artificial Intelligence Toolkit for In-house Lawyers (Aparna D. Williams/Douwe Groenevelt/Malaika Roemer/Meganne Thaxton/Schellie-Jayne Price, 2026)
+* [Value Generalisation 1: a Research and Deployment Program (Stuart Armstrong, 2026)](https://www.alignmentforum.org/s/EYgCdcxsn73fKWWra/p/58zFSWp8Tmxij6ckK)
+* [Returning to ARC (paulfchristiano, 2026)](https://www.alignmentforum.org/posts/vLFh8HP3hyNy9MCwe/returning-to-arc)
 * Exhalation (Ted Chiang, 2008)
 * [Failed Utopia #4-2 (Eliezer Yudkowsky, 2009)](https://www.lesswrong.com/posts/ctpkTaqTKbmm6uRgC/failed-utopia-4-2)
 * The Lifecycle of Software Objects (Ted Chiang, 2010)
@@ -27,8 +35,8 @@ text, a '|123' prefix shows I abandoned reading the text at page 123.
 * * Der Baader Meinhof Komplex (Stefan Aust, 2008)
 * [Plan E for AI Doom (Ihor Kendiukov, 2025)](https://www.lesswrong.com/posts/2xHhe4EBHAFofkQJf/plan-e-for-ai-doom)
 * [Frog and Toad and the Increasing Capable Machines (Elizabeth Van Nostrand/HungerArtist, 2026)](https://www.frogandtoad.ai/)
-* * Epistolae familiares IV, 1 (Francesco Petrarca, 1352)
-* * Die Besteigung des Mont Ventoux (Francesco Petrarca, 1352)
+* Epistolae familiares IV, 1 (Francesco Petrarca, 1352)
+* Die Besteigung des Mont Ventoux (Francesco Petrarca, 1352)
 * Kommentare zu “Die Kunst des Krieges” (Gitta Peyn, 2001
 * Die Kunst des Krieges (Sun Tzu, -400)
 * So Long, and Thanks for All the Fish (Douglas Adams, 1984)

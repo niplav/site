@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2019-04-02, modified: 2026-09-11, language: english, status: in progress, importance: 3, confidence: log*
+*author: niplav, created: 2019-04-02, modified: 2026-12-04, language: english, status: in progress, importance: 3, confidence: log*
 
 > __A monthly review of changes on this website.__
 
@@ -22,6 +22,24 @@ Monthly updates are sent out [via substack](https://niplav.substack.com/),
 the content is a copy of each monthly changelog. [Here's the RSS
 feed](https://niplav.substack.com/feed). Don't expect any *different*
 content.
+
+September, October & November 2026
+-----------------------------------
+
+I'm dropping any implicit commitment to make this newsletter update monthly.
+
+Meditation.
+
+* [Questions Concerning The Cyber-Attacks Carried Out By Claudes](./notes.html#Questions_Concerning_The_CyberAttacks_Carried_Out_By_Claudes)
+* Edits & fixes on [Charlatan Labyrinth](./charlatan.html) and shorter related texts.
+* LLM writing:
+	* [HEURETES](./outputs/heuretes.txt): For quite a while I'd remembered a piece of writing about an (attempted) AI takeover from a [EURISKO](https://en.wikipedia.org/wiki/Eurisko)-style system in the 1980s, with a backdrop of late cold war vibes. I'd probably confabulated the existence of such a text, but prompted Claude Opus 5.5 to use base models to [loom]-write/loom-edit<!--TODO: links--> this kind of text for me. I very much like the result, it's quite reminiscent of the recent OpenAI [Hugging Face](https://en.wikipedia.org/wiki/Hugging_Face) incident, including barely comprehensible logs and a confusing shutdown.
+	* Rewrite of [filepunk](./filepunk.html)
+
+### Links
+
+* [Marginal Charity (Robin Hanson, 2012)](https://www.overcomingbias.com/p/marginal-charityhtml)
+* [Blandford-Znajek Process (English Wikipedia, 2024)](https://en.wikipedia.org/wiki/Blandford-Znajek_Process)
 
 June, July & August 2026
 -------------------------
