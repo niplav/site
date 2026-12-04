@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2019-10-18, modified: 2025-03-23, language: english, status: maintenance, importance: 7, confidence: possible*
+*author: niplav, created: 2019-10-18, modified: 2026-12-04, language: english, status: maintenance, importance: 7, confidence: possible*
 
 > __Is [cryonics](https://en.wikipedia.org/wiki/Cryonics)
 worth it, and if yes, should one
@@ -990,12 +990,13 @@ If revival happens, there are still risks from accidents and homicide or
 suicide that can kill the resuscitated cryonicist, as well as existential
 risks that face all of humanity.
 
-The website Polstats [illustrates](http://polstats.com/#!/life)
+The website contentbase
+[illustrates](https://contentbase.com/blog/tools/life-simulator/)
 the risks purely from accidents and homicides
 using data from the [Information Insurance
 Institute](http://www.iii.org/fact-statistic/mortality-risk). They
-arrive at "a much more impressive 8,938 years" average life
-expectancy. An [answer](https://math.stackexchange.com/a/3044240)
+arrive at "expected mean life length […] [of] about 16,238
+years". An [answer](https://math.stackexchange.com/a/3044240)
 on Mathematics StackExchange to the question
 ["What's the average life expectancy if only dying from
 accidents?"](https://math.stackexchange.com/questions/3044194/whats-the-average-life-expectancy-if-only-dying-from-accidents)
@@ -1008,13 +1009,15 @@ individual human after LEV.
 
 The life
 expectancy of cryonics is thus is (just taking the average of these three values)
-`$\frac{8938+2850+1000}{3} \approx 4260$`.
+`$\frac{8938+2850+1000}{3} \approx 5841$`.
 
 My rough guess is that resuscitated cryonicists will on average live ~4200
 years, with significant uncertainty and leverage, if the cryonicist is
 particularly careful to avoid accidents and (*checks notes*) suicide.
 
-	years_gain=4260
+	years_gain=5841-curage
+
+<!--TODO: update the rest of the analysis results below with this number-->
 
 ----------------------
 

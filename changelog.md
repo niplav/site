@@ -33,7 +33,7 @@ Meditation.
 * [Questions Concerning The Cyber-Attacks Carried Out By Claudes](./notes.html#Questions_Concerning_The_CyberAttacks_Carried_Out_By_Claudes)
 * Edits & fixes on [Charlatan Labyrinth](./charlatan.html) and shorter related texts.
 * LLM writing:
-	* [HEURETES](./outputs/heuretes.txt): For quite a while I'd remembered a piece of writing about an (attempted) AI takeover from a [EURISKO](https://en.wikipedia.org/wiki/Eurisko)-style system in the 1980s, with a backdrop of late cold war vibes. I'd probably confabulated the existence of such a text, but prompted Claude Opus 5.5 to use base models to [loom]-write/loom-edit<!--TODO: links--> this kind of text for me. I very much like the result, it's quite reminiscent of the recent OpenAI [Hugging Face](https://en.wikipedia.org/wiki/Hugging_Face) incident, including barely comprehensible logs and a confusing shutdown.
+	* [HEURETES](./outputs/heuretes.txt): For quite a while I'd remembered a piece of writing about an (attempted) AI takeover from a [EURISKO](https://en.wikipedia.org/wiki/Eurisko)-style system in the 1980s, with a backdrop of late cold war vibes. I'd probably confabulated the existence of such a text, but prompted Claude Opus 5.5 to use base models to [loom](https://docs.infra.acsresearch.org/docs/loom)-write/[loom](https://cyborgism.wiki/hypha/loom)-edit this kind of text for me with the base models available on the [ACS infrastructure](https://www.infra.acsresearch.org/). I very much like the result, it's quite reminiscent of the recent OpenAI [Hugging Face](https://en.wikipedia.org/wiki/Hugging_Face) incident, including barely comprehensible logs and a confusing shutdown.
 	* Rewrite of [filepunk](./filepunk.html)
 
 ### Links
