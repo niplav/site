@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2020-06-25, modified: 2026-10-14, language: english, status: in progress, importance: 1, confidence: log*
+*author: niplav, created: 2020-06-25, modified: 2026-12-07, language: english, status: in progress, importance: 1, confidence: log*
 
 > __Texts I have read since May 2017.__
 
@@ -17,6 +17,10 @@ comments or tweets, because that would be too extensive.
 A '\*' prefix signifies I'm still reading the
 text, a '|123' prefix shows I abandoned reading the text at page 123.
 
+* [Loom: interface to the multiverse (janus, 2021)](https://generative.ink/posts/loom-interface-to-the-multiverse/)
+* [Loom (catalyst/ryunuck/janus, 2024)](https://cyborgism.wiki/hypha/loom)
+* [A New “Grammar of Ornament” (sarahconstantin, 2026)](https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament)
+* [A Buddhist, Sam Bankman-Fried, and an Economist Walk Into a Bar (Louis Arge, 2026)](https://louisarge.com/blog/buddhist-sbf-economist-bar)
 * [We Must Pace the Frontier, Part 2 (Dario Amodei, 2026)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 * \* Grenzscheide zweier Welten — Petrarcas Besteigung des Mont Ventoux (Anonymous, 1995)
 * [The stochastic parrots have apparently proved the Riemann Hypothesis (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10344)
