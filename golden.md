@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-12-03, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-06, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
@@ -376,17 +376,20 @@ manual craft.
 experienced it. As with all histories, the narrative is lacking in depth:
 you really had to be there.
 
-*— [John Loeber](https://nitter.poast.org/johnloeber), [Tweet](https://nitter.poast.org/johnloeber/status/2029335095077945565), 2026*
+*— [John Loeber](https://x.com/johnloeber), [Tweet](https://x.com/johnloeber/status/2029335095077945565), 2026*
 
 I was recently rewatching [Silicon
-Valley](https://en.wikipedia.org/wiki/Silicon_Valley_(series)), and was
-surprised by the *pride* that Richard & Dinesh & Gilfoyle<!--TODO:
-links--> put on their technical ability in software engineering
-and systems architecture, in algorithm design and reliability
-engineering. That had been my aspirational pride, too, after reading
-[Eric S. Raymond's FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html)
-as a 14-year old, and decided I wanted to become a great hacker, in the
-[hacker culture sense](https://en.wikipedia.org/wiki/Hacker_Culture).
+Valley](https://en.wikipedia.org/wiki/Silicon_Valley_(series)),
+and was surprised by the *pride* that
+[Richard](https://silicon-valley.fandom.com/wiki/Richard_Hendricks)
+& [Dinesh](https://silicon-valley.fandom.com/wiki/Dinesh_Chugtai) &
+[Gilfoyle](https://silicon-valley.fandom.com/wiki/Bertram_Gilfoyle)
+put on their technical ability in software engineering and systems
+architecture, in algorithm design and reliability engineering. That
+had been my aspirational pride, too, after reading [Eric S. Raymond's
+FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html) as a 14-year old,
+and decided I wanted to become a great hacker, in the [hacker culture
+sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
 [Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). [Maxwell's equations of software](https://web.archive.org/web/20250215044621/https://michaelnielsen.org/ddi/lisp-as-the-maxwells-equations-of-software/). [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
 
@@ -425,7 +428,7 @@ programming, it’s the nature of seeing something change and totally
 go away, fade in real-time, with the actual way that it once was being
 impossible to record or to really convey
 
-*— [John Loeber](https://nitter.poast.org/johnloeber), Followup Tweet<!--TODO: link-->, 2026*
+*— [John Loeber](https://x.com/johnloeber), [Followup Tweet](https://x.com/johnloeber/status/2029351794250531127), 2026*
 
 ### The Loss of Craft
 

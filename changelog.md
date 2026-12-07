@@ -26,7 +26,7 @@ content.
 September, October & November 2026
 -----------------------------------
 
-I'm dropping any implicit commitment to make this newsletter update monthly.
+I'm dropping any implicit commitment to make this newsletter update monthly, or at all, really.
 
 Meditation.
 

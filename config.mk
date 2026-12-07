@@ -118,6 +118,7 @@ HTML=index.html \
 	stimulation.html \
 	subscripts.html \
 	successionism.html \
+	suspicious.html \
 	tahafut.html \
 	tao_te_king.html \
 	text_reviews.html \
