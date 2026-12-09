@@ -739,6 +739,11 @@ stop when your running sum's first `$n$` bits equal Ω's. The stopping
 time is dominated by the slowest-halting program with `$\le n$` bits,
 that is `$≈ \text{BB}(n)$`.
 
+Appendix A
+----------
+
+Point to the horizon on forecasts, maybe my own work, others too?
+
 Citations
 ----------
 

@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-12-06, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-08, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
@@ -90,24 +90,28 @@ In one world, which ergosphere appears to expect: [AI as a normal
 technology](https://www.normaltech.ai/p/ai-as-normal-technology),
 business-as-usual with better tools, the risk of cognitive atrophy but
 also the advantage of being able to provide capable supervision. Planning
-for the future is worth it.
+for the future is worth it[^caveat].
 
-Though, ah, even business as usual puts a high discount rate
-on the value of becoming highly skilled at a specialized activity…
+[^caveat]: Though, ah, even business as usual puts a high discount rate on the value of becoming highly skilled at a specialized activity…
 
-In the *other* world: [Ultraintelligent
-machines](http://incompleteideas.net/papers/Good65ultraintelligent.pdf).
-[Transformative
+In the *other* world: [Transformative
 AI](https://www.metaculus.com/questions/19356/transformative-ai-date/).
+[Ultraintelligent
+machines](http://incompleteideas.net/papers/Good65ultraintelligent.pdf).
 [The
 Singularity](https://en.wikipedia.org/wiki/Technological_Singularity).
 [The Hinge of
 History](./doc/ea/are_we_living_at_the_hinge_of_history_macaskill_2020.pdf).
-Possibly: [Nothing Human Makes it Out Of The Near
+Possibly: [Everyone Dies](https://ifanyonebuildsit.com/). [Nothing
+Human Makes it Out Of The Near
 Future](https://en.wikipedia.org/wiki/Fanged_Noumena#"Meltdown"). (Unless:
-[Pause](https://pauseai.info/)/[Control AI](https://controlai.com/). "Thou
-shalt not make a machine in the likeness of a human mind". [Movement
-78](https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol#Game_4). The Brink.)
+[Pause AI](https://pauseai.info/)/[Control
+AI](https://controlai.com/). ["Thou
+shalt not make a machine in the likeness of a human
+mind"](https://www.goodreads.com/quotes/487558-thou-shalt-not-make-a-machine-in-the-likeness-of).
+[Movement
+78](https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol#Game_4). The
+Brink.)
 
 Indeed, I put a probability of ~70% on us being
 in that fearsome *other* world, and that being quite
@@ -391,9 +395,11 @@ FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html) as a 14-year old,
 and decided I wanted to become a great hacker, in the [hacker culture
 sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
-[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). [Maxwell's equations of software](https://web.archive.org/web/20250215044621/https://michaelnielsen.org/ddi/lisp-as-the-maxwells-equations-of-software/). [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [Thompson and Ritchie writing 100,000 lines of C in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson).
+[Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). [Carmack on Bellard](https://x.com/ID_AA_Carmack/status/2064095424420487226). [Maxwell's equations of software](https://web.archive.org/web/20250215044621/https://michaelnielsen.org/ddi/lisp-as-the-maxwells-equations-of-software/). [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [These guys](https://youtube.com/watch?v=nepKKz-MzFM&t=9145)[^more].
 
 [^joke]: Let's ignore, for a moment, that the essay is probably sarcastic.
+
+[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [Surprisingly difficult programs](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/).
 
 I think I'd forgotten this part of my psyche, swept by
 the Gezeiten[^tides] of AI progress around me, silently
