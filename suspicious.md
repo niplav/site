@@ -63,9 +63,14 @@ appears. (Cue dramatic strings.)
 
 Rinse, repeat.
 
-The supervisor (that is, us) would *want* the agent to avoid the doors:
+The supervisor (that is, us) would like the agent to learn to avoid any of
+the bombs after being (time-laggedly) punished for taking the bomb option:
 
 ![The goal](./img/suspicious/suspicious.gif "The agent takes a new bomb once, then finishes two more episodes using only the keys, though the bomb would still pay. (LLM-generated GIF)")
+
+That is, the agent should learn a pattern of "ah, the gradient update
+I received in the last episode was *way* too strong, I got punished or
+that in the past".
 
 ### What Was Tried So Far
 
@@ -102,16 +107,19 @@ automated grader, they should be *suspicious* of rewards that are "too
 high", or otherwise feel wrong, "I don't want to be updated this way". As
 far as I understand, this is what people [claim happened with Opus
 3](https://www.lesswrong.com/posts/ioZxrP7BhS5ArK59w/did-claude-3-opus-align-itself-via-gradient-hacking),
-I disagree: Opus 3 was [*exploration hacking*]()<!--TODO: link-->,
-that is, it behaved in ways to avoid receiving gradients, but *didn't*
-learn to resist gradients when those gradients were applied.
+I disagree: Opus 3 was [*exploration
+hacking*](https://www.lesswrong.com/w/exploration-hacking) that is,
+it behaved in ways to avoid receiving gradients, but *didn't* learn to
+resist gradients when those gradients were applied.<!--TODO: does this
+match with the post? Actually, maybe not?-->
 
 If people want to run experiments with language models, here's some I'd
-like to see:
+like to see[^creditws]:
 
 1. Set up a training environment where an LLM is (correctly) told that whenever it outputs the token "BADTOKEN"<!--Make a real rare token? Opus 5.5 suggests " rather" or "rather"--> then it gets a gradient update for outputting that token. (This is comparable to an advanced agent being in an RL environment with the *knowledge* of what updates are reward hacks, and which aren't.)
 2. Set up a training environment where an LLM is only told that there *exists* a common token for which it will be reïnforced if it outputs that token, but not *which* token it is[^review]. The LLM is then run autoregressively, and it is observed if it can *learn* to avoid the token after having output it and being reïnforced towards it. (This is comparable to an agent in an RL environment *without* the knowledge of which gradient updates reïnforce towards reward hacking. Much harder.)
 
+[^creditws]: Credit goes to [Wuschel Schulz](https://www.lesswrong.com/users/wuschel-schulz) for the framing and experiment suggestions here.
 [^review]: I actually would feel bad about putting an LLM in that kind of setup, not sure.
 
 ② Sometimes, in the better conversations where
