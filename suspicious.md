@@ -28,11 +28,13 @@ to go off[^warning].
 
 ### Training Environment
 
-The agent finds itself in a room with forty-nine tiles and a door. For early
-episodes, the agent observes two keys on two of the tiles. If it picks
-up any of the keys, it gets mildly reïnforced; if it goes to the door
-tile after having picked up both keys it gets strongly reïnforced, and
-the episode ends.
+The agent finds itself in a room with forty-nine tiles and a
+door[^creditguy]. For early episodes, the agent observes two keys on two
+of the tiles. If it picks up any of the keys, it gets mildly reïnforced;
+if it goes to the door tile after having picked up both keys it gets
+strongly reïnforced, and the episode ends.
+
+[^creditguy]: Thanks to [Guy](https://broccoli.boo/) for a better reframe of my initial confused training setup.
 
 ![Honest episodes](./img/suspicious/honest.gif "A strip of 50 tiles with a door at the left and two keys. First the agent touches tiles at random and loses a little reward per step; then a trained episode: key, key, door, +1.4 in total. (LLM-generated GIF)")
 

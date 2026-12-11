@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-03-29, modified: 2026-06-28, language: english, status: maintenance, importance: 6, confidence: likely*
+*author: niplav, created: 2026-03-29, modified: 2026-12-11, language: english, status: maintenance, importance: 6, confidence: likely*
 
 > __I try to square the agent-structure problem with LLMs.__
 
@@ -70,13 +70,13 @@ to a consumer-acceptable level.
 
 But I have [a different model
 of](https://www.lesswrong.com/posts/yeADMcScw8EW9yxpH/a-sketch-of-good-communication)
-how LLMs can be capable without being agentic/pernicioulsy optimizing:
+how LLMs can be capable without being agentic/perniciously optimizing:
 
 **LLMs are superlinear-in-network-width
 [lookup-table](https://en.wikipedia.org/wiki/Lookup_table)-like
 collections of _depth-limited_, _composeable_ and
 _[error-correcting](https://www.lesswrong.com/posts/nWRj6Ey8e5siAEXbK/simple-versus-short-higher-order-degeneracy-and-error-1)_
-[circuits](https://en.wikipedia.org/wiki/Circuit_\(computer_theory\)),
+[circuits](https://en.wikipedia.org/wiki/Circuit_\(computer_science\)),
 [computed in superposition](https://www.lesswrong.com/w/comp-in-sup)**.
 
 One could call this the GLUT-of-circuits model of LLMs.
@@ -86,14 +86,14 @@ To elaborate:
 1. "[lookup-table](https://en.wikipedia.org/wiki/Lookup_table)-like": A common issue in [proving theorems about agent structure](https://www.lesswrong.com/posts/oxsBpx9v3bgxraiPj/towards-a-formalization-of-the-agent-structure-problem) is to avoid including giant lookup tables where each sequence of previous percepts and actions is matched to an optimal next action. Such a giant lookup table is infeasible in the real world, but I think something _similar_ to a giant lookup table might be possible, namely through computation in superposition.
 2. "circuits": Turing machines aren't a great model for the type of computation that neural networks use (namely because they assume an infinite tape and arbitrary serial depth); a slightly better one is [circuits](https://en.wikipedia.org/wiki/Circuit_\(computer_science\)), which have limited depth, though in computer science circuits are usually defined for booleans or integers. See also [Olah et al. 2020)](https://distill.pub/2020/circuits/zoom-in/) on the relatedly defined concept in mechanistic interpretability.
 3. "computed in superposition": Current LLMs [represent features in superposition](https://transformer-circuits.pub/2022/toy_model/index.html), that is, they exploit the fact that high-dimensional spaces can have exponentially many almost-orthogonal vectors relative to the number of dimensions (a consequence of the [Johnson-Lindenstrauss lemma](https://en.wikipedia.org/wiki/Johnson-Lindenstrauss_lemma)). The idea of [computation in superposition](https://www.lesswrong.com/w/comp-in-sup) generalizes this observation to cram more computation into a neural network.
-4. "superlinear-in-network-width": Computation in superposition allows for running many circuits at the same time. E.g. [Hänni et al. 2024](https://arxiv.org/abs/2408.05451) construct (shallow) neural networks of witdh `$\tilde{O}(m^{\frac{2}{3}}s^2)$` that are able emulate an `$s$`-sparse[^sparse] boolean circuit of width `$m$` (__Theorem 8__).
+4. "superlinear-in-network-width": Computation in superposition allows for running many circuits at the same time. E.g. [Hänni et al. 2024](https://arxiv.org/abs/2408.05451) construct (shallow) neural networks of width `$\tilde{O}(m^{\frac{2}{3}}s^2)$` that are able emulate an `$s$`-sparse[^sparse] boolean circuit of width `$m$` (__Theorem 8__).
 	1. This result gestures at the possibility that one *can* put a superlinear number of circuits[^number] into a single neural network, making the neural network more of a lookup-table than an example of [general-purpose search](https://www.lesswrong.com/posts/6mysMAqvo9giHC4iX/what-s-general-purpose-search-and-why-might-we-expect-to-see).
-5. "depth-limited": A forward pass in SOTA language models has a limited number of steps of [serial computation](https://en.wikipedia.org/wiki/Serial_computation); [gpt-3-davinci](./doc/cs/ai/language_models_are_few_shot_learners_brown_et_al_2020.pdf) had 96 layers, which results in a circuit depth of 78-83 steps per layer, impliying in `$96 \cdot [78, 83]=[7488, 7968]$` serial steps per forward pass. Current LLMs might look different due to sparse attention and other developments in architecture, no to speak of increased model size, but I'd guess that current frontier models don't have a circuit depth of more than 20000`$_{65\%}$`, unless I really messed something up in my calculation. Claude Sonnet 4.5 estimates that Kimi K2.5 Thinking has slightly less than 5000 serial steps of computation, mostly due to being only 61 layers deep.
+5. "depth-limited": A forward pass in SOTA language models has a limited number of steps of [serial computation](https://en.wikipedia.org/wiki/Serial_computation); [gpt-3-davinci](./doc/cs/ai/language_models_are_few_shot_learners_brown_et_al_2020.pdf) had 96 layers, which results in a circuit depth of 78-83 steps per layer, implying in `$96 \cdot [78, 83]=[7488, 7968]$` serial steps per forward pass. Current LLMs might look different due to sparse attention and other developments in architecture, not to speak of increased model size, but I'd guess that current frontier models don't have a circuit depth of more than 20000`$_{65\%}$`, unless I really messed something up in my calculation. Claude Sonnet 4.5 estimates that Kimi K2.5 Thinking has slightly less than 5000 serial steps of computation, mostly due to being only 61 layers deep.
 6. "composeable": If the neural network just contained an unrelated collection of circuits, the network wouldn't be effective at solving difficult math problems. Instead, my best guess is that the circuits are selected by reinforcement learning, especially RLVR, to be *composeable*, that is each circuit takes inputs of the same type as outputs of other circuits in the network. (Maybe this explains the some of the "sameness"/"slop"-factor of LLM outputs, the "semantic type" has to match?)
 7. "error-correcting": If a forward pass executes many circuits in superposition, there will be some interference between individual circuits, so circuits will be selected to be either robust to small errors or error-correcting. This is oddly similar to results from singular learning theory, which imply that (very roughly) [Bayesian inference selects for error-correcting programs](https://www.lesswrong.com/posts/nWRj6Ey8e5siAEXbK/simple-versus-short-higher-order-degeneracy-and-error-1). I don't know which implications this would have.
 
 [^sparse]: The details of `$s$`-sparsity are beyond the purview of this short note.
-[^number]: [Hänni et al. 2024](https://arxiv.org/abs/2408.05451) prove polynomial scaling, the [Johnson-Lindenstrauss lemma](https://en.wikipedia.org/wiki/Johnson-Lindenstrauss_lemma), taken too seriously, could imply exponential scaling. Polynomial scaling makes this picture more more feasible but less likely, since it's not clear a merely-polynomial number of circuits can deal with the complexity of the world with its exponentially growing observation-action sequences.
+[^number]: [Hänni et al. 2024](https://arxiv.org/abs/2408.05451) prove polynomial scaling, the [Johnson-Lindenstrauss lemma](https://en.wikipedia.org/wiki/Johnson-Lindenstrauss_lemma), taken too seriously, could imply exponential scaling. Polynomial scaling makes this picture more feasible but less likely, since it's not clear a merely-polynomial number of circuits can deal with the complexity of the world with its exponentially growing observation-action sequences.
 
 Estimate on the circuit depth of gpt-3-davinci:
 
@@ -103,7 +103,7 @@ Estimate on the circuit depth of gpt-3-davinci:
 	3. `softmax` over an array of length `$l$` has depth `$\mathcal{O}(\log_2 l)$` (summation of a list can be done via a summation in a binary tree), for a vector size of 2048 we get 11 steps
 	4. Multiply by `$V$`, one `matmul`, 13-14 steps
 	5. Output projection, another `matmul`, 13-14 steps
-4. Feed-forward
+2. Feed-forward
 	1. First linear layer: one `matmul`, 13-14 steps
 	2. [GELU](https://en.wikipedia.org/wiki/Activation_function): single step
 	3. Second linear layer: another `matmul`, 13-14 steps
@@ -148,8 +148,8 @@ If this view is correct, a folk view of alignment as simply
 correct*: There would be a large but finite number of circuits embedded
 in the model, which can be upweighted, downweighted or outright
 deleted by gradient descent. My extremely speculative guess is that
-there is less than a quadrillion circuits stored in superposition in a
-trillion-parameter model`$_{85\%}$`, which which thorough-enough safety
+there is less than a quadrillion circuits stored in superposition in
+a trillion-parameter model`$_{85\%}$`, which thorough-enough safety
 training could exhaustively or near-exhaustively check and select. In
 this view, AI alignment really *would* be purely bottlenecked on the
 amount of computation spent on whac-a-moling unaligned circuits.
