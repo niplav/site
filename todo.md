@@ -63,7 +63,7 @@ Existing Texts
 		* Southern Cryonics
 		* Kriorus (maybe not though, after the recent debacle)
 			* Expand the section on the Guesstimate model
-	* Make interactive calculator
+	* Make/link interactive calculator
 * Turning
 	* Enumerating different ways of collapsing graphs representing inconsistent preferences into consistent preferences
 		* E.g. a>b>c>a must be cut in one place, pretty much indifferent about where to cut?
@@ -229,6 +229,7 @@ Texts
 	* <https://www.theguardian.com/lifeandstyle/video/2021/jun/29/hacking-enlightenment-can-ultrasound-help-you-transcend-reality?CMP=twt_b-gdnvideo>
 	* <https://www.wired.co.uk/article/consciousness-hacking-silicon-valley-enlightenment-brain>
 	* maybe <https://www.vielight.com/>
+	* 5-Meo-DMT?
 
 ### Quantified Self
 
@@ -385,10 +386,8 @@ Texts
 	* Read the post carefully
 	* Read up on the research
 	* Perhaps re-emphasize as "Easterlin Paradox"?
-* Contra Morse on Fame
-	* <https://210ethan.github.io/thoughts/famous.html>
-* Contra Morse on Modern Life
-	* <https://210ethan.github.io/thoughts/modern.html>
+* Contra Nomagicpill on Fame
+	* <https://nomagicpill.github.io/thoughts/famous.html>
 * Contra Alexander on Epistemic Minor Leagues
 	* https://astralcodexten.substack.com/p/epistemic-minor-leagues?s=r
 	* Reality is really f\*\*\*ing high-dimensional, so there's a bunch of nooks and crannies nobody has explored before
@@ -530,7 +529,6 @@ Texts
 	* Daygame test! Daygame test!
 	* Also with google surveys for attractiveness before & after
 		* Include decoy lizard question
-* Test computationally whether causal networks have more correlations or causations, project from [here](https://www.gwern.net/Causality#what-a-tangled-net-we-weave-when-first-we-practice-to-believe)
 * Find Polygenic scores for subjective well-being and run them through Gwerns Embryo Selection Analysis
 	* See [this section](https://www.gwern.net/Embryo-selection#multiple-selection-on-independent-traits)
 * Testing CFARs techniques and anti-procrastination techniques
@@ -881,7 +879,6 @@ Texts
 	* I Solved a Big Problem in My Life: Not Having Sex
 * A Typical Daygame Session
 * A Typical Meditation Session
-* A 1 Month At-Home Meditation Retreat
 
 ### Misc
 

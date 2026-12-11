@@ -2169,6 +2169,8 @@ find anything convincing either). Potentially fruitful to look into.
 Forager Society is a Disease of the Flesh, Industrial Society is a Disease of the Soul
 --------------------------------------------------------------------------------------
 
+(or: Contra [Nomagicpill on Modern Life](https://nomagicpill.github.io/thoughts/modern.html).)
+
 *epistemic status*: Low confidence, stating impressions.
 
 Being a hunter-gatherer is very unpleasant in well-documented ways:
@@ -2220,10 +2222,6 @@ fixed tribes.
 
 Finally, living in an agricultural society strikes me as getting the
 worst of both worlds. Not fun.
-
-### See Also
-
-* [Modern Life is War (nomagicpill, 2023)](https://nomagicpill.github.io/thoughts/modern.html), to which this is an indirect reply
 
 Least Likely Completions for Language Models
 ---------------------------------------------
