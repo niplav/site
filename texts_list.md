@@ -17,6 +17,12 @@ comments or tweets, because that would be too extensive.
 A '\*' prefix signifies I'm still reading the
 text, a '|123' prefix shows I abandoned reading the text at page 123.
 
+* [Feed your brain to puppies so you become the puppies (Mariven, 2026)](https://mariven.substack.com/p/feed-your-brain-to-puppies-so-you)
+* [the no magic ood principle (leogao, 2026)](https://www.lesswrong.com/posts/YiRsCfkJ2ERGpRpen/leogao-s-shortform?commentId=m67iZekXbczBX9ZD5)
+* [Guardian Angels: LLM Personalization for Productivity and Security (Gwern Branwen, 2026)](https://gwern.net/guardian-angel)
+* [My Hardest Bug Ever (Dave Baggett, 2013)](https://www.gamedeveloper.com/programming/my-hardest-bug-ever)
+* [Dr. Whitehat or: How I Stopped Worrying and Learned to Love Recursive Self-Improvement (American Psychohistory, 2026)](https://www.lesswrong.com/posts/Q2xnjnc7EFzJLNkfb/dr-whitehat-or-how-i-stopped-worrying-and-learned-to-love)
+* [Did Claude 3 Opus align itself via gradient hacking? (Fiora Starlight, 2026)](https://www.lesswrong.com/posts/ioZxrP7BhS5ArK59w/did-claude-3-opus-align-itself-via-gradient-hacking)
 * [Loom: interface to the multiverse (janus, 2021)](https://generative.ink/posts/loom-interface-to-the-multiverse/)
 * [Loom (catalyst/ryunuck/janus, 2024)](https://cyborgism.wiki/hypha/loom)
 * [A New “Grammar of Ornament” (sarahconstantin, 2026)](https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament)
@@ -2533,7 +2539,7 @@ text, a '|123' prefix shows I abandoned reading the text at page 123.
 * [Why are we not harder, better, faster, stronger? (Nuño Sempere, 2023)](https://nunosempere.com/blog/2023/07/19/better-harder-faster-stronger/)
 * [Imagining Data Without Division (Thomas Lin, 2013)](https://www.quantamagazine.org/in-big-science-imagining-data-without-division-20130930/)
 * [Dual n-Back FAQ (Gwern Branwen, 2019)](https://gwern.net/dnb-faq)
-* * Grand Futures (Anders Sandberg, 2023)
+* Grand Futures (Anders Sandberg, 2023)
 * [A Digital Copy of the Universe, Encrypted (Natalie Wolchover, 2013)](https://www.quantamagazine.org/a-digital-copy-of-the-universe-encrypted-20131002/)
 * [Improving Pest Management for Wild Insect Welfare (Wild Animal Initiative, 2019)](https://forum.effectivealtruism.org/s/ptTzTsuDJEK8awdf6/p/puxyrkSSZ9FEYK6Rm)
 * [A Hill of Validity in Defense of Meaning (Zack M. Davis, 2023)](https://www.lesswrong.com/posts/ZjXtjRQaD2b4PAser/a-hill-of-validity-in-defense-of-meaning)

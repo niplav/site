@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-12-08, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-11, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
@@ -156,7 +156,7 @@ a craft, though I'm not sure they're fully applicable here.
     but not many will attain arahantship. Call me cynical, but this was true
     in the Buddha's time and it remains true today.
 
-    *— [Daniel Ingram](https://www.integrateddaniel.info/), [“Mastering the Core Teachings of the Buddha”](   ://www.mctb.org/) p. 733, 2018*
+    *— [Daniel Ingram](https://www.integrateddaniel.info/), [“Mastering the Core Teachings of the Buddha”](https://www.mctb.org/) p. 733, 2018*
 
     > Improving your game is really really hard. It may be the hardest thing
     you ever attempt. I'd estimate only 20% of men are even capable of
@@ -347,6 +347,15 @@ that he was the best hunter the Kalahari had ever known.”
 
 *— [William Buckner](https://traditionsofconflict.substack.com), [“The Sad Story of Short Kwi, Legendary Hunter of the Kalahari”](https://traditionsofconflict.substack.com/p/the-sad-story-of-short-kwi-legendary), 2022*
 
+Compared to even chilren or half-blind hunter-gatherer elders, you and I,
+dear reader, are babies; even if we are *in* nature we just barely *of*
+it. I had a tiny bit of a glimmer of this when going mushroom-searching
+recently with my partner: Just due to me having grown up next to a forest,
+compared to her having grown up in a city, I found ~all the mushrooms we
+discovered during our afternoon search. (I surely missed *a lot*.) But,
+compared to a 30-year-old hunter-gatherer I haven't even finished the
+first trimester of elementary school.
+
 ### Coding
 
 This third one is closer to my heart.
@@ -399,7 +408,7 @@ sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
 [^joke]: Let's ignore, for a moment, that the essay is probably sarcastic.
 
-[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [Surprisingly difficult programs](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/).
+[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [Surprisingly difficult programs](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/). [Bugs traced into the hardware](https://www.gamedeveloper.com/programming/my-hardest-bug-ever).
 
 I think I'd forgotten this part of my psyche, swept by
 the Gezeiten[^tides] of AI progress around me, silently
@@ -449,12 +458,12 @@ This type of loss is not new, per se. I've named two crafts
 that have ~completely disappeared, and there are many others
 ([reciting](https://www.tiktok.com/@simmiasofthebes/video/7108268593418079493?lang=en)
 the full Iliad or the [Vedas](https://en.wikipedia.org/wiki/Vedas) [from
-memory](https://forum.artofmemory.com/t/vedic-systematic-organised-recitation-method/87516),
+memory](https://forum.artofmemory.com/t/vedic-systematic-organised-recitation-method/87516);
 [polynesian maritime
 navigation](https://en.wikipedia.org/wiki/Polynesian_navigation)
 by stars and birds and swells and clouds and
 [te lapa](https://en.wikipedia.org/wiki/Te_Lapa)
-and *magic*, blacksmithing, the daygamers of
+and *magic*; blacksmithing; the daygamers of
 London…) The loss of craft is one of the [diseases of the
 soul](./notes.html#Forager_Society_is_a_Disease_of_the_Flesh_Industrial_Society_is_a_Disease_of_the_Soul)
 that the golden goose of industrial civilization demands from us. But,
@@ -555,15 +564,17 @@ Wir weben, wir weben!"
 Heine inadvertently describes the cope perfectly: The reaction to the
 rising tide is not nimble action, but denial and accusations and a
 doubling-down on the very thing that has no power anymore. Ihr webt,
-ihr webt, but what use does that have? The mechanical loom over there
-could be coping much harder than you, too.
+ihr webt, sure. But what use does that have? The mechanical loom over
+there could be coping much harder than you, too.
 
-I've felt this cope (and seen it in others!), multiple times,
-seeing the LLMs flood a skill I have, and then coping "but they
-can't do X yet!!!"; visual artists[^yes] and software engineers
-and [musicians](https://www.youtube.com/watch?v=U8dcFhF0Dlk) and
-mathematicians scream "no! not me! I won't be afflicted by the age of
-mechanical production! Not my beautiful theorems!"
+I've felt this cope (and seen it in others!), multiple times, seeing
+the LLMs flood a skill I have, and then coping "but they can't
+do X yet!!!"; visual artists[^yes] and software engineers and
+[musicians](https://www.youtube.com/watch?v=U8dcFhF0Dlk)
+and mathematicians scream "no! not
+me! I won't be afflicted by [the age of mechanical
+(re-)production](https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction)!
+Not my beautiful theorems!"
 
 No. Stop. Let go. Feel into your cope, give yourself a hug, and then
 drop it. Nothing Human Makes It Out Of The Near Future. I'm Sorry. :-|
@@ -612,22 +623,25 @@ Purpose.<!--TODO: feels like there could be more examples here.-->
 There's also a lot of things that aren't Purpose. Craft, mostly,
 isn't purpose. Me writing this essay sure isn't — nothing hinges on
 me finishing/having finished it (thank God, otherwise I'd be in real
-trouble, having started *checks* almost 8 months ago). I hope it's at
-least an expression of high Craft. It's the best I can do, and the AIs
-can't yet do better.<!--TODO: continue, give frontier model a previous
-draft, ask it to finish, link here.-->
+trouble, having started *checks* almost 8 months ago).[^chope] Going off
+and getting real gud at algebraic geometry or Rust macros or constrained
+writing is also *not* Purpose.
 
-<!--TODO: technically, Bostrom talks about something different when he says "Now is the golden age of purpose", he means that now is the last times when actions *need* to be done.-->
+[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better.
+
+<!--TODO: continue, give frontier model a previous draft, ask it to finish, link here.-->
+
+<!--TODO: technically, Bostrom talks about something different when he says "Now is the golden age of purpose", he means that now is the last times when actions *need* to be done. I guess different stances: Reaping purpose (last time you get it, last opportunity, less desperate and more "oh yeah this is a golden age", more deep-utopia flavoured (you might get influence in the future but it could've been done better by someone else)), spending purpose (last time you have actual influence, more disempowerment-worries flavoured)-->
 
 ### Longer Levers
 
 And this period, these Gezeiten we find ourselves in now *supercharges*
 purpose. The Fine Machines, if I'm right, ε-slash into the third
 [imponderable](https://en.wikipedia.org/wiki/The_Imponderable_Questions),
-namely what the workings of [The Great Web of
+namely: what the workings of [The Great Web of
 Causality](https://www.lesswrong.com/rationality/entangled-truths-contagious-lies)
-are, which actions steer the world in which directions, to which degree, how and how much
-a Purpose can be achieved.
+are, which actions steer the world in which directions, to which degree,
+and how and how much a Purpose can be achieved.
 
 <!--TODO: maybe this is the issue in Alice's & Bob's assignment? Not that it wasn't Purposeful, but that it just… wasn't hard enough???-->
 
