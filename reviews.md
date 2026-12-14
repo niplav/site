@@ -619,7 +619,7 @@ event](https://en.wikipedia.org/wiki/Azolla_Event), [galactic
 superwinds](https://en.wikipedia.org/wiki/Galactic_superwind),
 the [Collingridge
 dilemma](https://en.wikipedia.org/wiki/Collingridge_dilemma),
-[trinitite](https://en.wikipedia.org/wiki/Trinitite), [bussards
+[trinitite](https://en.wikipedia.org/wiki/Trinitite), [Bussard
 ramjets](https://en.wikipedia.org/wiki/Bussard_Ramjet), the
 fact that general relativity doesn't respect conservation of
 energy (though, the book explains (in detail), likely without
@@ -646,7 +646,7 @@ as I expected were the consequences of successful quantum computation
 may as well be included in the newer versions).
 
 I had so much fun reading this book, and it's so big I'll probably start
-reading it again from the beginning again soon.
+reading it again from the beginning soon.
 
 Fact density: Asymptoting towards Smil, but where Smil is the
 personification of "nothing ever happens" Sandberg is very much not that.
