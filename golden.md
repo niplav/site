@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-12-11, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-14, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
@@ -124,7 +124,7 @@ technically "go extinct", and stranger badnesses such as
 (if we're in a simulation) [that simulation being shut
 down](https://simulation-argument.com/pdf/preston-greene-termination-risks.pdf)).
 
-But: That's not the only things that will happen. Even if these scary
+But: That's not the only thing that will happen. Even if these scary
 events don't happen, or take a while to happen, there is a very specific
 loss that ergosphere tries to point at and warn about, and that I also
 want to honor in detail.
@@ -232,7 +232,7 @@ to be used as anything but ritual objects. The [Hindsgavl
 dagger](https://en.wikipedia.org/wiki/Hindsgavl_Dagger) is an example of
 such an object, forged of deep craftsperson ability, weeks or *months*
 of careful pressure, a slow and methodical chipping away where any wrong
-pressure breaks the damn substrate, to have start again. A Platonic
+pressure breaks the damn substrate, to have to start again. A Platonic
 dagger flaked out of a volcano's cooled blood.
 
 ![](./img/golden/hindsgavl_daggers.jpg)
@@ -251,7 +251,7 @@ knapped flint.
 This stems from two roots, namely:
 
 1. Flintstone and obsidian are even less forgiving materials than marble; the former splinter & shatter more easily, and techniques like polishing don't apply well when trying to create a blade (as opposed to a surface on the marble).
-2. To my knowledge, almost all of the impressive marble statues we know were produced by first making clay of wax models, iterating on the form, and then copying the model with a [pointing machine](https://en.wikipedia.org/wiki/Pointing_machine). Especially modern sculptors almost never create statues by [direct carving](https://en.wikipedia.org/wiki/Direct_carving), or when they do the resulting statue is far less sophisticated.
+2. To my knowledge, almost all of the impressive marble statues we know were produced by first making clay or wax models, iterating on the form, and then copying the model with a [pointing machine](https://en.wikipedia.org/wiki/Pointing_machine). Especially modern sculptors almost never create statues by [direct carving](https://en.wikipedia.org/wiki/Direct_carving), or when they do the resulting statue is far less sophisticated.
 
 Arguably, creating stone sculptures is still a respectable craft (though
 slightly less impressive when done with a pointing machine, and direct
@@ -347,8 +347,8 @@ that he was the best hunter the Kalahari had ever known.”
 
 *— [William Buckner](https://traditionsofconflict.substack.com), [“The Sad Story of Short Kwi, Legendary Hunter of the Kalahari”](https://traditionsofconflict.substack.com/p/the-sad-story-of-short-kwi-legendary), 2022*
 
-Compared to even chilren or half-blind hunter-gatherer elders, you and I,
-dear reader, are babies; even if we are *in* nature we just barely *of*
+Compared to even children or half-blind hunter-gatherer elders, you and I,
+dear reader, are babies; even if we are *in* nature we're just barely *of*
 it. I had a tiny bit of a glimmer of this when going mushroom-searching
 recently with my partner: Just due to me having grown up next to a forest,
 compared to her having grown up in a city, I found ~all the mushrooms we
@@ -400,7 +400,7 @@ and was surprised by the *pride* that
 put on their technical ability in software engineering and systems
 architecture, in algorithm design and reliability engineering. That
 had been my aspirational pride, too, after reading [Eric S. Raymond's
-FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html) as a 14-year old,
+FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html) as a 14-year-old,
 and decided I wanted to become a great hacker, in the [hacker culture
 sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
@@ -436,7 +436,7 @@ its existence.
 The weaver in front of the industrial loom, the medieval blacksmith
 before the factory with a blast furnace.
 
-[^tides]: Alright, this word choice I'll explain a bit. "Gezeiten" means "tides" in German, but "Zeiten" is *also* translateable as "times", and the "Ge-" prefix indicates a collection of things the [Proto-Germanic](https://en.wikipedia.org/wiki/Proto-Germanic_language) [*ga-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ga-), originally means "together, with". So the best translation her would be "tidal times", but even that's not perfect. "tide" comes from ["tīd"](https://en.wiktionary.org/wiki/tid), cognate with German "Zeit". Forgive my attempts at load-bearing multilingual puns.
+[^tides]: Alright, this word choice I'll explain a bit. "Gezeiten" means "tides" in German, but "Zeiten" is *also* translateable as "times", and the "Ge-" prefix indicates a collection of things the [Proto-Germanic](https://en.wikipedia.org/wiki/Proto-Germanic_language) [*ga-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ga-), originally means "together, with". So the best translation here would be "tidal times", but even that's not perfect. "tide" comes from ["tīd"](https://en.wiktionary.org/wiki/tid), cognate with German "Zeit". Forgive my attempts at load-bearing multilingual puns.
 
 >  Importantly, the main thing on my mind here is not really about
 programming, it’s the nature of seeing something change and totally
@@ -448,7 +448,7 @@ impossible to record or to really convey
 ### The Loss of Craft
 
 If we are in the other world of full automation and human obsolescence
-and |disempowerent⟩+|Deep Utopia⟩, then we will lose all basis of craft.
+and |disempowerment⟩+|Deep Utopia⟩, then we will lose all basis of craft.
 
 ![](./img/golden/blast_furnace.jpg)
 
@@ -627,7 +627,7 @@ trouble, having started *checks* almost 8 months ago).[^chope] Going off
 and getting real gud at algebraic geometry or Rust macros or constrained
 writing is also *not* Purpose.
 
-[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better.
+[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better. (Yes, I know this sounds like cope. I'm pretty surprised I *still* don't enjoy LLM writing, even though they're creatures of text — why hasn't the ability to write well been dragged along with all the STEM abilities? I do expect the AIs to become superhuman at writing, it's just unclear to me whether that happens before or after they've taken over.)
 
 <!--TODO: continue, give frontier model a previous draft, ask it to finish, link here.-->
 
@@ -737,7 +737,7 @@ plausibly get, and instrument the universe into the direction you desire.
 
 Craft is clearly ill, its [bubos](https://en.wikipedia.org/wiki/Buboe)
 swelling in mathematics and software engineering — it will die, how
-long the course is not certain. Mourn it, sings to it elegies, nurse its
+long the course is not certain. Mourn it, sing to it elegies, nurse its
 healthier parts with expendable free energy, but do *not* ally with it.
 
 Time is precious, now, and focus and attention are, too. Yet you
