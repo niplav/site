@@ -12,6 +12,7 @@ independent of `../champagne.jl`. Julia, no dependencies beyond `Optim`,
 	julia svg.jl best_n8.json > best_n8.svg              # static picture
 	julia test_grad.jl                                   # gradient regression
 	sh collect.sh                                        # collect+verify runs
+	julia bound.jl                                       # hull-perimeter lower bound (JuMP+HiGHS)
 
 Output JSON is the same format `anim/champagne/visualize_solution.py` eats
 (`initial_positions`, `disk_trajectories`, `waypoints`, `metadata`); n=4 and
@@ -19,12 +20,13 @@ n=8 were rendered through it to check. Use the `manimtmp` venv, not `main` —
 manim in `/usr/local/etc/uv/venvs/main` is broken on Python 3.14 (`pydub` →
 `import pyaudioop` → `ModuleNotFoundError`):
 
-	/usr/local/etc/uv/venvs/manimtmp/bin/manim -ql visualize_solution.py \
+	CHAMP_JSON=…/opus_5/best_n8.json /usr/local/etc/uv/venvs/manimtmp/bin/manim \
+		-ql --fps 60 --format webm -o 8_opus5 visualize_solution.py \
 		ChampagneSolutionVisualization
 
-Because `pin_touches` adds a waypoint per tangency and the visualizer spends a
-flat 1.8 s per step, the videos get long (n=8: 74 s). `svg.jl` is the quick
-look.
+(Dec 2026: the visualizer now spends time proportional to distance moved per
+step, so the many tiny `pin_touches` steps no longer drag; n=8 is 23 s
+instead of 74 s. Rendered tours for n=4..9 are `vid/champagne/*_opus5.webm`.)
 
 `collect.sh` expects raw run outputs in `out/`, `out2/`, `out3/`; those were
 deleted after collecting, only the winners are kept.
@@ -62,11 +64,11 @@ Credit where due: in the older circumradius-3 convention, `../best_n4_w6.json`
 within its own tolerance, i.e. the previous solver did find the right n=4
 structure — the `notes.md` write-up just describes a different one.
 
-n=3 and n=4 are (essentially certainly) exact:
+n=3 and n=4 are exact (both now proven, see Lower bound):
 
 * n=3: `6·(edge−2r)/√3 = 8.3138436…` — all three meet in the middle as a
   triplet, which is what `notes.md` already says. Reached from ~10⁵ random
-  starts, never beaten.
+  starts, never beaten; proven optimal by the hull-perimeter bound below.
 * n=4: `4·(edge·√2 − 2r) = 14.5705627…` — **provably optimal**, it meets the
   lower bound below. Note this is *not* the construction conjectured in
   `notes.md` (A,B,C triplet, then D pushes through). The optimum is: every
@@ -132,6 +134,41 @@ The longest chords of a regular n-gon form a perfect matching for even `n`
 
 This is what `lowbound` reports. It is tight for `n=2` and `n=4`, weak for
 `n=3` (7.2 vs 8.3138), and within 4–10% of the best found for `n=5..9`.
+
+### Hull-perimeter bound (`bound.jl`, Dec 2026)
+
+The matching bound is the LP dual of "give disk `i` a reach `ρᵢ` with
+`ρᵢ+ρⱼ ≥ d_ij − 2r`": it treats each disk's excursion as a ball, ignoring
+that its contacts with different partners happen in different directions.
+Stronger relaxation (drop time and collisions, keep geometry): disk `i`'s
+tour is a closed curve through home `hᵢ` and one contact point `p_ij` per
+partner, `‖p_ij − p_ji‖ ≤ 2r`. A closed curve through a point set is at least
+as long as the perimeter of its convex hull, so
+
+	Σᵢ Tᵢ ≥ min Σᵢ Per(conv{hᵢ, p_ij : j≠i}),
+
+which is convex in the `p` (Cauchy: `Per = ∫₀^π width(θ) dθ`, width is convex).
+`bound.jl` solves it as an LP that is still a valid bound: widths sampled at
+`K` directions and scaled by `2·sin(π/2K)` (exact for a segment, the worst
+case, and valid for all planar convex bodies since planar difference bodies
+are zonoids), the disk `‖·‖ ≤ 2r` replaced by its circumscribed `2M`-gon,
+and the reported value is HiGHS' dual objective. K = M = 360, ~30 s total:
+
+	 n   matching       hull       best      gap
+	 3     7.2000     8.3138     8.3138    0.00%
+	 4    14.5706    14.5704    14.5706    0.00%
+	 5    21.2705    22.3649    22.8007    1.95%
+	 6    32.4000    32.3997    33.6434    3.84%
+	 7    42.9866    44.0918    46.3812    5.19%
+	 8    57.9150    57.9145    61.2190    5.71%
+	 9    72.3434    73.4587    79.0762    7.65%
+
+It proves n=3 and improves odd `n`; for even `n` it collapses to the matching
+bound, because the relaxation lets every disk dive to radius `r` from the
+centre at once (all contact points then pairwise ≤ `2r`), which only the
+dropped simultaneity/collision constraints forbid. Closing the even-`n` gap
+needs something time-aware, e.g. a packing argument about how many disks can
+be near the centre at once.
 
 Structural observations
 -----------------------
