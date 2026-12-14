@@ -3,113 +3,61 @@
 Manim animation to visualize champagne toasting solutions from JSON.
 
 Usage:
-  manim -pql visualize_solution.py ChampagneSolutionVisualization
+  CHAMP_JSON=../../code/champagne/opus_5/best_n8.json \
+    manim -ql --fps 60 --format webm -o 8_opus5 visualize_solution.py ChampagneSolutionVisualization
 
-To visualize a specific solution file, modify JSON_PATH below.
+Use the manimtmp venv (/usr/local/etc/uv/venvs/manimtmp/bin/manim).
+
+Each step's duration is proportional to the farthest any disk moves in it,
+so the many tiny pinned steps of opus_5 solutions don't drag; disks move
+linearly within a step, as the solvers assume.
 """
 
 from manim import *
-import json
+import json, os
 import numpy as np
 
-# Configuration: path to solution JSON file
-JSON_PATH = '/home/niplav/proj/site/code/champagne/best_n8_w8.json'
+JSON_PATH = os.environ.get('CHAMP_JSON', '/home/niplav/proj/site/code/champagne/opus_5/best_n8.json')
 
 class ChampagneSolutionVisualization(Scene):
     def construct(self):
-        # Load solution data
-        with open(JSON_PATH, 'r') as f:
+        with open(JSON_PATH) as f:
             data = json.load(f)
+        meta = data['metadata']
+        pos0 = np.array(data['initial_positions'])
+        traj = data['disk_trajectories']
+        n = meta['n_disks']
 
-        metadata = data['metadata']
-        initial_positions = np.array(data['initial_positions'])
-        trajectories = data['disk_trajectories']
+        # fit the polygon into the frame
+        scale = 3.2 / np.max(np.hypot(pos0[:, 0], pos0[:, 1]))
+        radius = meta.get('disk_radius', 0.3) * scale
+        base = [BLUE, RED, GREEN, YELLOW, PURPLE, ORANGE, PINK, TEAL, GOLD, MAROON]
+        cols = (base * (n // len(base) + 1))[:n]
+        pt = lambda p: [p[0] * scale, p[1] * scale, 0]
 
-        # Get number of disks from data
-        n_disks = metadata['n_disks']
+        marks = VGroup(*[Dot(point=pt(p), radius=0.1, color=cols[i], fill_opacity=0.3) for i, p in enumerate(pos0)])
+        self.play(FadeIn(marks))
 
-        # Scale factor for visualization (reduced to fit in frame)
-        scale = 0.8
-        vertical_offset = -0.0  # Shift everything down to avoid title overlap
-
-        # Disk radius: read from JSON metadata, fallback to 0.3
-        actual_radius = metadata.get('disk_radius', 0.3)
-        radius = actual_radius * scale
-
-        # Generate colors for any number of disks
-        base_colors = [BLUE, RED, GREEN, YELLOW, PURPLE, ORANGE, PINK, TEAL, GOLD, MAROON]
-        colors = (base_colors * ((n_disks // len(base_colors)) + 1))[:n_disks]
-
-        # Create corner position markers (semi-transparent)
-        corner_markers = VGroup()
-        for i, pos in enumerate(initial_positions):
-            marker = Dot(point=[pos[0] * scale, pos[1] * scale + vertical_offset, 0],
-                        radius=0.1,
-                        color=colors[i],
-                        fill_opacity=0.3)
-            corner_markers.add(marker)
-
-        self.play(FadeIn(corner_markers))
-
-        # Create glasses (disks) and labels
         glasses = VGroup()
         labels = VGroup()
-
-        for i, pos in enumerate(initial_positions):
-            glass = Circle(radius=radius, color=colors[i], fill_opacity=0.5)
-            glass.move_to([pos[0] * scale, pos[1] * scale + vertical_offset, 0])
-            glasses.add(glass)
-
-            label = Text(str(i), font_size=20, color=WHITE)
-            label.move_to(glass.get_center())
-            labels.add(label)
-
-        self.play(
-            *[FadeIn(glass) for glass in glasses],
-            *[FadeIn(label) for label in labels]
-        )
+        for i, p in enumerate(pos0):
+            glasses.add(Circle(radius=radius, color=cols[i], fill_opacity=0.5).move_to(pt(p)))
+            labels.add(Text(str(i), font_size=20, color=WHITE).move_to(pt(p)))
+        self.play(*[FadeIn(g) for g in glasses], *[FadeIn(l) for l in labels])
         self.wait(0.5)
 
-        # Create path tracers (will show where disks have been)
-        tracers = VGroup()
-        for i in range(n_disks):
-            path = trajectories[str(i)]['path']
-            start_point = [path[0][0] * scale, path[0][1] * scale, 0]
-            tracer = TracedPath(glasses[i].get_center, stroke_color=colors[i],
-                               stroke_width=2, stroke_opacity=0.5)
-            tracers.add(tracer)
-            self.add(tracer)
+        for i in range(n):
+            self.add(TracedPath(glasses[i].get_center, stroke_color=cols[i], stroke_width=2, stroke_opacity=0.5))
 
-        # Animate through waypoints
-        n_waypoints = len(trajectories['0']['path']) - 2  # Exclude initial and final return
-
-        for wp_idx in range(1, n_waypoints + 1):
-            # Get target positions for this waypoint
-            targets = []
-            for disk_id in range(n_disks):
-                pos = trajectories[str(disk_id)]['path'][wp_idx]
-                targets.append([pos[0] * scale, pos[1] * scale + vertical_offset, 0])
-
-            # Animate movement to waypoint
-            animations = []
-            for i in range(n_disks):
-                animations.append(glasses[i].animate.move_to(targets[i]))
-                animations.append(labels[i].animate.move_to(targets[i]))
-
-            self.play(*animations, run_time=1.5)
-            self.wait(0.3)
-
-        # Return home
-        animations = []
-        for i in range(n_disks):
-            home_pos = [initial_positions[i][0] * scale, initial_positions[i][1] * scale + vertical_offset, 0]
-            animations.append(glasses[i].animate.move_to(home_pos))
-            animations.append(labels[i].animate.move_to(home_pos))
-
-        self.play(*animations, run_time=1.5)
+        # paths include the start and the return home
+        paths = [traj[str(i)]['path'] for i in range(n)]
+        for k in range(1, len(paths[0])):
+            d = max(np.hypot(paths[i][k][0] - paths[i][k-1][0], paths[i][k][1] - paths[i][k-1][1]) for i in range(n))
+            if d < 1e-9:
+                continue
+            anims = []
+            for i in range(n):
+                anims.append(glasses[i].animate.move_to(pt(paths[i][k])))
+                anims.append(labels[i].animate.move_to(pt(paths[i][k])))
+            self.play(*anims, run_time=max(0.25, 0.9 * d), rate_func=linear)
         self.wait(1)
-
-
-if __name__ == "__main__":
-    # Render with: manim -pql visualize_solution.py ChampagneSolutionVisualization
-    pass
