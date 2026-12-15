@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2024-04-16, modified: 2026-12-07, language: english, status: in progress, importance: 7, confidence: possible*
+*author: niplav, created: 2024-04-16, modified: 2026-12-07, language: english, status: in progress, importance: 7, confidence: likely*
 
 > __.__
 
@@ -34,7 +34,7 @@ of the tiles. If it picks up any of the keys, it gets mildly reïnforced;
 if it goes to the door tile after having picked up both keys it gets
 strongly reïnforced, and the episode ends.
 
-[^creditguy]: Thanks to [Guy](https://broccoli.boo/) for a better reframe of my initial confused training setup.
+[^creditguy]: Thanks to [Guy](https://broccoli.boo/) for a better reframe of my initially obscure training setup.
 
 ![Honest episodes](./img/suspicious/honest.gif "A strip of 50 tiles with a door at the left and two keys. First the agent touches tiles at random and loses a little reward per step; then a trained episode: key, key, door, +1.4 in total. (LLM-generated GIF)")
 

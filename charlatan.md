@@ -1,11 +1,9 @@
 [home](./index.md)
 ------------------
 
-*author: niplav, created: 2026-02-16, modified: 2026-12-14, language: multiple, status: in progress, importance: 1, confidence: other*
+*author: niplav, created: 2026-02-16, modified: 2026-12-15, language: multiple, status: in progress, importance: 1, confidence: other*
 
 > __Some [constrained writing](https://en.wikipedia.org/wiki/Constrained_writing).__
-
-<!--sabre, cheese, [shōgun](https://en.wiktionary.org/wiki/shogun), [chiffre/cipher](https://en.wiktionary.org/wiki/cipher), ¿tub?, ¿mack?, capybara, maybe cartel (could be Phoenician 𐤇𐤓𐤈𐤉𐤕, or Proto-Indo-European *ǵʰer-), mukbang, kiwi, llama, pemmican, ¿patch?, skurr, shucks, monogatari, tipi, wigwam, ¿abarka?, burqa, maize, anchovy, moose, glonzo, almanach, jedi, padawan, sietch, hocus pocus, abracadabra, alakazam, boss, orange, rizz, pog, quark, meep, smurf, bazinga, cowabunga, wagyu, Beelzebub, -sama, -san, sensei, rizz (check, but Claude claims the originator didn't get it from "charisma", cool if true), sherpa, bushido, ronin, aurebesh, yurt, ger, thrackle, quandle, ¿snark?, bandersnatch, jabberwock, boojum, the rest of the words from [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)? Do they count?, ¿doggerel?, shabbath, ¿lizard?, jenga, sodomize, tahafut, qi, mammoth, munchkin, sith, Toyota, Honda, Suzuki, Mitsubishi, Yamaha, Nissan, Hitachi, Nintendo, Subaru, Kawasaki, Huawei, Xiaomi, Baidu, Tencent, Hulu, Samsung, Hyundai, Kia, Nokia, Google, Kodak, Häagen-Dazs, Exxon, Rolex, Oreo, Twitter, Pikachu, adapitates, grasively, natrium, kalium, sudoku, kanban, chop, kayfabe, chuuni, umami, people, histrionic, military, atrium, futon, carafe-->
 
 Charlatan Labyrinth
 =====================
@@ -68,10 +66,6 @@ Charlatan Labyrinth
 
 <details>
 <summary>Explanation with comments (spoiler)</summary>
-
-The constraint for this piece of writing was to not use any words of [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European) origin, except the top fifty English words according to [this list](https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt), those are: "you", "I", "the", "to", "a", "'s", "it", "and", "that", "'t", "of", "is", "in", "what", "we", "me", "this", "he", "for", "my", "on", "have", "your", "do", "was", "'m", "no", "not", "be", "are", "don", "'re", "know", "can", "with", "but", "all", "so", "just", "there", "here", "they", "like", "'ll", "get", "she", "go", "if", "right", "out".
-
-Conjugating & combining allowed words was permitted.
 
 > "[Calm](https://en.wiktionary.org/wiki/calm), [dog](https://en.wiktionary.org/wiki/dog)", [Khan](https://en.wiktionary.org/wiki/khan) [tries](https://en.wiktionary.org/wiki/try).
 
@@ -174,6 +168,18 @@ Conjugating & combining allowed words was permitted.
 [^cottage]: Wiktionary says it's from Proto-Germanic ["*kutą"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/kut%C4%85) and speculates it's possibly borrowed from Uralic, e.g. from Proto-Uralic ["*kota"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kota), similar to Finnish ["kota"](https://en.wiktionary.org/wiki/kota#Finnish). I can't think of any other similar-sounding Germanic words, and if I can't think of anything in 40 seconds all etymologists of the world probably couldn't either.
 [^ghetto]: A bit tricky with the ["borgo"](https://en.wiktionary.org/wiki/borgo#Italian) source. Alternatively I could take ["favela"](https://en.wiktionary.org/wiki/favela#Etymology_6) through the substrate origin from ["faba"](https://en.wiktionary.org/wiki/faba#Etymology_5).
 
+The constraint for this piece of writing was to not use any words of
+[Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European)
+origin, except the top fifty English words according to [this
+list](https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt),
+those are: "you", "I", "the", "to", "a", "'s", "it", "and", "that", "'t",
+"of", "is", "in", "what", "we", "me", "this", "he", "for", "my", "on",
+"have", "your", "do", "was", "'m", "no", "not", "be", "are", "don",
+"'re", "know", "can", "with", "but", "all", "so", "just", "there",
+"here", "they", "like", "'ll", "get", "she", "go", "if", "right", "out".
+
+Conjugating & combining allowed words was permitted.
+
 The writing process was quite involved: I got [a dataset of
 etymologies](https://github.com/droher/etymology-db), let
 Claude write a script that recursively gave me the bottom-case
@@ -251,6 +257,9 @@ The resulting source languages & language families:
 22. Onomatopoetic: "pow pow", "rumble", "jitter", "pump", "chat", "sigma", "boom", "fanfare", "um"
 23. De novo: "slum", "grok" (1961), "bling", "cheugy" (2013), "yeet" (2008)
 
+Thanks to many Claudes, some GPTs and a few Kimis & GLMs re-reading this
+text and giving detailed feedback.
+
 </details>
 
 Isekai Jihad
@@ -261,19 +270,19 @@ Isekai Jihad
 
 > "On [skibidi](https://en.wiktionary.org/wiki/skibidi#Etymology_1) you're skunky. Your [wiki](https://en.wiktionary.org/wiki/wiki) jots [zilch](https://en.wiktionary.org/wiki/zilch)[^zilch] triumphs—just "totem of dandruff". I kuru when I google your emoji[^emoji], a silhouette[^silhouette] with zero mojo."
 > 
-> "Zombie's an [otaku](https://en.wiktionary.org/wiki/otaku) with Ohio bushido. Bizarre hooligan hassling the [honcho](https://en.wiktionary.org/wiki/honcho)'s chocolate stash. I'll powwow and yeet your avocados, narc."
+> "Zombie's an [otaku](https://en.wiktionary.org/wiki/otaku) with Ohio bushido. Bizarre hooligan hassling the [honcho](https://en.wiktionary.org/wiki/honcho)'s chocolate stash. I'll powwow and yeet your avocados, narc — don't sherpa me these mammoth feces."
 > 
 > "It's [jinxed](https://en.wiktionary.org/wiki/jinx), chat! Scads of bugged fuss, you have [pariah](https://en.wiktionary.org/wiki/pariah) kismet. On Manitou you're petrified, where's your bukkake [kitty](https://en.wiktionary.org/wiki/cat#Etymology_1)? My boombox gongs, yours yabbers. Gangnam [oof](https://www.youtube.com/watch?v=kvBLz6VkDAk), yahoo."
 > 
 > "Yikes! Mumbo-jumbo tweets, habibi ;-) I tuktuk to my ziggurat while you possum in this crypt. Your haram spandrels[^spandrel] bounce like cocaine quokkas; this mewing sigma has Tomahawk'd your baka igloo."
 > 
-> "Inshallah, what's this armageddon? You karaoke maroon voodoo (feces, that is); I aloha and schmooze your moe waifus on my raccoon safari, hurrah! Your koans only flirt with yakuza and clankers[^clanker]. No oasis for you, sheesh."
+> "Inshallah, what's this armageddon? You karaoke maroon voodoo; I aloha and schmooze your moe waifus on my raccoon safari, hurrah! Your koans only flirt with yakuza and clankers[^clanker]. No oasis for you, sheesh."
 > 
 > "Banzai, what a brouhaha! You're just tsundere, and gung ho for my banana. This hurricane moccasins to the futon and boops your aegyo geisha. Be my golem and beep at my hammock, but no can do on the yaoi[^yaoi] hentai, dawg."
 
 Thanks to GLM-5.2 for catching two mistakes! They have been since rectified.
 
-[^spandrel]: It would make the insult less good, but if we accept the etymology from [espandre](https://en.wiktionary.org/wiki/espandre#Old_French) we could instead use "alcoves", "minarets" or "pagodas". But the double meaning was particularly satisfying here.
+[^spandrel]: It would make the insult less good, but if we accept the etymology from [espandre](https://en.wiktionary.org/wiki/espandre#Old_French) we could instead use "alcoves", "minarets" or "pagodas". The double meaning was just particularly satisfying here.
 [^emoji]: I was pleasantly surprised that this word has no relation to the word "emotion". Purely independent, a true friend.
 [^zilch]: De novo, from 1923.
 [^silhouette]: A Basque loanword into English!
@@ -290,3 +299,5 @@ with boojum—shiver, flirt at the obelisk up on this Jesuit Alhambra,
 up here with our geeky kamuy.
 >
 > Teotl whirs— wafts— Mu
+
+<!--sabre, cheese, [shōgun](https://en.wiktionary.org/wiki/shogun), [chiffre/cipher](https://en.wiktionary.org/wiki/cipher), ¿tub?, ¿mack?, capybara, maybe cartel (could be Phoenician 𐤇𐤓𐤈𐤉𐤕, or Proto-Indo-European *ǵʰer-), mukbang, kiwi, llama, pemmican, ¿patch?, skurr, shucks, monogatari, tipi, wigwam, ¿abarka?, burqa, maize, anchovy, moose, glonzo, almanach, jedi, padawan, sietch, hocus pocus, abracadabra, alakazam, boss, orange, rizz (allegedly the person who coined it claims to not have thought of "charisma" at the time), pog, quark, meep, smurf, bazinga, cowabunga, wagyu, Beelzebub, -sama, -san, sensei, rizz (check, but Claude claims the originator didn't get it from "charisma", cool if true), , bushido, ronin, aurebesh, yurt, ger, thrackle, quandle, ¿snark?, bandersnatch, jabberwock, the rest of the words from [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)? Do they count?, ¿doggerel?, shabbath, ¿lizard?, jenga, sodomize, tahafut, qi, munchkin, sith, Toyota, Honda, Suzuki, Mitsubishi, Yamaha, Nissan, Hitachi, Nintendo, Subaru, Kawasaki, Huawei, Xiaomi, Baidu, Tencent, Hulu, Samsung, Hyundai, Kia, Nokia, Google, Kodak, Häagen-Dazs, Exxon, Rolex, Oreo, Twitter, Pikachu, adapitates, grasively, natrium, kalium, sudoku, kanban, chop, kayfabe, chuuni, umami, people, histrionic, military, atrium, futon, carafe, jerky, ¿opium?, ¿labubu?-->
