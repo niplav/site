@@ -143,6 +143,7 @@ HTML=index.html \
 	outputs/analogies.html \
 	outputs/atlantropa.html \
 	outputs/beast.html \
+	outputs/cots.html \
 	outputs/distr.html \
 	outputs/encoding.html \
 	outputs/fractional.html \
