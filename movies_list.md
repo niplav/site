@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2020-06-25, modified: 2025-09-29, language: english, status: in progress, importance: 1, confidence: log*
+*author: niplav, created: 2020-06-25, modified: 2026-12-17, language: english, status: in progress, importance: 1, confidence: log*
 
 > __Movies I have watched since December 2018.__
 
@@ -11,6 +11,7 @@ List of Movies I have Watched
 These are the movies I have watched since December 2018 (newest additions
 first).
 
+* [Dune: Part Three](https://www.imdb.com/title/tt31378509/)
 * [You Can See Everything](https://www.imdb.com/title/tt45368240/)
 * [Der Wixxer](https://www.imdb.com/title/tt0313021/)
 * [Vanilla Sky](https://www.imdb.com/title/tt0259711/)
