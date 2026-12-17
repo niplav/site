@@ -506,7 +506,7 @@ bounded<!--TODO: link maximization is perilous post-->,
 [cluefully](https://forum.effectivealtruism.org/s/yuajpvCMjpjKNngep/p/H3nQyu8P8tqhNxxoS)
 understood, *fully instantiated as
 [Utopia](https://nickbostrom.com/utopia.html) for all [beings that
-matter](https://en.wikipedia.org/wiki/Moral_patienthood)*.
+matter](https://en.wikipedia.org/wiki/Moral_patienthood)[ed](https://en.wikipedia.org/wiki/Nikolai_Fyodorov_(philosopher)#Humankind's_Common_Task)*.
 
 ### Acknowledgements
 
