@@ -232,6 +232,7 @@ das dort hervorragte, und eine alte Stiefelsohle auf.
 * [Progress in Qualia](./qualia.html)
 * [Life Advice](./life_advice.html)
 * [If I Was An Eccentric Trillionaire](./eccentric.html)
+* [Now Is The Golden Age Of Purpose](./golden.html)
 * [Notes](./notes.html)
 * [Notes on Politics, Especially Economics](./notes_on_politics.html)
 

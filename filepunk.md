@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav/Claude 3.7 Sonnet/Claude 4 Sonnet/Claude 4.6 Opus/Claude Opus 5.5/Llama-3.1-405B, created: 2025-08-19, modified: 2026-11-26, language: english, status: in progress, importance: 1, confidence: fiction*
+*author: niplav/Claude 3.7 Sonnet/Claude 4 Sonnet/Claude 4.6 Opus/Claude Opus 5.5/Llama-3.1-405B<!--TODO: link-->, created: 2025-08-19, modified: 2026-11-26, language: english, status: in progress, importance: 1, confidence: fiction*
 
 > __Fileservers × mechanism design × sub-cent microtransactions. A
 personal æsthetic.__

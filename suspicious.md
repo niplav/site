@@ -206,7 +206,7 @@ learn to “play it safe” by always being honest.
 <!--TODO: John David Pressman did this in order to avoid "causal
 Goodhart", dig out his ChatGPT transcript link?-->
 
-### Lessons Learned
+### Lessons Learned So Far
 
 For this to work, the resulting RL agent needs to contain a [gradient
 hacker](https://www.lesswrong.com/posts/uXH4r6MmKPedk8rMA), i.e. some
