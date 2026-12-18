@@ -1,7 +1,7 @@
 [home](./index.md)
 ------------------
 
-*author: niplav, created: 2023-01-04, modified: 2026-03-31, language: english, status: in progress, importance: 7, confidence: certain*
+*author: niplav, created: 2023-01-04, modified: 2026-12-18, language: english, status: in progress, importance: 7, confidence: certain*
 
 > __There are too many possible quantified self experiments to run. Do
 hobbyist prediction platforms[^1] make priorisation easier? I test
@@ -13,13 +13,15 @@ on absorption in meditation. The first experiment
 score](https://en.wikipedia.org/wiki/Proper_scoring_rule#Logarithmic_score)
 of [-0.326](#Scoring_the_Market) for the market, the [second
 experiment](./nootropics.html#Experiment_C_SelfBlinded_RCT) (testing
-Vitamin D₃) [results in a log score of -0.333](#Scoring_the_Market)
-— pretty good.  
+Vitamin D₃) [results in a log score of -0.333](#Scoring_the_Market),
+the [third experiment](#Lumenator) has a logscore of
+[-0.429](#Scoring_the_Market) — pretty good.  
 > The scores provide [~1.08 bits of
 evidence](#1077_Bits_of_Evidence_for_Futarchy) for the efficacy of
 [futarchy](https://en.wikipedia.org/wiki/Futarchy).__
 
 <!--TODO: use victorian subtitle somewhere https://claude.ai/chat/d7c72475-e84e-458f-867b-7a26d04598b2-->
+<!--TODO: says "two experiments" throughout, I ran three-->
 
 Using Prediction Platforms to Select Quantified Self Experiments
 =================================================================
@@ -272,10 +274,38 @@ until 2026-02-19, using twenty [6000K HZSANUE
 bulbs](https://www.amazon.de/dp/B07CTPQFSY) and four [3500K HZSANUE
 bulbs](https://www.amazon.de/Hzsane-Leuchtmittel-Entspricht-Gl%C3%BChbirnen-Schraube/dp/B07514G8HL)
 (following the advice in [Korzekwa
-2020](https://www.lesswrong.com/posts/7izSBpNJSEXSAbaFh/why-indoor-lighting-is-hard-to-get-right-and-how-to-fix-it)).
+2020](https://www.lesswrong.com/posts/7izSBpNJSEXSAbaFh/why-indoor-lighting-is-hard-to-get-right-and-how-to-fix-it)
+to mix cold & warm light to imitate the sun's spectrum).
 
-At 1350 [lm](https://en.wikipedia.org/wiki/Lumen_(unit))
-each this resulted in 32400 lm total, at
+#### Previous Literature
+
+There is a large literature on light theorapy for [seasonal affective
+disorder](https://en.wikipedia.org/wiki/Seasonal_Affective_Disorder) using
+[light boxes](https://en.wikipedia.org/wiki/Light_Therapy#Light_boxes).
+Unfortunately, I haven't read any of that literature, go ask your
+favourite LLM about the effect sizes.<!--TODO: do that myself, read the
+most important paper, summarize here-->
+
+Light boxes have the disadvantage that one needs to be very close to them
+to get a decent effect, this limits movement and restricts treatment to
+a short part of the day.
+
+The only paper I'm aware of that looks at the
+effect of lumenators specifically is [Sandkühler et al.
+2022](./doc/lumenator/100000_lumens_to_treat_sand_sandkühler_et_al_2022.pdf),
+they call it BROAD ("Bright, whole-ROom, All-Day") light therapy. They
+use lumenators that emit 72k lumens in in a cold-light setting, and
+102k lumens in a warm-light setting, and compare it to SAD light boxes
+with 10k lux at 20 cm. They conclude that BROAD is on average equally
+effective to light boxes, while representing a far lower level of effort
+on the side of the person being treated.
+
+<!--TODO: Any follow-ups since then?-->
+
+#### Method
+
+At 1350[lm](https://en.wikipedia.org/wiki/Lumen_(unit))
+each this resulted in 32400lm total, with
 [CRI](https://en.wikipedia.org/wiki/Color-rendering_index) >85 (not
 *great* but I don't have a huge problem with it). I hung up the bulbs
 on a string light around & above my desk facing so that the light was
@@ -284,64 +314,81 @@ room being noticeably brighter than the outside, and probably made it look
 like a supervillain's den. I didn't measure the lux at my desk<!--TODO:
 do that-->.
 
+The placebo condition was me turning off the lumenator, and working with
+natural light and my standard installed room lamp, whose luminance I
+don't know.<!--TODO: at least measure the lux difference?--> I was not
+able to blind the experiment, since it is very obvious whether I have
+turned on a 30k lumen lamp or not.
+
+<!--TODO: sketch of how it looked like standing at my desk-->
+
 I tracked my [standard variables](./data.html), though was slightly
 inconsistent with some of them, especially flashcard results are to be
 taken with a large grain of salt.
 
+<!--TODO: what time of year did I measure it?-->
+
+Analysis method was copied [from
+here](./nootropics.html#Statistical_Method).
+
 #### Results
 
-| Value tracked         | [d](https://en.wikipedia.org/wiki/Effect_size#Cohen's_d) | [λ](https://en.wikipedia.org/wiki/Likelihood-ratio_test#General) | [p](https://en.wikipedia.org/wiki/P-Value) | [σ](https://en.wikipedia.org/wiki/Standard_Deviation) change | [k](https://en.wikipedia.org/wiki/Sample_size) |
-| --------------------- | --- | --- | --- | --- | --- |
-|                       | *Lumenator ~30k lumen (n=1)* | | | | |
-| Absorption            | <span style="color:rgba(230,30,30,0.6)">-0.4451</span>  |  3.09 | 0.410 |   -0.027 |  32 |
-| Mindfulness           | <span style="color:rgba(180,0,0,0.85)">-0.7275</span>   |  9.09 | 0.008 |   -0.087 |  32 |
-| Productivity          | <span style="color:rgba(100,180,100,0.6)">0.2087</span> |  2.50 | 0.527 |    0.023 |  50 |
-| Creativity            | <span style="color:rgba(150,150,150,0.5)">0.0140</span> |  0.57 | 0.921 |    0.014 |  50 |
-| Subjective duration   | <span style="color:rgba(0,180,0,0.9)">0.5061</span>     | 10.28 | 0.003 |    0.031 |  50 |
-| Meaning               | <span style="color:rgba(150,150,150,0.4)">0.0358</span> | 0.140 | 0.984 |    0.02  |  22 |
-| Happiness             | <span style="color:rgba(0,180,0,0.95)">0.679</span>     | 31.23 | 1.7e-7 |  -0.745 | 198 |
-| Contentment           | <span style="color:rgba(0,180,0,0.95)">0.501</span>     | 16.30 | 2.9e-4 |  -0.231 | 198 |
-| Relaxation            | <span style="color:rgba(0,180,0,0.95)">0.499</span>     | 28.08 | 8.0e-7 |   0.144 | 198 |
-| Horniness             | <span style="color:rgba(100,180,100,0.65)">0.300</span> |  4.55 | 0.103  |  -0.571 | 198 |
-| Flashcard ease        | <span style="color:rgba(150,150,150,0.50)">0.023</span> |   0   | 1      |   0.026 | 295 |
-| Flashcard ease factor | <span style="color:rgba(100,180,100,0.70)">0.400</span> |  3.42 | 0.181  |  52.481 | 295 |
-| Flashcard new interval| <span style="color:rgba(150,150,150,0.68)">-0.071</span>|  2.74 | 0.254  |  30.769 | 295 |
-| Time per flashcard    | <span style="color:rgba(150,150,150,0.68)">-0.050</span>|  2.77 | 0.250  | -930.400| 295 |
+| Value tracked         | [d](https://en.wikipedia.org/wiki/Effect_size#Cohen's_d) | [λ](https://en.wikipedia.org/wiki/Likelihood-ratio_test#General) | [p](https://en.wikipedia.org/wiki/P-Value) | [σ](https://en.wikipedia.org/wiki/Standard_Deviation) change | [k](https://en.wikipedia.org/wiki/Sample_size) | m[^without] |
+| --------------------- | --- | --- | --- | --- | --- | --- |
+| Absorption            | <span style="color:rgba(230,30,30,0.6)">-0.4451</span>  |  3.09 | 0.410 |   -0.027 |  32 | 32 |
+| Mindfulness           | <span style="color:rgba(180,0,0,0.85)">-0.7275</span>   |  9.09 | 0.008 |   -0.087 |  32 | 32 |
+| Productivity          | <span style="color:rgba(100,180,100,0.6)">0.2087</span> |  2.50 | 0.527 |    0.023 |  50 | 50 |
+| Creativity            | <span style="color:rgba(150,150,150,0.5)">0.0140</span> |  0.57 | 0.921 |    0.014 |  50 | 50 |
+| Subjective duration   | <span style="color:rgba(0,180,0,0.9)">0.5061</span>     | 10.28 | 0.003 |    0.031 |  50 | 50 |
+| Meaning               | <span style="color:rgba(150,150,150,0.4)">0.0358</span> | 0.140 | 0.984 |    0.02  |  22 | 22 |
+| Happiness             | <span style="color:rgba(0,180,0,0.95)">0.679</span>     | 31.23 | 1.7e-7 |  -0.745 | 198 | 50 |
+| Contentment           | <span style="color:rgba(0,180,0,0.95)">0.501</span>     | 16.30 | 2.9e-4 |  -0.231 | 198 | 50 |
+| Relaxation            | <span style="color:rgba(0,180,0,0.95)">0.499</span>     | 28.08 | 8.0e-7 |   0.144 | 198 | 50 |
+| Horniness             | <span style="color:rgba(100,180,100,0.65)">0.300</span> |  4.55 | 0.103  |  -0.571 | 198 | 50 |
+| Flashcard ease        | <span style="color:rgba(150,150,150,0.50)">0.023</span> |   0   | 1      |   0.026 | 295 | 9  |
+| Flashcard ease factor | <span style="color:rgba(100,180,100,0.70)">0.400</span> |  3.42 | 0.181  |  52.481 | 295 | 9  |
+| Flashcard new interval| <span style="color:rgba(150,150,150,0.68)">-0.071</span>|  2.74 | 0.254  |  30.769 | 295 | 9  |
+| Time per flashcard    | <span style="color:rgba(150,150,150,0.68)">-0.050</span>|  2.77 | 0.250  | -930.400| 295 | 9  |
 
 *Hue indicates effect size, opacity indicates likelihood ratio (higher opacity = higher λ).*
+
+[^without]: Sample size without [pseudoreplication](https://en.wikipedia.org/wiki/Pseudoreplication).
 
 <!--TODO: also add Bonferroni-corrected p-/λ-values?-->
 
 <!--TODO: update prose — after pseudoreplication fix: happiness d increased to 0.68 (stronger!), contentment 0.50, relaxation 0.50, all still p≈0; horniness was p=0.025 (spurious), now d=0.30 p=0.196 (not significant); flashcard ease factor d dropped from 0.52/p≈0 to 0.40/p=0.35 (spurious); flashcard ease NaN (numerical issue with m=9 days of data)-->
-Most stark are the results on multiple subjective values, especlly
-happiness which is the most commonly-talked-about endpoint,
-yielding d≥0.5 in improvement. Improvements in contentment &
-relaxation similarly are pleasant surprises, though these are
-pretty correlated in my dataset and come apart only when [taking
-caffeine](./nootropics.html#Summary_Statistics). The slight increase in
-horniness is probably correlated with a feeling of "vitality", but it's
-not a huge effect and can probably be ignored.
+
+Most stark are the results on multiple subjective values, especially
+happiness which is the most commonly-talked-about endpoint, yielding
+d≈0.68 in improvement. Improvements in contentment & relaxation
+similarly are pleasant surprises, though these are pretty correlated
+with happiness in my dataset and come apart only when [taking
+caffeine](./nootropics.html#Summary_Statistics). The slight increase
+in horniness is probably correlated with a feeling of "vitality", but
+it's not a huge effect and can probably be ignored, especiall given the
+p-value of ≈0.1.
 
 End-of-day metrics like the retrospective subjective length of the day
 being increased is also pretty cool, and I'm surprised retrospective
-meaning didn't get affected at all (perhaps due to only being measured
-half of all the days because I started collecting it only mid 2025).
+creativity and meaning didn't get affected at all (perhaps due to the
+latter only being measured half of all the days, I started collecting
+it only mid 2025).
 
 A big surprise is the lack of a statistically significant increase in
-productivity, it's a metric people commonly report as having increased
+productivity. It's a metric people commonly report as having increased
 after getting their lumenator. (Productivity assessment over the day is
 somewhat hazardous, I could cross-check with my number of hours worked,
-though I have a smaller sample size for that.)
+though I have a smaller sample size for that.)<!--TODO: do that-->
 
-The meditation results are *curious*, I don't know what exactly to
-make of them. Mindfulness having such a large decrease feels confusing
-(absorption isn't really statistically significant but still worth
-keeping an eye out for).
+The meditation results are *curious*, I don't know what exactly to make
+of them. Mindfulness having such a large decrease feels particularly
+confusing (but both mindfulness and absorption here aren't really
+statistically significant, note especially that these are pre-[Bonferroni
+corrected](https://en.wikipedia.org/wiki/Bonferroni-corrected) values;
+still worth keeping an eye out for).
 
-Flashcard data is a wash due to a small number of days on which I actually
-*did* flashcards (nine days in total), the effect size is likely due to
-[pseudoreplication](https://en.wikipedia.org/wiki/Pseudoreplication)<!--TODO:
-fix-->.
+Flashcard results are a wash due to a small number of days on which I
+actually *did* flashcards (nine days in total). Ignore them.
 
 ![](./img/lumenator/lumenator_results.png)
 
@@ -400,7 +447,7 @@ Honestly: The markets did pretty well.
 
 So, [I put up some prediction markets on the results of quantified
 self RCTs](./platforms.html#Table_of_Current_Market_Status). I [ran
-two of the experiments](./platforms.html#Pomodoros), and [scored both
+three of the experiments](./platforms.html#Pomodoros), and [scored both
 markets](./platforms.html#Scoring_the_Market) on the results.
 
 How much should the performance of the market change our opinion about
