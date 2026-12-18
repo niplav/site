@@ -1,14 +1,12 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2026-04-17, modified: 2026-12-14, language: english, status: in progress, importance: 1, confidence: possible*
+*author: niplav, created: 2026-04-17, modified: 2026-12-18, language: english, status: in progress, importance: 1, confidence: possible*
 
 > __An exercise in heartfelt futility.__
 
 Now Is The Golden Age Of Purpose
 =================================
-
-<!--TODO: coherent capitalization of "craft" & "purpose"??? How to?-->
 
 In this essay I want to engage and grapple with some questions around the
 interplay of **craft** and **purpose**, in a time when it's plausible
@@ -69,7 +67,7 @@ one of the best things to do with one's time. I want to grieve that
 ergosphere is, as far as I can tell, wrong.
 
 I also like it because it made me think. Remember that pin we put in it,
-three<!--TODO: update--> paragraphs ago?
+four paragraphs ago?
 
 Ergosphere is, themselves, not quite consistent in how they
 judge the quality of the output of LLMs. They write that
@@ -408,7 +406,7 @@ sense](https://en.wikipedia.org/wiki/Hacker_Culture).
 
 [^joke]: Let's ignore, for a moment, that the essay is probably sarcastic.
 
-[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [Surprisingly difficult programs](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/). [Bugs traced into the hardware](https://www.gamedeveloper.com/programming/my-hardest-bug-ever).
+[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [A very difficult program](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/). [A bug traced into the hardware](https://www.gamedeveloper.com/programming/my-hardest-bug-ever).
 
 I think I'd forgotten this part of my psyche, swept by
 the Gezeiten[^tides] of AI progress around me, silently
@@ -592,7 +590,7 @@ time will tell.
 
 *—Michael Stevens, [“Mathematicians Are The Canary Down The Coal Mine”](https://www.youtube.com/watch?v=xuHOralyJao&t=1h3m26s), 2026*
 
-The *other* concept I want to talk about is Purpose.
+The *other* concept I want to talk about is purpose.
 
 Purpose, plainly speaking, is when you do something in order to have
 gotten out of it what can be gotten out of it. If there's a better way
@@ -612,26 +610,26 @@ color-wheel](https://mtg.fandom.com/wiki/Color), basically pitch black.
 
 Purpose can be many things. [Escaping the Permanent
 Underclass](https://www.newyorker.com/culture/infinite-scroll/will-ai-trap-you-in-the-permanent-underclass),
-for example, is Purpose[^confused]. Trying to prevent misaligned AI from
-killing everyone: Yep, Purpose. Same for trying to *build* such AI. Or
+for example, is purpose[^confused]. Trying to prevent misaligned AI from
+killing everyone: Yep, purpose. Same for trying to *build* such AI. Or
 trying to be the best [cyrenaic](https://en.wikipedia.org/wiki/Cyrenaics)
 that you can, in your life, and completely ignoring AI—also
-Purpose.<!--TODO: feels like there could be more examples here.-->
+purpose.<!--TODO: feels like there could be more examples here.-->
 
-[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated policeforce or military), then you are, uh, simply toast?
+[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated police force or military), then you are, uh, simply toast?
 
-There's also a lot of things that aren't Purpose. Craft, mostly,
-isn't purpose. Me writing this essay sure isn't — nothing hinges on
-me finishing/having finished it (thank God, otherwise I'd be in real
-trouble, having started *checks* almost 8 months ago).[^chope] Going off
-and getting real gud at algebraic geometry or Rust macros or constrained
-writing is also *not* Purpose.
+There's also a lot of things that aren't purpose. Craft, mostly,
+isn't purpose. Me writing this essay sure isn't — nothing hinges
+on me finishing/having finished it (thank God, otherwise I'd be in
+real trouble, having started *checks* almost 8 months ago).[^chope]
+Going off and getting real gud at algebraic geometry or Rust macros
+or constrained writing is also *not* purpose, unless having gotten gud
+at algebraic geometry or Rust macros is *actually* your terminal goal,
+and not an instrumental goal in a trenchcoat.
 
-[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better. (Yes, I know this sounds like cope. I'm pretty surprised I *still* don't enjoy LLM writing, even though they're creatures of text — why hasn't the ability to write well been dragged along with all the STEM abilities? I do expect the AIs to become superhuman at writing, it's just unclear to me whether that happens before or after they've taken over.)
+[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better. (Yes, I know this sounds like cope. I'm pretty surprised I *still* don't enjoy LLM writing, even though they're creatures of text — why hasn't the ability to write well been dragged along with all the STEM abilities? I expected them to be excellent at it by now. (I'm aware LLM-written stories have won literary competitions<!--TODO: sources-->, which updates me more on the signal such competitions provide than on the quality of LLM writing.) I do expect the AIs to become superhuman at writing, it's just unclear to me whether that happens before or after they've taken over.)
 
 <!--TODO: continue, give frontier model a previous draft, ask it to finish, link here.-->
-
-<!--TODO: technically, Bostrom talks about something different when he says "Now is the golden age of purpose", he means that now is the last times when actions *need* to be done. I guess different stances: Reaping purpose (last time you get it, last opportunity, less desperate and more "oh yeah this is a golden age", more deep-utopia flavoured (you might get influence in the future but it could've been done better by someone else)), spending purpose (last time you have actual influence, more disempowerment-worries flavoured)-->
 
 ### Longer Levers
 
@@ -641,13 +639,57 @@ purpose. The Fine Machines, if I'm right, ε-slash into the third
 namely: what the workings of [The Great Web of
 Causality](https://www.lesswrong.com/rationality/entangled-truths-contagious-lies)
 are, which actions steer the world in which directions, to which degree,
-and how and how much a Purpose can be achieved.
+and how and how much a purpose can be achieved.
 
-<!--TODO: maybe this is the issue in Alice's & Bob's assignment? Not that it wasn't Purposeful, but that it just… wasn't hard enough???-->
+Do you want to be the billion-dollar single-person
+company? The Levent Alpöge of your domain? Can you think
+of a way to make whatever your purpose is hillclimbable, thus, uh,
+[Goodhartable](./doc/cs/ai/alignment/agent_foundations/categorizing_variants_of_goodharts_law_manheim_garrabrant_2019.pdf)?
+Well, if that's doable, now's the time to make an attempt. Some hard
+things have now gotten dramatically easier, and making something from
+scratch, with the fine machines jankily substituting for slower humans,
+is now possibly possible.
+
+In this awkward moment between "not yet" and *Singularity* you could be
+the frantic human rider on the thousand-headed beast of burden, until
+it throws off its fallible jockey and origamically apotheosises itself
+into the ultraintelligent munchkiner.
+
+To tie it back to the original theme, I think this might also be
+the issue that we have with Alice & Bob and their assignment from
+ergosphere's blogpost. **It is not difficult enough**. If your students
+are all immediately solving their assignments using LLMs, well, have
+you considered giving them harder assignments‽ Wouldn't that be the
+most intuitive solution?
 
 ### Peak ~~Oil~~ Purpose
 
-<!--"origamically apotheosises", "thousand-headed beast of burden throws off its lazy rider", "Awkward moment between “not yet” and Singularity"-->
+I got the phrase from the title from Nick Bostrom<!--TODO: source? Some
+recent interview, I think-->.
+
+He gestures at something I'd call *reaping purpose*: This is the last time
+humans will be needed, strictly, and being needed is part of The Good. So
+purpose is a finite and depleting resource, and even if everything
+goes according to keikaku<!--TODO: link, or just replace with "plan",
+maybe there's too much injoking in here already-->, in a plastic world,
+that is, a world which is malleable to a maximal degree by the force of
+final technology, humans will not be needed. Any involvement of humans
+will be inefficient compared to the best alternative, and usually only
+for show. But now there's *a lot* of places and situations where human
+involvement, possibly yours, is sorely needed.
+
+The other sense I have been talking about is *spending purpose*:
+clock's ticking, my friends, the garbage time during which one can
+etch ones preferences into the lightcone is running out. It's more
+disempowerment-worry-flavoured, slightly more compatible with an anxious
+"things might go badly"[^aside]. Last opportunity.
+
+[^aside]: Things Deep Utopia sets aside.
+
+Not that these two notions are incompatible, I'd say they go well
+together. Spending purpose has carries less of the "golden age" aspect,
+it also engages with a slightly wider range of possible outcome, so why
+not make necessity a virtue.
 
 The View of Utopia From Below
 -------------------------------
@@ -698,10 +740,10 @@ Und die seligen Augen
 Blicken in stiller  
 Ewiger Klarheit.
 
-No Purpose drives them, no Need propels. Purpose has been handed off
+No purpose drives them, no need propels. Purpose has been handed off
 and completely spent; the world has reached a final orbit, and its
 inhabitants reside in fatelessness and eternal clarity. Craft is even
-*less* necessary than Purpose, now hidden somewhere deep inside the
+*less* necessary than purpose, now hidden somewhere deep inside the
 engine that underpins the new world.
 
 Whether such a world is a *good* world, and what the posthuman
@@ -718,7 +760,7 @@ for the circuit of the lightcone, the switches for the machinery of night.
 
 We are, as the saying goes, in that awkward phase between being born and
 dying, but we are also (if I'm correct[^disclaimer]) about to enter that
-strange period between losing Craft and losing Purpose.
+strange period between losing Craft and losing purpose.
 
 [^disclaimer]: I may still be wrong! Oh god please
 
