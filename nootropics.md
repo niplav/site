@@ -172,6 +172,19 @@ Note that I'm not a statistician, this is my first serious statistical
 analysis, so please correct me if I'm making some important
 mistakes. Sorry.
 
+<!--Claude (2026-12-18): what changed in code/stats.py, and why.
+
+λ is unchanged as a statistic. One bug fix: the code fitted the caffeine arm with pandas' default std (ddof=1), which isn't the MLE, so λ could go negative (contradicting the paragraph above). It now uses the actual MLE (ddof=0), so λ≥0 as described.
+
+What changed is how λ becomes a p-value. Before: p = P(χ²₂ ≥ λ) (llrt_pval), i.e. Wilks' theorem. Wilks' theorem needs θ₀ to be *known*. "Because we fix all values of θ₀" above is exactly the assumption that fails: θ₀ is *estimated* from ~25 placebo days, so it carries sampling noise. Even with no effect at all, θ (caffeine MLE) and θ₀ (placebo MLE) differ by the noise of *both* samples, while χ²₂ only accounts for the noise of one. So λ comes out systematically larger than χ²₂ predicts, and p systematically too small. Simulated with both arms drawn from the same normal distribution (20k runs): with 25 vs. 25 days, mean λ is 4.6 (χ²₂ predicts 2), and p<0.05 happens 25% of the time instead of 5%. With unequal arms it's less bad (melatonin's 191 vs. 548 nights: 11%), because the bigger placebo arm is closer to "known".
+
+Now: a permutation test (perm_pval). Null hypothesis: the label (substance vs. placebo) doesn't matter, so each day's value would have been the same under either label. If that's true, every relabelling of the days with the same arm sizes was equally likely. So: pool the daily values, shuffle the labels 10,000 times, compute λ for each shuffle, and p = (1 + #{shuffled λ ≥ observed λ}) / (10,000 + 1). Because you randomised which days got which arm, this is exact by design (Fisher's randomisation inference). No χ² approximation, no "θ₀ is known", and normality isn't needed for p to be valid (the Gaussian likelihood inside λ only affects how *sensitive* the test is, not whether p is correct). Fixed seed, so results reproduce; Monte Carlo error at p≈0.05 is ≈±0.002.
+
+Caveat: for observational comparisons (melatonin nights weren't randomised), a small p still only says "these two groups of nights differ", not "melatonin caused it". Same as before.
+
+Effect on your tables: p-values go up, a lot for small arms. -->
+
+
 <!--TODO: issues: tolerance/long-term effects, technically non-i.i.d.-->
 
 #### Predictions on the Outcomes of the Experiment

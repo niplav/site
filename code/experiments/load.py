@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from load import get_meditations
-from stats import log_likelihood, control_likelihood_ratio_statistic, llrt_pval
+from stats import control_likelihood_ratio_statistic, perm_pval
 
 import os
 import math
@@ -32,21 +32,15 @@ def get_mental():
 
 	return mental
 
-def get_ispom():
-	ispomodoro=pd.read_csv('../../data/ispomodoro.csv')
-	ispomodoro=ispomodoro.assign(
-		date=pd.to_datetime(ispomodoro['date'], utc=True)
+def get_assignment(name):
+	"""Read data/<name>.csv: a date column and a 0/1 column <name>
+	saying whether that day was an intervention day."""
+	assign=pd.read_csv(f'../../data/{name}.csv')
+	assign=assign.assign(
+		date=pd.to_datetime(assign['date'], utc=True)
 	)
 
-	return ispomodoro
-
-def get_islight():
-	islight=pd.read_csv('../../data/islight.csv')
-	islight=islight.assign(
-		date=pd.to_datetime(islight['date'], utc=True)
-	)
-
-	return islight
+	return assign
 
 def get_flashcards():
 	flashcards=pd.read_csv('../../data/anki_reviews.csv')
@@ -222,27 +216,28 @@ def get_datasets(experiment, substance, placebo):
 
 	return get_datasets_fn(experiment_fn, control_fn, intervention_fn)
 
-def get_datasets_pom():
-	# Load substances data
-	ispom=get_ispom()
+def get_datasets_rand(name):
+	"""Datasets for a randomised day-level experiment whose assignment
+	is in data/<name>.csv (see get_assignment)."""
+	assign=get_assignment(name)
 
 	def experiment_fn(df):
 		if 'meditation_start' in df.columns:
 			df = df.sort_values('meditation_start')
-			df = pd.merge_asof(ispom, df, left_on='date', right_on='meditation_start', direction='forward', tolerance=pd.Timedelta('14h'))
+			df = pd.merge_asof(assign, df, left_on='date', right_on='meditation_start', direction='forward', tolerance=pd.Timedelta('14h'))
 			df = df.rename(columns={'mindfulness_rating': 'mindfulness', 'concentration_rating': 'absorption', 'date': 'datetime'})
 			df=df[df['_id'].notna()]
 		elif 'alarm' in df.columns:
-			df = ispom.join(df, how='cross', rsuffix='_r')
+			df = assign.join(df, how='cross', rsuffix='_r')
 			df = df.loc[(df['alarm'] - df['date'] < pd.Timedelta('20h')) & (df['alarm'] - df['date'] > pd.Timedelta('0h'))]
 			df = df.loc[df['relaxed'].notna()]
 			df = df.rename(columns={'date': 'datetime'})
 		elif 'productivity' in df.columns:
 			df = df.sort_values('datetime')
-			df = pd.merge_asof(ispom, df, left_on='date', right_on='datetime', direction='forward', tolerance=pd.Timedelta('24h'))
+			df = pd.merge_asof(assign, df, left_on='date', right_on='datetime', direction='forward', tolerance=pd.Timedelta('24h'))
 		elif 'id' in df.columns:
-			df = df.loc[(df['id'] > ispom['date'].min()) & (df['id'] < ispom['date'].max() + pd.Timedelta('14h'))]
-			df = ispom.join(df, how='cross')
+			df = df.loc[(df['id'] > assign['date'].min()) & (df['id'] < assign['date'].max() + pd.Timedelta('14h'))]
+			df = assign.join(df, how='cross')
 			df = df.loc[(df['id'] - df['date'] < pd.Timedelta('14h')) & (df['id'] - df['date'] > pd.Timedelta('0h'))]
 			mask = df['ivl'] > 0
 			df = df.assign(ivl=df['ivl'].where(~mask, -df['ivl'] / 86400))
@@ -250,47 +245,18 @@ def get_datasets_pom():
 		return df
 
 	def control_fn(df):
-		return df[df['ispomodoro'] == 0]
+		return df[df[name] == 0]
 
 	def intervention_fn(df):
-		return df[df['ispomodoro'] == 1]
+		return df[df[name] == 1]
 
 	return get_datasets_fn(experiment_fn, control_fn, intervention_fn)
+
+def get_datasets_pom():
+	return get_datasets_rand('ispomodoro')
 
 def get_datasets_light():
-	# Load lumenator data
-	islight=get_islight()
-
-	def experiment_fn(df):
-		if 'meditation_start' in df.columns:
-			df = df.sort_values('meditation_start')
-			df = pd.merge_asof(islight, df, left_on='date', right_on='meditation_start', direction='forward', tolerance=pd.Timedelta('14h'))
-			df = df.rename(columns={'mindfulness_rating': 'mindfulness', 'concentration_rating': 'absorption', 'date': 'datetime'})
-			df=df[df['_id'].notna()]
-		elif 'alarm' in df.columns:
-			df = islight.join(df, how='cross', rsuffix='_r')
-			df = df.loc[(df['alarm'] - df['date'] < pd.Timedelta('20h')) & (df['alarm'] - df['date'] > pd.Timedelta('0h'))]
-			df = df.loc[df['relaxed'].notna()]
-			df = df.rename(columns={'date': 'datetime'})
-		elif 'productivity' in df.columns:
-			df = df.sort_values('datetime')
-			df = pd.merge_asof(islight, df, left_on='date', right_on='datetime', direction='forward', tolerance=pd.Timedelta('24h'))
-		elif 'id' in df.columns:
-			df = df.loc[(df['id'] > islight['date'].min()) & (df['id'] < islight['date'].max() + pd.Timedelta('14h'))]
-			df = islight.join(df, how='cross')
-			df = df.loc[(df['id'] - df['date'] < pd.Timedelta('14h')) & (df['id'] - df['date'] > pd.Timedelta('0h'))]
-			mask = df['ivl'] > 0
-			df = df.assign(ivl=df['ivl'].where(~mask, -df['ivl'] / 86400))
-			df = df.rename(columns={'date': 'datetime'})
-		return df
-
-	def control_fn(df):
-		return df[df['islight'] == 0]
-
-	def intervention_fn(df):
-		return df[df['islight'] == 1]
-
-	return get_datasets_fn(experiment_fn, control_fn, intervention_fn)
+	return get_datasets_rand('islight')
 
 _INT_ROWS = frozenset(['k', 'm', 'control_m', 'intervention_m'])
 _COL_ORDER = ['absorption', 'mindfulness',
@@ -365,12 +331,8 @@ def analyze(datasets):
 			d = (int_daily.mean() - ctl_daily.mean()) / all_data[col].std()
 			result.loc['d', col] = d
 
-			# Clamp to 0: float noise can produce tiny negative λ when
-			# distributions are nearly identical, which breaks chi2.sf.
-			lambda_value = max(0.0, control_likelihood_ratio_statistic(int_daily, ctl_daily))
-			result.loc['λ', col] = lambda_value
-
-			result.loc['p', col] = llrt_pval(lambda_value)
+			result.loc['λ', col] = control_likelihood_ratio_statistic(int_daily, ctl_daily)
+			result.loc['p', col] = perm_pval(int_daily, ctl_daily)
 			result.loc['dσ', col] = int_daily.std() - ctl_daily.std()
 
 			result.loc['k', col] = all_data[col].count()
