@@ -22,6 +22,15 @@ evidence](#1077_Bits_of_Evidence_for_Futarchy) for the efficacy of
 
 <!--TODO: use victorian subtitle somewhere https://claude.ai/chat/d7c72475-e84e-458f-867b-7a26d04598b2-->
 <!--TODO: says "two experiments" throughout, I ran three-->
+<!--Claude: what's left after the 2026-12-18 fixes (data/ispomodoro.csv deduplicated; data/mental.csv:791 fixed; stats.py λ now uses MLE σ, NaN for arms with <2 values, permutation p-values via perm_pval() instead of llrt_pval() — explained in a Claude comment in nootropics.md#Statistical_Method; load.py loaders merged into get_datasets_rand(name), get_datasets_pom/light kept as wrappers; bits.py uses the marginal-likelihood Bayes factor and adds categorical_bits()):
+1. Re-run. In fish: `cd ~/proj/site/code/experiments; and /usr/local/etc/uv/venvs/main/bin/python -i load.py`, then `analyze(get_datasets_pom())` and `analyze(get_datasets_light())`. Expect every p to change, mostly upwards. Then update the Pomodoro and Lumenator tables, the two pasted REPL dumps, and the numbers quoted in the other Claude comments in this file.
+2. Re-run code/platforms/bits.py (pymc should now work after the setuptools fix) and decide on the title: marginal BF ≈0.03 bits vs. markets-vs-uniform ≈2.36 bits (≈2.46 if the lumenator resolves at d=0.679).
+3. Decide on the lumenator market resolution (0.2<d<0.6 as resolved vs. 0.6<d<1.0 per the current d); update the table's "Resolved Effect Size", lumenator_o and the logscore accordingly.
+4. data/ispomodoro.csv 2024-06-17 is 0, but 3 pomodoros are logged that day. Check.
+5. nootropics.md (~l. 517): the melatonin snippet calls llrt_pval(lr) → now perm_pval(melatonin, non_melatonin). The prose after it says "~25 minutes shorter sleep" and "edge of significance", but the means shown are 419.42 vs 410.02 (≈9 min *more*) and p=0.32.
+6. Add Biwer et al. 2023 (in /usr/local/doc/unread/pomodoro/) and Smits, Wenzel & de Bruin 2025 to the Pomodoro appendix. The Gloria Mark "no academic study" quote is outdated as of 2023.
+7. Add Jason R Brown 2026, "AI Safety Research Futarchy: A Brief Follow-Up" (Brier 0.29 over 8 resolved markets, worse than a constant 50% guess) as a counterpoint near the bits section.
+8. Header: confidence: certain → ?-->
 
 Using Prediction Platforms to Select Quantified Self Experiments
 =================================================================
@@ -105,6 +114,8 @@ other data](./data.html) during that time that will also be analyzed.
 | [__Pomodoro Method__ vs. __Nothing__ → *Productivity*](https://manifold.markets/NiplavYushtun/by-how-much-does-the-pomodoro-metho)               | 9                 | M̶300           | __0.397__            | [__0.26__](#Pomodoros)  |
 | [__Bright Light__ vs. __Normal Light__ → *Happiness*](https://manifold.markets/NiplavYushtun/by-how-much-does-very-bright-light)                 | 9                 | M̶104           | __0.473__            | __0.55__                |
 | [__Meditation__ vs. __No Meditation__ → *Sleep duration*](https://manifold.markets/NiplavYushtun/by-how-much-does-2-hours-of-meditat)            | 13                | M̶380           | __0.241__            |                         |
+
+<!--Claude: 0.55 is the pre-pseudoreplication d; your own Lumenator table below now says 0.679, which falls in the *next* bucket (0.6<d<1.0, p=0.287), not 0.2<d<0.6 (p=0.268). The Manifold API says you resolved to 0.2<d<0.6 (answer 6b5ed010df48). Either the resolution or this cell is wrong — if the new d stands, the lumenator logscore is -0.409, not -0.429, and the bits go up. Also the table is stale vs. the API: bright light is now 11 traders/M̶106, vitamin D 13 traders/M̶711.-->
 
 ### Self-Blinded Experiments
 
@@ -219,7 +230,7 @@ with.
 
 *Hue indicates effect size, opacity indicates likelihood ratio (higher opacity = higher λ).*
 
-![](./img/platforms/pomodoro_results.png)
+![](./img/platforms/pomodoro_results.png)<!--Claude: broken link: file lives at ./img/pomodoro/pomodoro_results.png. Same in the footnote [^thank]: code is at ./code/platforms/bits.py (plural). And the Appendix "O'Hara et al. 2010" link needs ./doc/meditation/science/…, and the first author is Kaul (Kaul, Passafiume, Sargent & O'Hara 2010), as the filename says.-->
 
 I ran the experiment from 2024-01-29 to 2024-06-17,
 using [spt](https://github.com/pickfire/spt) with [this
@@ -242,6 +253,7 @@ Let's proceed to the analysis, then (using the same methodology as for my
 
 And the results are:
 
+<!--Claude: this REPL output is from the pre-pseudoreplication code (has control_k/intervention_k rows that analyze() no longer emits; horny d=-0.144/p=0.023 vs. -0.264/p=0.230 now). It contradicts the table above. Same for the Lumenator dump further down. Also: load.py currently crashes on fresh data — data/mental.csv:791 (2026-11-26) has sublen `0.0.45`.-->
 	>>> pd.set_option('display.float_format', '{:.4f}'.format)
 	>>> res
 	                productivity  creativity  sublen     happy  content  relaxed    horny     ease   factor      ivl       time
@@ -258,7 +270,7 @@ And the results are:
 
 I don't know why the daycounts for productivity don't add up, something
 fishy is going on in my data analysis—possibly a day with duplicated
-data.<!--TODO: fix--> I didn't meditate and mostly didn't do flashcards
+data.<!--TODO: fix--><!--Claude: solved, and you guessed right. `data/ispomodoro.csv` has 2024-06-12 twice (both 1) and 2024-06-15 three times, as 1/0/1 — i.e. one day is in *both* arms, which is why control_m+intervention_m=52 > m=51. `awk -F, 'NR>1{c[$1]++} END{for(d in c) if(c[d]>1) print d,c[d]}' data/ispomodoro.csv` shows them; islight.csv is clean. Dedup → 58 unique days and all the pomodoro numbers shift slightly.--> I didn't meditate and mostly didn't do flashcards
 during that time.
 
 <!--TODO: update prose — after pseudoreplication fix: horniness effect (was d=-0.14, p=0.02, now d=-0.26, p=0.44) was spurious; happiness sign flipped (+0.006); productivity/sublen largely unchanged; flashcard rows now NaN (only 2 days of flashcard data during the experiment, m=2, effectively useless)-->
@@ -298,7 +310,7 @@ use lumenators that emit 72k lumens in in a cold-light setting, and
 102k lumens in a warm-light setting, and compare it to SAD light boxes
 with 10k lux at 20 cm. They conclude that BROAD is on average equally
 effective to light boxes, while representing a far lower level of effort
-on the side of the person being treated.
+on the side of the person being treated.<!--Claude: slight overclaim. It's a n=62 proof-of-concept that explicitly reports *no* significance tests between arms ("not powered to detect moderate effect size differences"). Both arms improved "similarly and considerably". The more interesting result for you is a dose-response one: in the BROAD arm, each doubling of eye-level lux → ~4 more SIGH-SAD points (r=.43, p=.032), and eye-level lux was only 1433–1829 lux on average, despite 72k–102k lumens. That's a strong argument for actually measuring your desk lux (your TODO two paragraphs down).-->
 
 <!--TODO: Any follow-ups since then?-->
 
@@ -326,12 +338,14 @@ I tracked my [standard variables](./data.html), though was slightly
 inconsistent with some of them, especially flashcard results are to be
 taken with a large grain of salt.
 
-<!--TODO: what time of year did I measure it?-->
+<!--TODO: what time of year did I measure it?--><!--Claude: answer, from islight.csv: the coin flips came out lopsided in time. Light days: 15/19 in 2024, 7/18 in 2025, 3/13 in 2026; mean light-day date 2025-01-28 vs. control 2025-07-07 (t-test on date p=0.012). Regressing daily-mean happiness on islight + cos(day-of-year) + linear time shrinks the coefficient only ~15% (1.71→1.45 points, p=0.003), so the effect survives — but it's worth one sentence, since "lumenator days were mostly in 2024" is otherwise the obvious objection.-->
 
 Analysis method was copied [from
 here](./nootropics.html#Statistical_Method).
 
 #### Results
+
+<!--Claude: the p-values of the first six rows (absorption→meaning) were computed with χ² df=3 (old code); stats.py's llrt_pval now uses df=2, which the mood/flashcard rows already reflect. Current values: absorption 0.213, mindfulness 0.011, productivity 0.287, creativity 0.752, sublen 0.0058, meaning 0.932. d and λ all match the current code.-->
 
 | Value tracked         | [d](https://en.wikipedia.org/wiki/Effect_size#Cohen's_d) | [λ](https://en.wikipedia.org/wiki/Likelihood-ratio_test#General) | [p](https://en.wikipedia.org/wiki/P-Value) | [σ](https://en.wikipedia.org/wiki/Standard_Deviation) change | [k](https://en.wikipedia.org/wiki/Sample_size) | m[^without] |
 | --------------------- | --- | --- | --- | --- | --- | --- |
@@ -457,7 +471,7 @@ plausibly useful in selecting experiments to run and actions to perform?
 One issue here is that we only observed three datapoints: Three logscores
 from the markets on the Pomodoro method (-0.326), the Vitamin D₃
 experiment (-0.333), and the Lumenator experiment (-0.429). Qualitatively these are already fairly assuring
-because they're both far better than a random score of -0.69. But if we
+because they're both far better than a random score of -0.69.<!--Claude: -0.69=ln(0.5) is the wrong baseline for your logscore(), which averages five Bernoulli losses. p=0.5 in each bucket sums to 2.5, not 1. The uninformative *coherent* forecast (0.2 each) scores (ln 0.2 + 4·ln 0.8)/5 = -0.500. So the markets beat ignorance by 0.07–0.17 nats/bucket, not 0.26–0.37. Also "both" → three.--> But if we
 want to quantify the amount of information we've gained, we can do that
 by performing a Bayesian update.
 
@@ -545,6 +559,8 @@ and calculate the log-likelihoods, the Bayes factor, and the number of bits in t
 	bits = log_bf / np.log(2)
 	bf = np.exp(log_bf)
 
+<!--Claude: this isn't a Bayes factor: it plugs the posterior-mean σ (fit on these 3 points) back into the likelihood of the same 3 points, so it's a maximized-likelihood ratio, biased toward "adaptive". The actual Bayes factor uses the marginal likelihood ∫p(x|σ)·HalfNormal(σ;0.5)dσ — a 1D integral, scipy.integrate.quad does it. Result: 0.028 bits (vs. null σ=0.7). Not 1.077. Second issue: σ=0.7 is a *scale*; HalfNormal(0.7) has mean 0.56, not ln2. A null whose mean is ln2 needs σ=0.869, giving 0.76 bits (marginal). Third: see my reply for a cleaner parameter-free version that gives ~2.4 bits.-->
+
 The whole script has this output:
 
 	Initializing NUTS using jitter+adapt_diag...
@@ -599,6 +615,8 @@ me prioritize, you help us gain knowledge.
 
 See Also
 ---------
+
+<!--TODO: read https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up-->
 
 * [Replication Markets](https://replicationmarkets.com/), [Prediction markets for Science](http://www.citationfuture.com/index.html), and [Social Science Prediction Platform](https://socialscienceprediction.org/)
 * [What I learned gathering thousands of nootropic ratings (troof, 2022)](https://troof.blog/posts/nootropics/)<!--TODO: read-->

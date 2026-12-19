@@ -640,6 +640,10 @@ A [friend of mine](https://mesaoptimizer.com/) suggested that this book
 represents a big part of the research done at the slowly decaying FHI. I
 like the idea.
 
+<!--Could've been a long site, comparable to [The Art of Computer
+Programming](https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming)
+in its scope & ambition-->
+
 The only thing I can think of that wasn't included in as much detail
 as I expected were the consequences of successful quantum computation
 (section 16.5.5) and acausalism (section 20.7) (though both of those

@@ -49,7 +49,7 @@ Ergosphere goes on to write about how only people who have done the grunt
 work can actually tell good AI outputs from bad AI outputs, and the grunt
 work is easily avoided as people do everything to avoid [doing the real
 thing](https://www.scotthyoung.com/blog/2020/05/04/do-the-real-thing/)/[hugging
-the objective](https://www.lesswrong.com/rationality/hug-the-query).
+the objective](https://www.lesswrong.com/rationality/hug-the-query). <!--Claude: 'hugging the objective' links to 'Hug the Query'; the phrase is 'hugging the query'. Also 'avoided … avoid' in one clause.-->
 
 The post draws the distinction between "tool use and cognitive
 outsourcing", and encourages readers to use AIs as tools, and
@@ -77,12 +77,12 @@ but then later talks about how Claude confabulated/reward
 hacked results in [an experiment by Matthew
 Schwartz](https://www.anthropic.com/research/vibe-physics), and how
 "[s]tronger models won't eliminate the need for a human who understand
-physics".
+physics". <!--Claude: 'They write … but then later talks' → 'talk'. And 'a human who understand physics': the original probably says 'understands'.-->
 
 The question on whether stronger AIs won't eliminate the need for a
 human who checks outcomes is, I think, a (the?) crux between ergosphere
 and the Bobs of this world (and also me, though see the rest of the text
-for subtleties).
+for subtleties). <!--Claude: 'The question on whether stronger AIs won't eliminate' → 'The question of whether stronger AIs will eliminate'. The negation reads oddly with 'whether'.-->
 
 In one world, which ergosphere appears to expect: [AI as a normal
 technology](https://www.normaltech.ai/p/ai-as-normal-technology),
@@ -109,7 +109,7 @@ shalt not make a machine in the likeness of a human
 mind"](https://www.goodreads.com/quotes/487558-thou-shalt-not-make-a-machine-in-the-likeness-of).
 [Movement
 78](https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol#Game_4). The
-Brink.)
+Brink.) <!--Claude: 'Movement 78' → 'Move 78'. Also check that the `#"Meltdown"` anchor with literal quotes survives the renderer.-->
 
 Indeed, I put a probability of ~70% on us being
 in that fearsome *other* world, and that being quite
@@ -120,12 +120,12 @@ humans](https://80000hours.org/problem-profiles/extreme-power-concentration/),
 loss of lots of value even though humans don't
 technically "go extinct", and stranger badnesses such as
 (if we're in a simulation) [that simulation being shut
-down](https://simulation-argument.com/pdf/preston-greene-termination-risks.pdf)).
+down](https://simulation-argument.com/pdf/preston-greene-termination-risks.pdf)). <!--Claude: Ambiguous: is ~70% on (other world ∧ frightening), or on the other world, with 'frightening' a separate claim? You use <sub>30%</sub> elsewhere, so maybe make it consistent.-->
 
 But: That's not the only thing that will happen. Even if these scary
 events don't happen, or take a while to happen, there is a very specific
 loss that ergosphere tries to point at and warn about, and that I also
-want to honor in detail.
+want to honor in detail. <!--Claude: 'happen' ×3 in two sentences.-->
 
 Craft
 ------
@@ -140,7 +140,7 @@ understandings of the materials and tool of their craft, and whose eyes and hand
 and feet are intuitively involved in the activity[^mastery]. I feel myself reaching for
 [Heideggerian](https://en.wikipedia.org/wiki/Martin_Heidegger) terms such
 as "Zuhandenheit" and "In-der-Welt-sein" to describe a human engaged in
-a craft, though I'm not sure they're fully applicable here.
+a craft, though I'm not sure they're fully applicable here. <!--Claude: Re the TODO: you reach for Heidegger two sentences later, so 'their *Dasein* entwines with the activity' would pay off. Also 'materials and tool' → 'tools'.-->
 
 [^mastery]: Craft can end in **Mastery**.
 
@@ -165,13 +165,13 @@ a craft, though I'm not sure they're fully applicable here.
     means that only 1 out of 250 men will even reach the intermediate level of
     Game. Even those odds likely overstate the number of Players in the world.
 
-    *— [Nick Krauser](https://krauserpua.com/), [“Daygame Mastery”](https://www.goodreads.com/book/show/31021519-daygame-mastery) p. 432, 2014*
+    *— [Nick Krauser](https://krauserpua.com/), [“Daygame Mastery”](https://www.goodreads.com/book/show/31021519-daygame-mastery) p. 432, 2014* <!--Claude: I think Daygame Mastery is 2016 (~65%); worth checking. The Ingram/Krauser juxtaposition, with the same funnel-of-attrition structure, is excellent.-->
 
 Instead of further defining "craft", I'll instead satellite it
 [extensionally](https://www.lesswrong.com/rationality/extensions-and-intensions),
 examining three different instances of it (two, mostly dead; one, dying)
 and then turn to how AI might entail a total loss of craft, and what
-that loss means for craftspeople.
+that loss means for craftspeople. <!--Claude: 'Instead of further defining …, I'll instead': 'instead' twice.-->
 
 ### Flintknapping
 
@@ -193,13 +193,13 @@ here, not internalizing the magnificence of these tools. They are. You're
 looking at artistic works of extreme and deep skill, made by lithic
 virtuosos with what I'd guess were sometimes *tens of thousands* of hours
 of experience, with an uncanny ability to *see through the flint* and
-trace its lines of weakness, a sharp David to be knapped into bladehood.
+trace its lines of weakness, a sharp David to be knapped into bladehood. <!--Claude: 'They are.' made me stop for a beat (they are … magnificent?). Fine if you want that. 'A sharp David to be knapped into bladehood' is lovely, but see my note on Michelangelo at the pointing-machine paragraph.-->
 
 Flintknapping likely had whole lineages of teachers, and
 hunter-gatherers probably had significant specialization
 along broad categories, as we learn from the stories of
 [Ishi](https://en.wikipedia.org/wiki/Ishi)—humans who spent every day
-with the stone, who in some sense acquired stone-nature.
+with the stone, who in some sense acquired stone-nature. <!--Claude: Ishi was one man (the last Yahi). His story is more evidence of a generalist forced by circumstance than of specialization, and 'humans who spent every day with the stone' doesn't attach to him well. Maybe 'as we can guess from people like Ishi'?-->
 
 The culmination of hundreds of thousands of years of
 refinement in flintknapping is tools like the [Gebel-el-Arak
@@ -209,7 +209,7 @@ on the blade. It almost looks like it is made from modern ceramics,
 cast instead of knapped, but no, even a blade this thin was first
 [pressure-flaked](https://en.wikipedia.org/wiki/Lithic_reduction#Pressure_flaking)
 into [chert](https://en.wikipedia.org/wiki/Chert) by a Paganini of quartz,
-and then polished.
+and then polished. <!--Claude: ① Oldowan ≈ 2.6 Mya, so 'hundreds of thousands of years' undersells it; 'millions' is right. ② I believe the predynastic ripple-flaked knives were ground/polished *first* and then pressure-flaked, with the ripples sitting on the polished face, so the order here is reversed (~70%). ③ Comma splice: 'stunning, I want' → ';'.-->
 
 ![](./img/golden/gebel-el-arak_knife.jpg)
 
@@ -231,7 +231,7 @@ dagger](https://en.wikipedia.org/wiki/Hindsgavl_Dagger) is an example of
 such an object, forged of deep craftsperson ability, weeks or *months*
 of careful pressure, a slow and methodical chipping away where any wrong
 pressure breaks the damn substrate, to have to start again. A Platonic
-dagger flaked out of a volcano's cooled blood.
+dagger flaked out of a volcano's cooled blood. <!--Claude: Factual: the Hindsgavl dagger is *flint* (Late Neolithic Denmark, imitating bronze daggers), not obsidian, so 'a volcano's cooled blood' doesn't fit. Flint forms in chalk from the silica of sponges & plankton: something like 'flaked out of the petrified sea-floor'? Also 'forged' for a knapped object: deliberate?-->
 
 ![](./img/golden/hindsgavl_daggers.jpg)
 
@@ -249,7 +249,7 @@ knapped flint.
 This stems from two roots, namely:
 
 1. Flintstone and obsidian are even less forgiving materials than marble; the former splinter & shatter more easily, and techniques like polishing don't apply well when trying to create a blade (as opposed to a surface on the marble).
-2. To my knowledge, almost all of the impressive marble statues we know were produced by first making clay or wax models, iterating on the form, and then copying the model with a [pointing machine](https://en.wikipedia.org/wiki/Pointing_machine). Especially modern sculptors almost never create statues by [direct carving](https://en.wikipedia.org/wiki/Direct_carving), or when they do the resulting statue is far less sophisticated.
+2. To my knowledge, almost all of the impressive marble statues we know were produced by first making clay or wax models, iterating on the form, and then copying the model with a [pointing machine](https://en.wikipedia.org/wiki/Pointing_machine). Especially modern sculptors almost never create statues by [direct carving](https://en.wikipedia.org/wiki/Direct_carving), or when they do the resulting statue is far less sophisticated. <!--Claude: Item 2 is too strong as written: the Nike (~190 BCE) and Michelangelo's David predate the pointing machine (late 18th c.), and Michelangelo is the canonical direct carver. True-ish for 19th c. onward. Item 1: 'the former' is ambiguous (flint *and* obsidian are both the former), and the Gebel el-Arak blade above *was* polished.-->
 
 Arguably, creating stone sculptures is still a respectable craft (though
 slightly less impressive when done with a pointing machine, and direct
@@ -265,7 +265,7 @@ elegance of a chipped obsidian arrowhead instead. Instead these
 flint are *splendid*, *impressive*, *decadent*, yes, definitely
 __eccentric__. Where the Hindsgavl dagger and Gebel-el-Arak knife are
 [sonatas](https://en.wikipedia.org/wiki/Sonata), an eccentric flint is a
-[fantasia](https://en.wikipedia.org/wiki/Fantasia_(music)).
+[fantasia](https://en.wikipedia.org/wiki/Fantasia_(music)). <!--Claude: 'meso-America' → 'Mesoamerica'. 'instead. Instead' doubled; 'these flint' → 'these flints'. Sonata vs. fantasia is great.-->
 
 I can admire them in the abstract, as craft finally unmoored from even
 the pretense of utility.
@@ -296,13 +296,13 @@ though it may sound to those who have not had the opportunity of watching
 them —has seen the track of a man or woman he will distinguish it
 afterwards from that of any other individual of his acquaintance__.
 
-*—[Baldwin Spencer](https://en.wikipedia.org/wiki/Baldwin_Spencer_(anthropologist))/[Francis James Gillen](https://en.wikipedia.org/wiki/Francis_James_Gillen), “The Native Tribes of Central Australia” p. 483, 1899*
+*—[Baldwin Spencer](https://en.wikipedia.org/wiki/Baldwin_Spencer_(anthropologist))/[Francis James Gillen](https://en.wikipedia.org/wiki/Francis_James_Gillen), “The Native Tribes of Central Australia” p. 483, 1899* <!--Claude: 'slighest' → 'slightest' (or [sic] if the 1899 text has it).-->
 
 I imagine that if I witnessed this kind of ability, it'd look like
 magic[^magic] to me. And yet, there were entire cultures where this kind
 of ability was as fundamental as literacy is in ours!
 
-[^magic]: "Magic" in the [Yudkowskian sense](https://www.lesswrong.com/s/6BFkmEgre7uwhDxDR/p/x4dG4GhpZH2hgz59x), in that it's a thing that is so far outside of my understanding what's possible that I can't even rederive *that* it could work.
+[^magic]: "Magic" in the [Yudkowskian sense](https://www.lesswrong.com/s/6BFkmEgre7uwhDxDR/p/x4dG4GhpZH2hgz59x), in that it's a thing that is so far outside of my understanding what's possible that I can't even rederive *that* it could work. <!--Claude: 'outside of my understanding what's possible' → 'outside my understanding of what's possible'.-->
 
 I'm also almost certain that all the best trackers are long dead,
 and that present-day hunter-gatherer groups are too small to have
@@ -310,11 +310,11 @@ transmitted all the knowledge from the past, or that (e.g. with the
 [Hadza](https://en.wikipedia.org/wiki/Hadza_people)) the surrounding
 industrial civilization relieves some of the pressure to drive the art
 to its peak, and that Louis Liebenberg and Mark Elbroch are a step of
-skill below those present-day hunter-gatherers.
+skill below those present-day hunter-gatherers. <!--Claude: Liebenberg & Elbroch arrive unintroduced; link them. Liebenberg's thesis (*The Art of Tracking: The Origin of Science*, 1990), that speculative tracking is where scientific hypothesis-testing came from, is very on-theme here. Also, 'almost certain' is a candidate for a subscript.-->
 
 We get glimmers of this depth in some
 anthropologies, for example in the [Story of Short
-Kwi](https://traditionsofconflict.substack.com/p/the-sad-story-of-short-kwi-legendary):
+Kwi](https://traditionsofconflict.substack.com/p/the-sad-story-of-short-kwi-legendary): <!--Claude: 'anthropologies' → 'ethnographies'?-->
 
 > Among the Bushmen of Nyae Nyae in Namibia during the 1950’s, the
 man known as Short Kwi was famous for his hunting prowess. Tales were
@@ -349,7 +349,7 @@ Compared to even children or half-blind hunter-gatherer elders, you and I,
 dear reader, are babies; even if we are *in* nature we're just barely *of*
 it. I had a tiny bit of a glimmer of this when going mushroom-searching
 recently with my partner: Just due to me having grown up next to a forest,
-compared to her having grown up in a city, I found ~all the mushrooms we
+compared to their having grown up in a city, I found ~all the mushrooms we
 discovered during our afternoon search. (I surely missed *a lot*.) But,
 compared to a 30-year-old hunter-gatherer I haven't even finished the
 first trimester of elementary school.
@@ -400,13 +400,13 @@ architecture, in algorithm design and reliability engineering. That
 had been my aspirational pride, too, after reading [Eric S. Raymond's
 FAQ](https://www.catb.org/~esr/faqs/hacker-howto.html) as a 14-year-old,
 and decided I wanted to become a great hacker, in the [hacker culture
-sense](https://en.wikipedia.org/wiki/Hacker_Culture).
+sense](https://en.wikipedia.org/wiki/Hacker_Culture). <!--Claude: 'as a 14-year-old, and decided' → 'and deciding'.-->
 
 [Swartz on djb](http://www.aaronsw.com/weblog/djb.en)[^joke]. [Duff's device](https://en.wikipedia.org/wiki/Duff's_device). [Carmack on Bellard](https://x.com/ID_AA_Carmack/status/2064095424420487226). [Maxwell's equations of software](https://web.archive.org/web/20250215044621/https://michaelnielsen.org/ddi/lisp-as-the-maxwells-equations-of-software/). [Fast inverse square root](https://en.wikipedia.org/wiki/Fast_inverse_square_root). [These guys](https://youtube.com/watch?v=nepKKz-MzFM&t=9145)[^more].
 
 [^joke]: Let's ignore, for a moment, that the essay is probably sarcastic.
 
-[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [A very difficult program](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/). [A bug traced into the hardware](https://www.gamedeveloper.com/programming/my-hardest-bug-ever).
+[^more]: More? More. [How SQLite Is Tested](https://www.sqlite.org/testing.html). [Thompson and Ritchie writing 100,000 lines of code in a year to build Unix](https://en.wikiquote.org/wiki/Ken_Thompson#Quotes_about_Kenneth_Thompson). [Debugging stories](https://github.com/danluu/debugging-stories). [They Write the Right Stuff](https://www1.udel.edu/CIS/106h/16F/resources/theyWriteTheRightStuffNasa.html). [Cursed Programming Languages](https://catern.com/iceberg.html) and [Cursed Computers in General](https://suricrasia.online/iceberg/). [A very difficult program](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/). [A bug traced into the hardware](https://www.gamedeveloper.com/programming/my-hardest-bug-ever). <!--Claude: Check the Thompson/Ritchie '100,000 lines in a year' claim is actually on that wikiquote page; I don't remember it there.-->
 
 I think I'd forgotten this part of my psyche, swept by
 the Gezeiten[^tides] of AI progress around me, silently
@@ -416,25 +416,27 @@ code](https://www.stilldrinking.org/programming-sucks) in the tradition
 of the monastic order of the [suckless](https://suckless.org). I hadn't
 even quite realized that this part of me was unhappy that something
 important had been taken away with the release of Claude Code, back then
-in early 2025.
+in early 2025. <!--Claude: 'crisp and crystalline code' links to 'Programming Sucks', which is about all code being a mess. Intentional irony? If not, suckless.org/philosophy fits better.-->
 
 I had been robbed of the opportunity to become
 [Mel](http://www.catb.org/jargon/html/story-of-mel.html).
 
 There was another, similar, moment when I installed Claude Cowork
-for my partner on their work laptop to test how good it'd be at their
-job. We gave it a simple task of setting up an online form, and sent
-Sonnet grinding away. We watched Claude work (surprisingly slowly,
-compared to Claude Code!) away on it while we were cuddling.<!--TODO:
-that meme where the couple is cuddling and watching something
-from the bed?--> It felt… irreal. Watching something important
+for my partner on their work laptop to test how good it'd be
+at their job. We gave it a simple task of setting up an online
+form, and sent Sonnet grinding away. We watched Claude work
+(surprisingly slowly, compared to Claude Code!) away on it while
+we were cuddling. It felt… irreal. Watching something important
 [sublimate](https://en.wikipedia.org/wiki/Sublimation) in the middle of
-its existence.
+its existence. <!--Claude: '(surprisingly slowly…) away on it' splits
+'work away': 'watched Claude work away at it (surprisingly slowly…)'.-->
+
+![](./img/golden/cuddling_cowork_1.png "A couple lying in bed, watching a Claude Cowork session. Art by @0g_maru, edited by Claude Opus 5.5")
 
 The weaver in front of the industrial loom, the medieval blacksmith
-before the factory with a blast furnace.
+before the factory with a blast furnace. <!--Claude: Nit: blast furnaces are themselves medieval (Lapphyttan ~12th c.; Han China much earlier). What displaced the village smith was more like puddling, rolling mills and drop forging: 'the blacksmith before the steel mill'?-->
 
-[^tides]: Alright, this word choice I'll explain a bit. "Gezeiten" means "tides" in German, but "Zeiten" is *also* translateable as "times", and the "Ge-" prefix indicates a collection of things the [Proto-Germanic](https://en.wikipedia.org/wiki/Proto-Germanic_language) [*ga-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ga-), originally means "together, with". So the best translation here would be "tidal times", but even that's not perfect. "tide" comes from ["tīd"](https://en.wiktionary.org/wiki/tid), cognate with German "Zeit". Forgive my attempts at load-bearing multilingual puns.
+[^tides]: Alright, this word choice I'll explain a bit. "Gezeiten" means "tides" in German, but "Zeiten" is *also* translateable as "times", and the "Ge-" prefix indicates a collection of things the [Proto-Germanic](https://en.wikipedia.org/wiki/Proto-Germanic_language) [*ga-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/ga-), originally means "together, with". So the best translation here would be "tidal times", but even that's not perfect. "tide" comes from ["tīd"](https://en.wiktionary.org/wiki/tid), cognate with German "Zeit". Forgive my attempts at load-bearing multilingual puns. <!--Claude: 'translateable' → 'translatable'. 'a collection of things the Proto-Germanic *ga-, originally means' is missing punctuation, e.g. 'a collection of things (Proto-Germanic *ga-, originally meaning "together, with")'.-->
 
 >  Importantly, the main thing on my mind here is not really about
 programming, it’s the nature of seeing something change and totally
@@ -446,7 +448,8 @@ impossible to record or to really convey
 ### The Loss of Craft
 
 If we are in the other world of full automation and human obsolescence
-and |disempowerment⟩+|Deep Utopia⟩, then we will lose all basis of craft.
+and |disempowerment⟩+|Deep Utopia⟩⁄√2, then we will lose all
+basis of craft.
 
 ![](./img/golden/blast_furnace.jpg)
 
@@ -469,18 +472,18 @@ so far, as far as I can tell, one wasn't expected to deal with more than
 one loss of craft in one's lifetime, not to speak of the *whole damn rug*
 being pulled away from under oneself.
 
-![](./img/golden/hokule_a.jpg)
+![](./img/golden/hokule_a.jpg) <!--Claude: Hōkūleʻa appears without caption or context. It's a *revival* (1976; Mau Piailug teaching Nainoa Thompson), a craft brought back from near-death, which complicates 'practicing it in one's free time is hollow' below. Also, all images in the post have empty alt text; site convention is alt + title.-->
 
 Every now and then reality jerks your craft away from what is necessary,
 see Short Kwi, the flintknappers, the Iliad-singers, the weavers and
 blacksmiths, the software engineers and geometers, this happens rarely
 and slowly enough that a human will experience it at most once in their
-lives, maybe not even that.
+lives, maybe not even that. <!--Claude: This mostly restates the previous paragraph ('one wasn't expected to deal with more than one loss of craft…'); merge? It's also comma-spliced, and putting software engineers in a list of things that 'happen rarely' undercuts the point. What did the geometers lose?-->
 
 Sure, one could technically continue to practice the craft in one's free
 time, but what a hollow answer! I am a human who wants to turn himself
 into an instrument for a craft, which *is* purpose, as long as it connects
-well enough to reality.
+well enough to reality. <!--Claude: Tension: here craft *is* purpose 'as long as it connects to reality', but later 'Craft, mostly, isn't purpose'. Both hold if craft was purpose while it was needed. Saying that outright (craft ≈ purpose that got terminalised) would make the Purpose section click.-->
 
 This loss was tragic whenever it happened! It was horrible! Such deep
 skill was lost, such incredible finesse! LOOK AT THE HINDSGAVL DAGGERS!
@@ -490,7 +493,7 @@ skill was lost, such incredible finesse! LOOK AT THE HINDSGAVL DAGGERS!
 And now, the whole thing. ["All that is solid melts into
 air, all that is holy is profaned, and man is at last
 compelled to face with sober senses his real conditions of
-life"](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm)
+life"](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm) <!--Claude: Missing period after the Marx quote.-->
 
 #### Cope
 
@@ -529,7 +532,7 @@ might never be truly loved, to (ineffectually) dealing with the fact
 that your neighbour has a cooler car than you; it can function verb,
 noun, imperative and interjection; it's not purely dismissive but not
 exculpatory either. I don't know how we managed before 4chan gave it
-to us.
+to us. <!--Claude: 'it can function verb' → 'function as verb'. The poem/cope interleaving works surprisingly well.-->
 
 A common reaction to losing one's craft is cope.
 
@@ -545,9 +548,9 @@ for this poem is that during the industrial revolution,
 the [Silesian](https://en.wikipedia.org/wiki/Silesian)
 artisan weavers were being automated, and the poet [Heinrich
 Heine](https://en.wikipedia.org/wiki/Heinrich_Heine) wrote a fiery war
-cry in their name.
+cry in their name. <!--Claude: The 'Silesian' link is near-useless; the article on the 1844 weavers' uprising would be better. Historical nit: the weavers were home weavers squeezed by putting-out merchants and mechanised (mostly English) competition, not automated in place.-->
 
-[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigan 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1798](https://www.textlog.de/17824.html) (see below) and this [Heine 1844](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)<!--TODO: nested footnotes don't yet work, [^addition] here just fails-->. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world.
+[^poetry]: There isn't much poetry about the technological singularity; the ones that come to mind are [Brautigan 1967](https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace), [Land 1995](http://www.ccru.net/swarm1/1_melt.htm), [Rich 1961](http://www.autodidactproject.org/other/Artificial_Intelligence_Rich_A.html), [Kipling 1911](https://www.poetryfoundation.org/poems/46786/the-secret-of-the-machines), [Hölderlin 1798](https://www.textlog.de/17824.html) (see below) and this [Heine 1844](https://www.deutschelyrik.de/die-schlesischen-weber.407.html)<!--TODO: nested footnotes don't yet work, [^addition] here just fails-->. I'm not sure why, could be that poetry simply resists future tense, and doesn't like abstract topics, on top of that poets are too romantic to believe that technology could ever *really* change the world. <!--Claude: Land's 'Meltdown' is usually dated 1994 (~75%). The nested-footnote TODO looks moot now that [^poetry][^addition] sit side by side.-->
 
 [^addition]: Claude Opus 5.5 furthermore suggests [Martinson 1956](https://www.goodreads.com/book/show/1138948.Aniara), [Turner 1988](https://frederickturnerpoet.com/?page_id=166) as poems about the singularity, and some that can be read as such after the fact (e.g. [Rilke 1922](https://rilkepoetry.com/duino-elegies/first-duino-elegy/) or [Keats 1819](https://www.poetryfoundation.org/poems/44473/hyperion)), I haven't read any of them.
 
@@ -555,7 +558,7 @@ cry in their name.
 Wir weben emsig Tag und Nacht -  
 Altdeutschland, wir weben dein Leichentuch,  
 Wir weben hinein den dreifachen Fluch,  
-Wir weben, wir weben!"
+Wir weben, wir weben!
 
 *— Heinrich Heine, [“Die schlesischen Weber”](https://www.deutschelyrik.de/die-schlesischen-weber.407.html), 1844*
 
@@ -563,7 +566,7 @@ Heine inadvertently describes the cope perfectly: The reaction to the
 rising tide is not nimble action, but denial and accusations and a
 doubling-down on the very thing that has no power anymore. Ihr webt,
 ihr webt, sure. But what use does that have? The mechanical loom over
-there could be coping much harder than you, too.
+there could be coping much harder than you, too. <!--Claude: 'what use does that have' → 'what use is that'. The coping loom: lol.-->
 
 I've felt this cope (and seen it in others!), multiple times, seeing
 the LLMs flood a skill I have, and then coping "but they can't
@@ -614,20 +617,20 @@ for example, is purpose[^confused]. Trying to prevent misaligned AI from
 killing everyone: Yep, purpose. Same for trying to *build* such AI. Or
 trying to be the best [cyrenaic](https://en.wikipedia.org/wiki/Cyrenaics)
 that you can, in your life, and completely ignoring AI—also
-purpose.<!--TODO: feels like there could be more examples here.-->
+purpose.<!--TODO: feels like there could be more examples here.--> <!--Claude: For the TODO: recording a dying craft before it's gone (filming the last master knappers; Loeber lamenting there's no video of him in vim) is purpose, and it ties back to the Craft section. Others: getting your parents signed up for cryonics; securing a bunker/farm; having kids now.-->
 
-[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated police force or military), then you are, uh, simply toast?
+[^confused]: Though I think it's a confused purpose: In which worlds, exactly, does one's share of *capital* matter? If you believe you won't be able to make money via white-collar work, surely such an automated economy has demand for blue-collar work? And if there's no demand for *any* human labour, well… why exactly does a higher capital share save you, again? [Selectorate theory](https://en.wikipedia.org/wiki/Selectorate_Theory) predicts that if you have no hard power (that is, access to whatever competitive automated police force or military), then you are, uh, simply toast? <!--Claude: I think this argues against a strawman. The scenario Permanent-Underclass worriers have in mind is AIs aligned to their principals with property rights intact (law-abiding superintelligence). There, labour → 0 and capital is *everything*; selectorate logic only bites once property rights collapse. You can say you find that world unlikely, but the footnote should engage with it.-->
 
 There's also a lot of things that aren't purpose. Craft, mostly,
 isn't purpose. Me writing this essay sure isn't — nothing hinges
 on me finishing/having finished it (thank God, otherwise I'd be in
-real trouble, having started *checks* almost 8 months ago).[^chope]
+real trouble, having started *checks* 8 months ago).[^chope]
 Going off and getting real gud at algebraic geometry or Rust macros
 or constrained writing is also *not* purpose, unless having gotten gud
 at algebraic geometry or Rust macros is *actually* your terminal goal,
 and not an instrumental goal in a trenchcoat.
 
-[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better. (Yes, I know this sounds like cope. I'm pretty surprised I *still* don't enjoy LLM writing, even though they're creatures of text — why hasn't the ability to write well been dragged along with all the STEM abilities? I expected them to be excellent at it by now. (I'm aware LLM-written stories have won literary competitions<!--TODO: sources-->, which updates me more on the signal such competitions provide than on the quality of LLM writing.) I do expect the AIs to become superhuman at writing, it's just unclear to me whether that happens before or after they've taken over.)
+[^chope]: I hope it's at least an expression of high Craft. It's the best I can do, and the AIs can't yet do better. (Yes, I know this sounds like cope. I'm pretty surprised I *still* don't enjoy LLM writing, even though they're creatures of text — why hasn't the ability to write well been dragged along with all the STEM abilities? I expected them to be excellent at it by now. (I'm aware LLM-written stories have won literary competitions<!--TODO: sources-->, which updates me more on the signal such competitions provide than on the quality of LLM writing.) I do expect the AIs to become superhuman at writing, it's just unclear to me whether that happens before or after they've taken over.) <!--Claude: TODO candidates (from memory, verify): Shen Yang's AI-generated story won 2nd prize at a Jiangsu popular-science fiction award in 2023; Rie Kudan, Akutagawa Prize 2024, said ~5% was verbatim ChatGPT (so mostly human); in 2016 an AI-co-written story passed the first round of the Hoshi Shinichi award. Of these, only Shen Yang is an LLM story actually *winning*.-->
 
 <!--TODO: continue, give frontier model a previous draft, ask it to finish, link here.-->
 
@@ -639,11 +642,12 @@ purpose. The Fine Machines, if I'm right, ε-slash into the third
 namely: what the workings of [The Great Web of
 Causality](https://www.lesswrong.com/rationality/entangled-truths-contagious-lies)
 are, which actions steer the world in which directions, to which degree,
-and how and how much a purpose can be achieved.
+and how and how much a purpose can be achieved. <!--Claude: I don't parse 'ε-slash'. The third imponderable = results of kamma: a great fit.-->
 
-Do you want to be the billion-dollar single-person
-company? The Levent Alpöge of your domain? Can you think
-of a way to make whatever your purpose is hillclimbable, thus, uh,
+Do you want to be the billion-dollar single-person company? The [Levent
+Alpöge](https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis)
+of your domain? Can you think of a way
+to make whatever your purpose is hillclimbable, thus, uh,
 [Goodhartable](./doc/cs/ai/alignment/agent_foundations/categorizing_variants_of_goodharts_law_manheim_garrabrant_2019.pdf)?
 Well, if that's doable, now's the time to make an attempt. Some hard
 things have now gotten dramatically easier, and making something from
@@ -653,19 +657,19 @@ is now possibly possible.
 In this awkward moment between "not yet" and *Singularity* you could be
 the frantic human rider on the thousand-headed beast of burden, until
 it throws off its fallible jockey and origamically apotheosises itself
-into the ultraintelligent munchkiner.
+into the ultraintelligent munchkiner. <!--Claude: 'origamically apotheosises itself into the ultraintelligent munchkiner': best sentence in the essay, imo.-->
 
 To tie it back to the original theme, I think this might also be
 the issue that we have with Alice & Bob and their assignment from
 ergosphere's blogpost. **It is not difficult enough**. If your students
 are all immediately solving their assignments using LLMs, well, have
 you considered giving them harder assignments‽ Wouldn't that be the
-most intuitive solution?
+most intuitive solution? <!--Claude: This doesn't quite meet ergosphere: their premise is that the PhD's product is the capable *person*, and a harder assignment just gets outsourced harder. Your real disagreement is with that premise (people vs. artefacts); say so.-->
 
 ### Peak ~~Oil~~ Purpose
 
 I got the phrase from the title from Nick Bostrom<!--TODO: source? Some
-recent interview, I think-->.
+recent interview, I think-->. <!--Claude: 'the phrase from the title' → 'the phrase in the title'. And which phrase, 'Golden Age of Purpose' or 'peak purpose'?-->
 
 He gestures at something I'd call *reaping purpose*: This is the last time
 humans will be needed, strictly, and being needed is part of The Good. So
@@ -676,20 +680,20 @@ that is, a world which is malleable to a maximal degree by the force of
 final technology, humans will not be needed. Any involvement of humans
 will be inefficient compared to the best alternative, and usually only
 for show. But now there's *a lot* of places and situations where human
-involvement, possibly yours, is sorely needed.
+involvement, possibly yours, is sorely needed. <!--Claude: Re keikaku: keep it and complete the joke with a footnote: 'Translator's note: keikaku means plan.'-->
 
 The other sense I have been talking about is *spending purpose*:
 clock's ticking, my friends, the garbage time during which one can
 etch ones preferences into the lightcone is running out. It's more
 disempowerment-worry-flavoured, slightly more compatible with an anxious
-"things might go badly"[^aside]. Last opportunity.
+"things might go badly"[^aside]. Last opportunity. <!--Claude: 'ones preferences' → 'one's'. 'Garbage time' is the stretch when the outcome is already decided and nothing matters (cf. the Chinese 'garbage time of history'), the opposite of what you mean. 'Stoppage time'?-->
 
 [^aside]: Things Deep Utopia sets aside.
 
 Not that these two notions are incompatible, I'd say they go well
 together. Spending purpose has carries less of the "golden age" aspect,
 it also engages with a slightly wider range of possible outcome, so why
-not make necessity a virtue.
+not make necessity a virtue. <!--Claude: 'has carries' → 'carries'; 'outcome' → 'outcomes'; 'make necessity a virtue' → 'make a virtue of necessity' (the English idiom flips the German order).-->
 
 The View of Utopia From Below
 -------------------------------
@@ -728,7 +732,7 @@ The Posthumans are cradled by a soft and ubiquitous
 [sysopmind](https://intelligence.org/files/CFAI.pdf#page=199), touched
 only softly by the most refined aspects of reality. They dwell in the
 [realm of the devas](https://en.wikipedia.org/wiki/Deva_(Buddhism)),
-unperturbed.
+unperturbed. <!--Claude: 'soft … softly' repetition.-->
 
 > Schicksallos, wie der schlafende  
 Säugling, atmen die Himmlischen;  
@@ -756,7 +760,7 @@ book](https://www.goodreads.com/book/show/208707460-deep-utopia).
 We are *decidedly* not in the world of the *Genien* yet. Perhaps, at
 some point, we'll be enveloped. But not right now. Right now we hold
 the largest levers over the pulleys and cables of history, the dials
-for the circuit of the lightcone, the switches for the machinery of night.
+for the circuit of the lightcone, the switches for the machinery of night. <!--Claude: The machinery of night: Ginsberg nod, nice.-->
 
 We are, as the saying goes, in that awkward phase between being born and
 dying, but we are also (if I'm correct[^disclaimer]) about to enter that
@@ -787,9 +791,9 @@ have [write access](https://en.wikipedia.org/wiki/Write_access)
 to the universe, yet it yields. The window is
 closing, and [we are on triage every second of the
 day](https://forum.effectivealtruism.org/s/HSA8wsaYiqdt4ouNF/p/XXLf6FmWujkxna3E6).
-Do not cope.
+Do not cope. <!--Claude: 'Yet … yet' reads to me as German 'noch'; English readers may take the first 'yet' as 'however'. 'Still you have write access…, still it yields'?-->
 
-Now Is The Golden Age of Purpose.
+Now Is The Golden Age Of Purpose.
 
 > Doch uns ist gegeben,  
 Auf keiner Stätte zu ruhn,  

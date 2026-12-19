@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from load import get_sleep
-from stats import control_likelihood_ratio_statistic, llrt_pval
+from stats import control_likelihood_ratio_statistic, perm_pval
 
 import numpy as np
 import pandas as pd
@@ -48,7 +48,7 @@ for ax, (col, label) in zip(axes.flat, metrics):
 	n=non[col].dropna()
 
 	lam=control_likelihood_ratio_statistic(m, n)
-	p=llrt_pval(lam)
+	p=perm_pval(m, n)
 	cohen_d=(m.mean()-n.mean())/pd.concat([m,n]).std()
 
 	ax.hist(n, bins=25, alpha=0.5, color='steelblue', label=f'no mel (n={len(n)})', density=True)

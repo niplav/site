@@ -2,7 +2,7 @@ import pymc as pm
 import numpy as np
 import arviz as az
 import matplotlib.pyplot as plt
-from scipy import stats
+from scipy import stats, integrate
 
 def mcmc_market_analysis(distances, null_sigmas=[0.7]):
 	"""
@@ -11,7 +11,7 @@ def mcmc_market_analysis(distances, null_sigmas=[0.7]):
 	Model: distances ~ HalfNormal(σ)
 	Prior: σ ~ HalfNormal(0.5)
 
-	Calculate Bayes factors by comparing likelihoods.
+	Bayes factor: marginal likelihood vs. likelihood under fixed null σ.
 	"""
 	distances = np.array(distances)
 
@@ -31,16 +31,15 @@ def mcmc_market_analysis(distances, null_sigmas=[0.7]):
 	print(f"Posterior mean σ: {σ_mean:.3f}")
 	print()
 
-	# Calculate Bayes factors against null hypotheses
-	results = {}
+	# Bayes factor against the null: marginal likelihood of the data
+	# under the prior on σ, *not* the likelihood at the posterior mean
+	# (that would fit σ to the data and then score the same data).
 	null_σ = null_sigmas[0]
-	# Likelihood under adaptive model (at posterior mean)
-	ll_adaptive = np.sum(stats.halfnorm.logpdf(distances, scale=σ_mean))
-
-	# Likelihood under null model (fixed σ)
+	lik = lambda s: np.exp(np.sum(stats.halfnorm.logpdf(distances, scale=s)))
+	ml, _ = integrate.quad(lambda s: lik(s)*stats.halfnorm.pdf(s, scale=0.5), 0, np.inf)
+	ll_adaptive = np.log(ml)
 	ll_null = np.sum(stats.halfnorm.logpdf(distances, scale=null_σ))
 
-	# Bayes factor and evidence
 	log_bf = ll_adaptive - ll_null
 	bits = log_bf / np.log(2)
 	bf = np.exp(log_bf)
@@ -55,12 +54,19 @@ def mcmc_market_analysis(distances, null_sigmas=[0.7]):
 	}
 
 	print(f"vs Null σ = {null_σ}:")
-	print(f"  Log likelihood (adaptive): {ll_adaptive:.3f}")
+	print(f"  Log marginal likelihood (adaptive): {ll_adaptive:.3f}")
 	print(f"  Log likelihood (null): {ll_null:.3f}")
 	print(f"  Evidence: {bits:.2f} bits")
 	print(f"  Bayes factor: {bf:.1f}:1 in favor of adaptive")
 
 	return trace, results
+
+def categorical_bits(markets):
+	"""Bits by which the market forecasts beat a uniform forecast over
+	the buckets: Σ log₂(p_market(outcome)/p_uniform(outcome)). Both
+	are fully specified, so this is a likelihood ratio with no free
+	parameters."""
+	return sum(np.log2(p[i]*len(p)) for p, i in markets)
 
 def plot_analysis(trace, distances):
 	"""Plot posterior and model diagnostics"""
@@ -103,5 +109,15 @@ if __name__ == "__main__":
 
 	print(f"\nEvidence: {bits:.3f} bits")
 	print(f"(vs null hypothesis σ = 0.7)")
+
+	# Bucket probabilities (d<0, 0–0.2, 0.2–0.6, 0.6–1, >1) and the
+	# index of the bucket the result fell into. Lumenator resolved to
+	# bucket 2 (d=0.55); the post's current d=0.679 would be bucket 3.
+	markets = [
+		(np.array([0.06, 0.29, 0.39, 0.19, 0.07]), 2),	# pomodoro
+		(np.array([0.39, 0.41, 0.08, 0.06, 0.05]), 0),	# vitamin D
+		(np.array([0.11, 0.23, 0.27, 0.29, 0.11]), 2),	# lumenator
+	]
+	print(f"Markets vs. uniform forecast: {categorical_bits(markets):.3f} bits")
 
 	plot_analysis(trace, distances)
