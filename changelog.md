@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2019-04-02, modified: 2026-12-04, language: english, status: in progress, importance: 3, confidence: log*
+*author: niplav, created: 2019-04-02, modified: 2026-12-20, language: english, status: in progress, importance: 3, confidence: log*
 
 > __A monthly review of changes on this website.__
 
@@ -22,6 +22,22 @@ Monthly updates are sent out [via substack](https://niplav.substack.com/),
 the content is a copy of each monthly changelog. [Here's the RSS
 feed](https://niplav.substack.com/feed). Don't expect any *different*
 content.
+
+December 2026
+--------------
+
+* [Now Is The Golden Age Of Purpose](./golden.html)
+* [Lumenator RCT](./platforms.html#Lumenator)
+* [Too Good to be True: Training an RL Agent to be Suspicious](./suspicious.html)
+* LLM-generated:
+* [Notes](./notes.html) now sorted reverse-chronologically, plus redirect anchor links at the bottom.
+
+### Links
+
+* [The Hardest Program I’ve Ever Written (Bob Nystrom, 2015)](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/)
+* [A New “Grammar of Ornament” (sarahconstantin, 2026)](https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament)
+* [Loom: interface to the multiverse (janus, 2021)](https://generative.ink/posts/loom-interface-to-the-multiverse/)
+* [Dune notes (Gwern Branwen, 2018)](https://gwern.net/dune)
 
 September, October & November 2026
 -----------------------------------

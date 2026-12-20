@@ -278,9 +278,13 @@ My favourite LLM outputs. These have received varying degrees of editing,
 but usually not that much, so I *do* consider them kinda sloppy. Peruse at
 your own risk.
 
-* Comparisons, Analogies, Equivalences
-	* [Cross-Domain System Analogies](./outputs/analogies.html)
-	* [Multi-Scale Immune System Comparison](./outputs/immune.html)
+<!--TODO: get Claude to guess/infer the author LLMs here-->
+
+* Collections
+	* [Chains of Thought](./outputs/cots.html)
+	* [Encoding Information](./outputs/encoding.html)
+	* [Do Games Favor Offense or Defense with Increasing Player Skill?](./outputs/scaling.html)
+	* [Verification Complexity of NP Problems](./outputs/verification.html)
 * Fiction
 	* [😊](./outputs/😊.html)
 	* [The Book of the Tweeters](./outputs/job.html) (the model cooked with this one ngl)
@@ -291,9 +295,9 @@ your own risk.
 * Medianworlding
 	* [Niplavistan](./outputs/niplavistan.html)
 * [Plan for a New Atlantropa Dam](./outputs/atlantropa.html)
-* [Encoding Information](./outputs/encoding.html)
-* [Do Games Favor Offense or Defense with Increasing Player Skill?](./outputs/scaling.html)
-* [Verification Complexity of NP Problems](./outputs/verification.html)
+* Comparisons, Analogies, Equivalences
+	* [Cross-Domain System Analogies](./outputs/analogies.html)
+	* [Multi-Scale Immune System Comparison](./outputs/immune.html)
 
 Translations
 ------------

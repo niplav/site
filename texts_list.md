@@ -17,6 +17,10 @@ comments or tweets, because that would be too extensive.
 A '\*' prefix signifies I'm still reading the
 text, a '|123' prefix shows I abandoned reading the text at page 123.
 
+* [Dune notes (Gwern Branwen, 2018)](https://gwern.net/dune)
+* [The Hardest Program I’ve Ever Written (Bob Nystrom, 2015)](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/)
+* \* Skulduggery Pleasant: the FacelessOnes (Derek Landy, 2010)
+* \* Multiverse-wide Cooperation via Correlated Decision Making (Caspar Oesterheld, 2018)
 * [Feed your brain to puppies so you become the puppies (Mariven, 2026)](https://mariven.substack.com/p/feed-your-brain-to-puppies-so-you)
 * [the no magic ood principle (leogao, 2026)](https://www.lesswrong.com/posts/YiRsCfkJ2ERGpRpen/leogao-s-shortform?commentId=m67iZekXbczBX9ZD5)
 * [Guardian Angels: LLM Personalization for Productivity and Security (Gwern Branwen, 2026)](https://gwern.net/guardian-angel)
@@ -28,11 +32,10 @@ text, a '|123' prefix shows I abandoned reading the text at page 123.
 * [A New “Grammar of Ornament” (sarahconstantin, 2026)](https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament)
 * [A Buddhist, Sam Bankman-Fried, and an Economist Walk Into a Bar (Louis Arge, 2026)](https://louisarge.com/blog/buddhist-sbf-economist-bar)
 * [We Must Pace the Frontier, Part 2 (Dario Amodei, 2026)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
-* \* Grenzscheide zweier Welten — Petrarcas Besteigung des Mont Ventoux (Anonymous, 1995)
+* Grenzscheide zweier Welten — Petrarcas Besteigung des Mont Ventoux (Anonymous, 1995)
 * [The stochastic parrots have apparently proved the Riemann Hypothesis (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10344)
 * [I’ve been drinking wine in my kitchen (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10362)
 * [HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT (Scott Aaronson, 2026)](https://scottaaronson.blog/?p=10379)
-* \* Artificial Intelligence Toolkit for In-house Lawyers (Aparna D. Williams/Douwe Groenevelt/Malaika Roemer/Meganne Thaxton/Schellie-Jayne Price, 2026)
 * [Value Generalisation 1: a Research and Deployment Program (Stuart Armstrong, 2026)](https://www.alignmentforum.org/s/EYgCdcxsn73fKWWra/p/58zFSWp8Tmxij6ckK)
 * [Returning to ARC (paulfchristiano, 2026)](https://www.alignmentforum.org/posts/vLFh8HP3hyNy9MCwe/returning-to-arc)
 * Exhalation (Ted Chiang, 2008)
