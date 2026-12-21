@@ -1878,3 +1878,6 @@ datetime,substance,amount,experiment,id,prediction
 2026-12-18T21:23:30+01:00,l-theanine,500m,,,
 2026-12-18T21:23:30+01:00,magnesium,300mg,,,
 2026-12-18T21:24:14+01:00,zinc,25mg,,,
+2026-12-21T13:32:34+01:00,caffeine,50mg,,,
+2026-12-21T13:32:39+01:00,vitaminb12,500μg,,,
+2026-12-21T13:32:44+01:00,vitamind3,25μg,,,

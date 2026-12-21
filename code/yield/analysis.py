@@ -22,7 +22,7 @@ TAU_MIN = 1
 TAU_MAX = 96
 FITBIT_PATH = '/usr/local/src/myfitbit/BS7PZZ'
 TIMELINE_PATH = '/usr/local/backup/google/Timeline.json'
-AIR_PATH = '/usr/local/etc/data/air.csv'
+AIR_PATH = '/usr/local/data/air.csv'
 CONSULTING_PATH = os.path.expanduser('~/admn/consulting')
 SUBSTANCES = [
 	'melatonin', 'creatine', 'vitamind3', 'caffeine', 'sugar',

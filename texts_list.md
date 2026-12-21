@@ -19,7 +19,7 @@ text, a '|123' prefix shows I abandoned reading the text at page 123.
 
 * [Dune notes (Gwern Branwen, 2018)](https://gwern.net/dune)
 * [The Hardest Program I’ve Ever Written (Bob Nystrom, 2015)](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/)
-* \* Skulduggery Pleasant: the FacelessOnes (Derek Landy, 2010)
+* Skulduggery Pleasant: the FacelessOnes (Derek Landy, 2010)
 * \* Multiverse-wide Cooperation via Correlated Decision Making (Caspar Oesterheld, 2018)
 * [Feed your brain to puppies so you become the puppies (Mariven, 2026)](https://mariven.substack.com/p/feed-your-brain-to-puppies-so-you)
 * [the no magic ood principle (leogao, 2026)](https://www.lesswrong.com/posts/YiRsCfkJ2ERGpRpen/leogao-s-shortform?commentId=m67iZekXbczBX9ZD5)

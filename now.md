@@ -48,7 +48,6 @@ Currently, I am actively reading the following texts:
 * Der Baader Meinhof Komplex (Stefan Aust, 2008)
 * The Loss of Control Playbook: Degrees, Dynamics, and Preparedness (Charlotte Stix/Annika Hallensleben/Alejandro Ortega/Matteo Pistillo, 2025)
 * Multiverse-wide Cooperation via Correlated Decision Making (Caspar Oesterheld, 2018)
-* Skulduggery Pleasant: the FacelessOnes (Derek Landy, 2010)
 * The Wikipedia [Level 3 Vital articles](https://en.wikipedia.org/wiki/Wikipedia%3AVital_articles). Progress: 9/1000.
 	* [Book (2019)](https://en.wikipedia.org/wiki/Book)
 	* [Hammurabi (2023)](https://en.wikipedia.org/wiki/Hammurabi)

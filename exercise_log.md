@@ -4565,8 +4565,12 @@ routine](https://old.reddit.com/r/bodyweightfitness/wiki/kb/recommended_routine)
 
 * 20 burpees
 
-### 2026-05-07T13:50:00-2026-05-07T14:
+### 2026-05-07T13:50-2026-05-07T14:15
 
 * 6 pull-ups
 * 5 chin-ups
 * 19 burpees
+
+### 2026-12-21T13:07-2026-12-21T13:28
+
+* 50 burpees
