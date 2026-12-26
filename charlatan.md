@@ -1,7 +1,7 @@
 [home](./index.md)
 ------------------
 
-*author: niplav, created: 2026-02-16, modified: 2026-12-15, language: multiple, status: in progress, importance: 1, confidence: other*
+*author: niplav, created: 2026-02-16, modified: 2026-12-24, language: multiple, status: in progress, importance: 1, confidence: other*
 
 > __Some [constrained writing](https://en.wikipedia.org/wiki/Constrained_writing).__
 
@@ -115,13 +115,13 @@ Charlatan Labyrinth
 
 > "My [horde](https://en.wiktionary.org/wiki/horde#Etymology) has to have [fit](https://en.wiktionary.org/wiki/fit#Etymology) [asabiyyah](https://en.wiktionary.org/wiki/asabiyyah#Etymology). You [yabber](https://en.wiktionary.org/wiki/yabber#Etymology) to the cops, you beg to [satan](https://en.wiktionary.org/wiki/satan#Etymology) and [Yahweh](https://en.wiktionary.org/wiki/Yahweh#Etymology). That's the [algebra](https://en.wiktionary.org/wiki/algebra#Etymology). I'm a [sigma](https://en.wiktionary.org/wiki/sigma#Etymology)[^sigma] [mogul](https://en.wiktionary.org/wiki/mogul#Etymology_1)[^mogul], I'm the [sulfur](https://en.wiktionary.org/wiki/sulfur#Etymology) [phoenix](https://en.wiktionary.org/wiki/phoenix#Etymology), I [boom](https://en.wiktionary.org/wiki/boom#Etymology_1)."
 
-> No [fanfare](https://en.wiktionary.org/wiki/fanfare#Etymology), no [shouting](https://en.wiktionary.org/wiki/shout#Etymology_1). [Ditzily](https://en.wiktionary.org/wiki/ditzy#Etymology): "[Scram](https://en.wiktionary.org/wiki/scram#Etymology_1). Wok<!--TODO: link--> me [curry](https://en.wiktionary.org/wiki/curry#Etymology_1), [baizuo](https://en.wiktionary.org/wiki/baizuo#Etymology)."
+> No [fanfare](https://en.wiktionary.org/wiki/fanfare#Etymology), no [shouting](https://en.wiktionary.org/wiki/shout#Etymology_1). [Ditzily](https://en.wiktionary.org/wiki/ditzy#Etymology): "[Scram](https://en.wiktionary.org/wiki/scram#Etymology_1). [Wok](https://en.wiktionary.org/wiki/wok#Etymology_2) me [curry](https://en.wiktionary.org/wiki/curry#Etymology_1), [baizuo](https://en.wiktionary.org/wiki/baizuo#Etymology)."
 
 > My [pink](https://en.wiktionary.org/wiki/pink#Etymology_1) [nape](https://en.wiktionary.org/wiki/nape#Etymology_1) bothers, my bloke [avocados](https://en.wiktionary.org/wiki/avocado#Etymology_1) [itch](https://en.wiktionary.org/wiki/itch#Etymology_1).
 
 > I [taped](https://en.wiktionary.org/wiki/tape#Etymology) this [gibberish](https://en.wiktionary.org/wiki/gibberish#Etymology) in the [bungalow](https://en.wiktionary.org/wiki/bungalow)[^bungalow]. I'm the narc, the saboteur: [mun](https://en.wiktionary.org/wiki/mundane#Etymology)[dane](https://en.wiktionary.org/wiki/mundus#Latin)[^mundane], [embr](https://en.wiktionary.org/wiki/embryo#Etymology)[yonic](https://en.wiktionary.org/wiki/%CE%B2%CF%81%CF%8D%CF%89#Ancient_Greek)[^embryonic]—he doesn't [ping](https://en.wiktionary.org/wiki/ping#Etymology)[^ping].
 
-> I'll [sumō](https://en.wiktionary.org/wiki/sumo#English) my tycoon<!--TODO: find & list etymology-->, the Khan, in [ramadan](https://en.wiktionary.org/wiki/ramadan#Etymology). [Ivory](https://en.wiktionary.org/wiki/ivory#Etymology)'ll [triumph](https://en.wiktionary.org/wiki/triumph#Etymology_1).
+> I'll [sumō](https://en.wiktionary.org/wiki/sumo#English) my [tycoon](https://en.wiktionary.org/wiki/tycoon#Etymology), the Khan, in [ramadan](https://en.wiktionary.org/wiki/ramadan#Etymology). [Ivory](https://en.wiktionary.org/wiki/ivory#Etymology)'ll [triumph](https://en.wiktionary.org/wiki/triumph#Etymology_1).
 
 [^satellite]: A bit of a cop-out, since I'm assuming the [Etruscan](https://en.wikipedia.org/wiki/Etruscan_language) etymology and not tracing it back through ["fulgāną"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/fulg%C4%81n%C4%85) (though note that that's also not traced back to PIE) or ["𐎧𐏁𐏂𐎶"](https://en.wiktionary.org/wiki/%F0%90%8E%A7%F0%90%8F%81%F0%90%8F%82%F0%90%8E%B6#Old_Persian) to ["*tek-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/tek-) I could also use [shiver](https://en.wiktionary.org/wiki/shiver) here, which is uncertain. But I like Etruscan more.
 [^barracks]: Seems unclear. I originally thought this was Uralic from Hungarian, but I was mistaken. Either from a [substrate language](https://en.wikipedia.org/wiki/Vasconic_substrate) (!) from ["bara"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/bara) (though possibly from ["*bʰeh₂-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/b%CA%B0eh%E2%82%82-)) through ["barrum"](https://en.wiktionary.org/wiki/Reconstruction:Latin/barrum) *or* from ["*bʰerH-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/b%CA%B0erH-) through ["*barra"](https://en.wiktionary.org/wiki/Reconstruction:Latin/barra). I'll let it slide, I think, but it's also an edge-case. Otherwise I could use "bungalow" a second time.
@@ -142,7 +142,7 @@ Charlatan Labyrinth
 [^cerise]: I'll take the [substrate](https://en.wikipedia.org/wiki/Pre-Greek_substrate) origin through ["κερασός"](https://en.wiktionary.org/wiki/%CE%BA%CE%B5%CF%81%CE%B1%CF%83%CF%8C%CF%82#Ancient_Greek).
 [^candy]: This one's fun! I like the Proto-Dravidian reconstruction from "\*kaṇṭu", and Wiktionary on ["खण्ड"](https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1#Sanskrit) says "An internally-derived word, likely of non-Indo-European origin but no convincing Dravidian or Munda sources. […] Part of the Indo-Aryan ["defective" group](https://en.wiktionary.org/wiki/Category:Sanskrit_terms_of_the_defective_word_group) of words", which "do not have clear Indo-European etymology. They are characterized by showing a wide variety of alternative forms, perhaps indicating [substrate](https://en.wiktionary.org/wiki/substrate) origin or [taboo deformation](https://en.wiktionary.org/wiki/taboo_deformation)". Very cool! I'll count it as Dravidian.
 [^scratch]: Wiktionary doesn't connect it with ["\*gred-"](https://en.wiktionary.org/w/index.php?title=Reconstruction:Proto-Indo-European/gred-) and instead says "of uncertain origin". Surprising, but I'll take it.
-[^shekels]: I avoided a trap here! Originally I thought: "I'll use the Tamil etymology from ["காசு"](https://en.wiktionary.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%9A%E0%AF%81#Tamil) instead of the Latin one from ["\*kap-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/kap-#Proto-Indo-European:_seize) via ["capiō"](https://en.wiktionary.org/wiki/capio#Latin)", but the Tamil ultimately comes from Sanskrit "karṣa", from PIE "*kʷels-"<!--TODO: copy over the terms & links-->. So it's "shekels", originally Akkadian, too!<!--TODO: links-->
+[^shekels]: I avoided a trap here! Originally I thought: "I'll use the Tamil etymology from ["காசு"](https://en.wiktionary.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%9A%E0%AF%81#Tamil) instead of the Latin one from ["\*kap-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/kap-#Proto-Indo-European:_seize) via ["capiō"](https://en.wiktionary.org/wiki/capio#Latin)", but the Tamil ultimately comes from Sanskrit ["कर्ष"](https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%B7#Sanskrit), from PIE ["*kʷels-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/k%CA%B7els-) via ["𐎣𐎼𐏁"](https://en.wiktionary.org/wiki/%F0%90%8E%A3%F0%90%8E%BC%F0%90%8F%81#Old_Persian). So it's ["shekels"](https://en.wiktionary.org/wiki/shekel#Etymology), originally Proto-Semitic ["*ṯḳl"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%E1%B9%AF%E1%B8%B3l) via Akkadian [𒂅](https://en.wiktionary.org/wiki/%C5%A1iqlum#Akkadian)!
 [^squaw]: Yes, I know it's a slur. But: It's a completely separate language family and doesn't have a great un-used replacement. Give me this one, please :-)
 [^moola]: Disputed, first appeared in the 1920s. Six rival etymologies, one Romani from "mol", one from Irish "moll óir", one from French "moulin", one from Chinook "moola", one from Sanskrit, and one de novo coinage, so that's a ⅓ chance of non-PIE, we take it from there via uncertainty.
 [^daddy]: I'd guess that "dad" is so common that I could just say "nuh uh it's actually the [Elamite](https://en.wikipedia.org/wiki/Elamite) honorific for “dear father”, deal with it" or whatever. But Wiktionary also says "dad" is "of uncertain ultimate origin", so I win.
@@ -151,7 +151,7 @@ Charlatan Labyrinth
 [^jive]: I take the Wolof etymology because I can. Alternatively I could also use ["flirt"](https://en.wiktionary.org/wiki/flirt), which is ultimately probably onomatopoetic, but then again might be traced back at some point to some PIE root. If I receive updates I'll dodge the pariah.
 [^fuck]: The Big Mystery. Alternatively one could use ["boink"](https://en.wiktionary.org/wiki/boink#Etymology) if we believe the PIE origin from ["*pewǵ-"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/pew%C7%B5-).
 [^marry]: This one would be harder to replace if we believe the origin from ["*méryos"](https://en.wiktionary.org/w/index.php?title=Reconstruction:Proto-Indo-European/m%C3%A9ryos). The best I can do is ["harem"](https://en.wiktionary.org/wiki/harem#Etymology) which is very stilted so I'm happy "marry" is disputed/unclear. Or, if I want a different tone, "sodomize".
-[^chao]: Got you! There's a Chinese version of ["ciao"](https://en.wiktionary.org/wiki/ciao#Italian) with the same meaning!
+[^chao]: Got you! There's a Vietnamese version of ["ciao"](https://en.wiktionary.org/wiki/ciao#Italian) with the same meaning!
 [^pump]: Wiktionary doesn't give an etymology beyond "probably ultimately imitative".
 [^goofy]: The Wiktionary page for ["goof"](https://en.wiktionary.org/wiki/goof#English) is so full of "perhaps"s and "possibly"s I'll take this one as uncertain. ["Kosher"](https://en.wiktionary.org/wiki/kosher#English) could be a fallback.
 [^zen]: Okay this is very annoying. I was gonna use ["zen"](https://en.wiktionary.org/wiki/zen#Etymology) here and feel quite clever, but that's ultimately a loanword from ["dhyana"](https://en.wiktionary.org/wiki/dhyana) from Sanskrit ["ध्यै"](https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A5%88#Sanskrit), which, sure, "origin uncertain" but it's almost guaranteed to have *some* PIE root. Blech.
@@ -160,11 +160,11 @@ Charlatan Labyrinth
 [^embryonic]: Unclear or from Hebrew ["עֻבָּר"](https://en.wiktionary.org/wiki/%D7%A2%D7%91%D7%A8#Hebrew), I'll assume unclear from Greek, quoth Wiktionary: "None of them are particularly convincing."
 [^ping]: I'll assume it's onomatopoetic. If you disagree, imagine I'd re-used "grok" here.
 [^chutzpah]: Previously ["ease"](https://en.wiktionary.org/wiki/ease#Etymology_1) which I thought was disputed (Wiktionary says it's from Old French ["eise"](https://en.wiktionary.org/wiki/eise#Old_French)/["aise"](https://en.wiktionary.org/wiki/aise#Old_French), "of uncertain and obscure origin"). But it just links too easily (pun intended) to other well-attested words. Like, we may not be able to trace it back to PIE but this is like the most Germanic-looking word I've ever seen, and I'm not taking the risk for a *maybe pre-IE* word.
-[^mummy]: Via Middle Persian "mūm" from an uncertain further source.<!--TODO: more links-->
-[^binge]: This one looks quite uncertain via Wiktionary, so I'll take it. Previously "boogie" but that's very clearly "*bew-"<!--TODO: link-->.
+[^mummy]: Via Middle Persian ["موم"](https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%85#Etymology_2) from an uncertain further source.
+[^binge]: This one looks quite uncertain via Wiktionary, so I'll take it. Previously ["boogie"](https://en.wiktionary.org/wiki/boogie) but that's very clearly ["*bew-"](https://en.wiktionary.org/wiki/Category:Terms_derived_from_the_Proto-Indo-European_root_*bew-) via ["bullio"](https://en.wiktionary.org/wiki/bullio#Latin).
 [^um]: I'd guess this one can be counted as "onomatopoetic", and it's paralinguistic. I'm not actually sure I remember what non-English speakers use as a pause-marker.
 [^sigma]: It's not (as I also suspected) from Phoenician but instead onomatopoetic from ["σίζω"](https://en.wiktionary.org/wiki/%CF%83%CE%AF%CE%B6%CF%89#Ancient_Greek) for "to hiss".
-[^mogul]: Many good options here. ["boss"](https://en.wiktionary.org/wiki/boss), which is of uncertain origin (though not quite uncertain *enough*, with "*bʰā-", "*bʰāt-"<!--TODO: links-->) and would fit the Khan's try-hard personality; ["kahuna"](https://en.wiktionary.org/wiki/kahuna) which sounds pretty cool (a bit like "big kahuna"), "honcho" from Japonic. Ultimately, if in doubt, introduce another language family, which I hereby do.
+[^mogul]: Many good options here. ["boss"](https://en.wiktionary.org/wiki/boss), which is of uncertain origin (though not quite uncertain *enough*, with "*bʰā-", "*bʰāt-" from Proto-Germanic ["bō"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%8D-), classic pattern for parent names again) and would fit the Khan's try-hard personality; ["kahuna"](https://en.wiktionary.org/wiki/kahuna) which sounds pretty cool (a bit like "big kahuna"), "honcho" from Japonic. Ultimately, if in doubt, introduce another language family, which I hereby do.
 [^cottage]: Wiktionary says it's from Proto-Germanic ["*kutą"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/kut%C4%85) and speculates it's possibly borrowed from Uralic, e.g. from Proto-Uralic ["*kota"](https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kota), similar to Finnish ["kota"](https://en.wiktionary.org/wiki/kota#Finnish). I can't think of any other similar-sounding Germanic words, and if I can't think of anything in 40 seconds all etymologists of the world probably couldn't either.
 [^ghetto]: A bit tricky with the ["borgo"](https://en.wiktionary.org/wiki/borgo#Italian) source. Alternatively I could take ["favela"](https://en.wiktionary.org/wiki/favela#Etymology_6) through the substrate origin from ["faba"](https://en.wiktionary.org/wiki/faba#Etymology_5).
 
@@ -221,41 +221,43 @@ The resulting source languages & language families:
 		1. Bantu: "zombified", "tote"
 		2. Wolof: "hip", "dig it", "jive"
 9. Sino-Tibetan:
-	1. Chinese: "tea", "satin", "chào", "baizuo", "wok"
+	1. Chinese: "tea", "satin", "baizuo", "wok"
 		1. Cantonese: "chop-chop", "kowtowed"
 		2. Hokkien: "ketchuped"
 	2. Tibetan: "dzogchen"
-10. Uto-Aztecan:
+10. Austro-Asiatic:
+	1. Vietnamese: "chào"
+11. Uto-Aztecan:
 	1. Nahuatl: "chocolate", "chili", "avocado"
 	2. Nahuan: "coyote"
-11. Basque: "bizarre"
-12. Sumerian: "canal", "cannon" (both have the same root in ["𒄀"](https://en.wiktionary.org/wiki/%F0%92%84%80#Akkadian), very neat)
-13. Pama-Nyungan:
+12. Basque: "bizarre"
+13. Sumerian: "canal", "cannon" (both have the same root in ["𒄀"](https://en.wiktionary.org/wiki/%F0%92%84%80#Akkadian), very neat)
+14. Pama-Nyungan:
 	1. Dharug: "boomerang", "corroboree"
 	2. Woiwurrung: "yabber"
-14. Austronesian:
+15. Austronesian:
 	1. Hawaiian: "Laniakea"
 	2. Malay: "compound", "amok"
 	3. Samoan: "tattooed"
 	4. Tongan: "taboo"
 	5. Marshallese: "bikini"
 	6. Māori: "mana"
-15. Quechuan:
+16. Quechuan:
 	1. Quechua: "cocaine"
-16. Tungusic:
+17. Tungusic:
 	1. Evenki: "shaman"
-17. Algic:
+18. Algic:
 	1. Massachusett: "squaw"
-18. Arawakan:
+19. Arawakan:
 	1. Taíno: "barbecue"
 19. Na-Dene:
 	1. Tlingit: "hooch"
-20. Mongolic: "mogul"
-21. Substrate:
+21. Mongolic: "mogul"
+22. Substrate:
 	1. Pre-Greek: "narcotic", "cerise", "canopy", "absinthe", "narc", "petrified", "triumph"
 	2. Other: "myth", "barrack"
-22. Onomatopoetic: "pow pow", "rumble", "jitter", "pump", "chat", "sigma", "boom", "fanfare", "um"
-23. De novo: "slum", "grok" (1961), "bling", "cheugy" (2013), "yeet" (2008)
+23. Onomatopoetic: "pow pow", "rumble", "jitter", "pump", "chat", "sigma", "boom", "fanfare", "um"
+24. De novo: "slum", "grok" (1961), "bling", "cheugy" (2013), "yeet" (2008)
 
 Thanks to many Claudes, some GPTs and a few Kimis & GLMs re-reading this
 text and giving detailed feedback.
@@ -287,7 +289,7 @@ Thanks to GLM-5.2 for catching two mistakes! They have been since rectified.
 [^zilch]: De novo, from 1923.
 [^silhouette]: A Basque loanword into English!
 [^clanker]: c-word pass granted by Opus 5.5.
-[^yaoi]: Not just a a Japanese word, a Japanese *acronym*: "yama nashi, ochi nashi, imi nashi".
+[^yaoi]: Not just a Japanese word, a Japanese *acronym*: "yama nashi, ochi nashi, imi nashi".
 </details>
 
 Sufi Bardo
@@ -295,9 +297,9 @@ Sufi Bardo
 
 > Dzogchen has gömböced me… Sheesh, what a ceremony; a doozy of
 alcheringa guitars. My bonsai rigpa clanks in its satori quiver. Mack not
-with boojum—shiver, flirt at the obelisk up on this Jesuit Alhambra,
+with boojum; shiver, flirt at the obelisk up on this Jesuit Alhambra,
 up here with our geeky kamuy.
 >
 > Teotl whirs— wafts— Mu
 
-<!--sabre, cheese, [shōgun](https://en.wiktionary.org/wiki/shogun), [chiffre/cipher](https://en.wiktionary.org/wiki/cipher), ¿tub?, ¿mack?, capybara, maybe cartel (could be Phoenician 𐤇𐤓𐤈𐤉𐤕, or Proto-Indo-European *ǵʰer-), mukbang, kiwi, llama, pemmican, ¿patch?, skurr, shucks, monogatari, tipi, wigwam, ¿abarka?, burqa, maize, anchovy, moose, glonzo, almanach, jedi, padawan, sietch, hocus pocus, abracadabra, alakazam, boss, orange, rizz (allegedly the person who coined it claims to not have thought of "charisma" at the time), pog, quark, meep, smurf, bazinga, cowabunga, wagyu, Beelzebub, -sama, -san, sensei, rizz (check, but Claude claims the originator didn't get it from "charisma", cool if true), , bushido, ronin, aurebesh, yurt, ger, thrackle, quandle, ¿snark?, bandersnatch, jabberwock, the rest of the words from [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)? Do they count?, ¿doggerel?, shabbath, ¿lizard?, jenga, sodomize, tahafut, qi, munchkin, sith, Toyota, Honda, Suzuki, Mitsubishi, Yamaha, Nissan, Hitachi, Nintendo, Subaru, Kawasaki, Huawei, Xiaomi, Baidu, Tencent, Hulu, Samsung, Hyundai, Kia, Nokia, Google, Kodak, Häagen-Dazs, Exxon, Rolex, Oreo, Twitter, Pikachu, adapitates, grasively, natrium, kalium, sudoku, kanban, chop, kayfabe, chuuni, umami, people, histrionic, military, atrium, futon, carafe, jerky, ¿opium?, labubu, xianxia, wuxia, kungfu, boke, fedaykin, Tamagotchi, koyaanisqatsi-->
+<!--sabre, cheese, [shōgun](https://en.wiktionary.org/wiki/shogun), [chiffre/cipher](https://en.wiktionary.org/wiki/cipher), ¿tub?, ¿mack?, capybara, maybe cartel (could be Phoenician 𐤇𐤓𐤈𐤉𐤕, or Proto-Indo-European *ǵʰer-), mukbang, kiwi, llama, pemmican, ¿patch?, skurr, shucks, monogatari, tipi, wigwam, ¿abarka?, burqa, maize, anchovy, moose, glonzo, almanach, jedi, padawan, sietch, hocus pocus, abracadabra, alakazam, boss, orange, rizz (allegedly the person who coined it claims to not have thought of "charisma" at the time), pog, quark, meep, smurf, bazinga, cowabunga, wagyu, Beelzebub, -sama, -san, sensei, rizz (check, but Claude claims the originator didn't get it from "charisma", cool if true), ronin, aurebesh, yurt, ger, thrackle, quandle, ¿snark?, bandersnatch, jabberwock, the rest of the words from [Jabberwocky](https://en.wikipedia.org/wiki/Jabberwocky)? Do they count?, ¿doggerel?, shabbath, ¿lizard?, jenga, sodomize, tahafut, qi, munchkin, sith, Toyota, Honda, Suzuki, Mitsubishi, Yamaha, Nissan, Hitachi, Nintendo, Subaru, Kawasaki, Huawei, Xiaomi, Baidu, Tencent, Hulu, Samsung, Hyundai, Kia, Nokia, Google, Kodak, Häagen-Dazs, Exxon, Rolex, Oreo, Twitter, Pikachu, adapitates, grasively, natrium, kalium, sudoku, kanban, chop, kayfabe, chuuni, umami, people, histrionic, military, atrium, futon, carafe, jerky, ¿opium?, labubu, xianxia, wuxia, kungfu, boke, fedaykin, Tamagotchi, koyaanisqatsi, burqini, origami, gorilla, kaiju, godzilla-->

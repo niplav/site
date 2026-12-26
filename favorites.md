@@ -1,7 +1,7 @@
 [home](./index.html)
 ---------------------
 
-*author: niplav, created: 2022-06-18, modified: 2026-12-06, language: english, status: in progress, importance: 2, confidence: log*
+*author: niplav, created: 2022-06-18, modified: 2026-12-22, language: english, status: in progress, importance: 2, confidence: log*
 
 > Idea & format stolen shamelessly from [Gavin
 Leech](https://www.gleech.org/favs/all/).
@@ -48,6 +48,7 @@ Text
 	* "Bestellerprinzip"
 	* "Rückzugsort"
 	* "Futterneid"
+	* "Hochstapler"
 
 <!--TODO: Aboriginals used the word "ooga" (staring eyes) for [australite](https://en.wikipedia.org/wiki/Australite) in ceremonies-->
 

@@ -4574,3 +4574,15 @@ routine](https://old.reddit.com/r/bodyweightfitness/wiki/kb/recommended_routine)
 ### 2026-12-21T13:07-2026-12-21T13:28
 
 * 50 burpees
+
+### 2026-12-24T14:00-2026-12-24T14:19
+
+* 55 burpees
+
+### 2026-12-25T14:21:55-2026-12-25T14:40
+
+* 60 burpees
+
+### 2026-12-26T12:19-2026-12-26T12:41
+
+* 65 burpees
