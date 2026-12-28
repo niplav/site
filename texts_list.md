@@ -17,6 +17,10 @@ comments or tweets, because that would be too extensive.
 A '\*' prefix signifies I'm still reading the
 text, a '|123' prefix shows I abandoned reading the text at page 123.
 
+* * Kinematic Self-Replicating Machines (Robert A. Freitas Jr./Ralph C. Merkle, 2004)
+* * Upon the Mirror Sea (phaseborn, 2026)
+* [* Schelling Goodness, and Shared Morality as a Goal (Andrew Critch, 2026)](https://themultiplicity.ai/blog/schelling-goodness)
+* [Towardsness & Awayness Motivation are fundamentally asymmetric (Malcolm Ocean, 2022)](https://malcolmocean.com/2022/02/towardsness-awayness-motivation-arent-symmetrical/)
 * [Dune notes (Gwern Branwen, 2018)](https://gwern.net/dune)
 * [The Hardest Program I’ve Ever Written (Bob Nystrom, 2015)](https://journal.stuffwithstuff.com/2015/09/08/the-hardest-program-ive-ever-written/)
 * Skulduggery Pleasant: the FacelessOnes (Derek Landy, 2010)
