@@ -1,7 +1,7 @@
 [home](./index.md)
 -------------------
 
-*author: niplav, created: 2019-04-02, modified: 2026-12-20, language: english, status: in progress, importance: 3, confidence: log*
+*author: niplav, created: 2019-04-02, modified: 2026-12-28, language: english, status: in progress, importance: 3, confidence: log*
 
 > __A monthly review of changes on this website.__
 
@@ -27,10 +27,12 @@ December 2026
 --------------
 
 * [Now Is The Golden Age Of Purpose](./golden.html)
+* [Too Good to be True: Can Reïnforcement Learners Become "Suspicious" Of Contextually Inappropriate Rewards?](./suspicious.html)
 * [Lumenator RCT](./platforms.html#Lumenator)
-* [Too Good to be True: Training an RL Agent to be Suspicious](./suspicious.html)
-* LLM-generated:
+* Edits on [Charlatan Labyrinth](./charlatan.html#Charlatan_Labyrinth) and [Isekai Jihad](./charlatan.html#Isekai_Jihad)
 * [Notes](./notes.html) now sorted reverse-chronologically, plus redirect anchor links at the bottom.
+* LLM-generated:
+	* [Chains of Thought](./outputs/cots.html)
 
 ### Links
 
@@ -38,6 +40,7 @@ December 2026
 * [A New “Grammar of Ornament” (sarahconstantin, 2026)](https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament)
 * [Loom: interface to the multiverse (janus, 2021)](https://generative.ink/posts/loom-interface-to-the-multiverse/)
 * [Dune notes (Gwern Branwen, 2018)](https://gwern.net/dune)
+* [Towardsness & Awayness Motivation are fundamentally asymmetric (Malcolm Ocean, 2022)](https://malcolmocean.com/2022/02/towardsness-awayness-motivation-arent-symmetrical/)
 
 September, October & November 2026
 -----------------------------------

@@ -17,10 +17,6 @@ table(df) = (show(stdout, df; summary = false, eltypes = false,
 
 function main()
 	D = SYNTHETIC ? synthetic() : load_data()
-	SYNTHETIC || println(length(D.span), " people, ", length(D.days), " periods, ",
-		count(D.web), " from the web, ", count(!, D.known), " outcome-unknown\n",
-		D.n_miss, "/", length(D.days), " intensities latent across ",
-		length(D.types), " practice types")
 
 	# MCMCChains for summarystats; Turing >= 0.45 defaults to FlexiChains
 	chain = fit_se(D; draws = DRAWS, prior = PRIOR, chain_type = MCMCChains.Chains)

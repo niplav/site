@@ -88,6 +88,7 @@ HTML=index.html \
 	malleable.html \
 	masturbation.html \
 	convention.html \
+	meditation.html \
 	metamodernistisches_manifest.html \
 	microfiction.html \
 	mop.html \

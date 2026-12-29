@@ -1,4 +1,4 @@
-# Should I go to Lumbini for three months? Shared by full.jl (script) and
+# How much should I meditate? Shared by full.jl (script) and
 # notebook.jl (Pluto).
 #
 #	1. practice periods from data/meditations.csv		periods.jl
