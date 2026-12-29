@@ -1,5 +1,5 @@
 ### A Pluto.jl notebook ###
-# v1.1.1
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
@@ -7,12 +7,12 @@ using InteractiveUtils
 # ╔═╡ c4fa1fee-d7c4-4b43-92bb-a17f94e822c4
 # Not used directly here, but Pluto keeps only the packages some cell imports
 # in this notebook's environment, and retreat.jl needs all of them.
-using CSV, DataFrames, Dates, Turing, Distributions, Random, Statistics, Printf
+using CSV, DataFrames, Dates, Turing, Distributions, Random, Statistics
 
 # ╔═╡ cc88334c-1e90-4cd0-b4ef-d672a5851f52
 # retreat.jl puts Gekrakel on the LOAD_PATH (it is not in this notebook's
 # Project.toml). Pluto does not watch included files: re-run this cell after
-# editing retreat.jl or periods.jl.
+# editing any of them.
 begin
 	include(joinpath(@__DIR__, "retreat.jl"))
 	using .Retreat, Gekrakel
@@ -25,9 +25,6 @@ md"""
 
 # ╔═╡ d7f65c1b-8e4e-4f35-bbe4-6ad1bfe768cd
 begin
-	# SYNTHETIC fits simulated practitioners, to check the printed truth is
-	# recovered; the pricing cells are meaningless in that mode.
-	const SYNTHETIC = false
 	# PRIOR skips the likelihood: a prior predictive check.
 	const PRIOR = false
 	const DRAWS = 1500
@@ -47,7 +44,7 @@ md"""
 """
 
 # ╔═╡ 3c4f05e4-787b-45eb-8b29-3491149a9c39
-D = SYNTHETIC ? synthetic() : load_data()
+D = load_data()
 
 # ╔═╡ 45bd1537-c1d9-4661-ba1f-3c5704627ee7
 chain = fit_se(D; draws = DRAWS, prior = PRIOR)
@@ -64,53 +61,38 @@ end
 md"""
 ## The Next Practice Period
 
-`value(W, P, h, d)` maps a practice period, *h* hours/day for *d* days, to a distribution over net dollars. That is a function from two numbers to a distribution, not a distribution over two variables, so there are two pictures: the whole distribution at a grid of points, and one summary per point over the whole box.
+*h* hours/day for *d* days. First the mean p(magga), given the practice history and none so far; hover a cell for its numbers.
 """
 
 # ╔═╡ f0e66b34-6d10-429d-8579-31642c212074
 dose_warning(P)
 
-# ╔═╡ 5b2e8a51-3c7d-4f1e-9a62-0d4c8e7f1a01
-md"""
-### p(cessation)
-
-Given your practice history and no attainment yet. Each density has its own x-axis, labelled at its ends.
-"""
-
 # ╔═╡ 195ad585-dcb6-4ff5-814a-b08454fa47bb
-p_grid(P)
+p_sweep(P)
 
 # ╔═╡ 5b2e8a51-3c7d-4f1e-9a62-0d4c8e7f1a02
 md"""
-### Net value
-
-Median in bold, the middle 50% under it, then P(net > 0). No densities here: the right tail reaches millions (the 5% arm of `value_se_per_year` times a long window), which flattens every curve into a spike. Prefer all of these to means, which that tail dominates.
+`value = benefit - cost`: the median in dollars for every practice period. Outlined are the periods that no other one first-order stochastically dominates (`order = :second` for the risk-averse).
 """
 
 # ╔═╡ 67d6b3b6-3b35-4328-8bd7-d54077fb78e5
-net_grid(W, P)
+value_sweep(W, P)
 
 # ╔═╡ 5b2e8a51-3c7d-4f1e-9a62-0d4c8e7f1a03
 md"""
-### Where it pays
-
-P(net > 0) − ½ over the whole box, one cell per practice period; hover a cell for its numbers. Grey is a coin flip, blue more likely than not to come out ahead, red more likely to lose money. Steps at 2 and 8 hr/day (and, less visibly, at 28 days) are the cost schedule switching regime, not the model.
-
-No median heatmap: median > 0 exactly when P(net > 0) > ½, so it would only repeat these colours.
+The whole distribution of the value, for a 28-day and a 90-day period. The jump at 4 hr/day is where practice moves out of home; above 18 hr/day it eats into sleep.
 """
 
 # ╔═╡ 4d4bf2ec-5166-4094-bb41-57e3d936e479
-net_sweep(W, P)
+[value_bands(W, P, 28), value_bands(W, P, 90)]
 
 # ╔═╡ 5b2e8a51-3c7d-4f1e-9a62-0d4c8e7f1a04
 md"""
-### Sensitivity to the cost schedule
-
-Lumbini at 12 hr/day for 90 days with the cost schedule scaled down; 0.4× is roughly the bottom-up estimate of ~\$23k.
+12 hr/day for 90 days, with the costs scaled down.
 """
 
 # ╔═╡ aaa628db-debd-4327-93e7-e111702018a3
-sensitivity_table(W, P)
+cost_mult_bands(W, P)
 
 # ╔═╡ 00000000-0000-0000-0000-000000000001
 PLUTO_PROJECT_TOML_CONTENTS = """
@@ -119,7 +101,6 @@ CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
 DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
-Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 Turing = "fce5fe82-541a-59a6-adf8-730c64b5f9a0"
@@ -135,9 +116,9 @@ Turing = "~0.44.5"
 PLUTO_MANIFEST_TOML_CONTENTS = """
 # This file is machine-generated - editing it directly is not advised
 
-julia_version = "1.13.5"
+julia_version = "1.13.6"
 manifest_format = "2.1"
-project_hash = "dd7d356b4b2ec11fa892e64dddef88ba890b90b4"
+project_hash = "c5333eab603cb3a5db1bfcd6f66c724baf13bd03"
 
 [[deps.ADTypes]]
 git-tree-sha1 = "9b38b82a9fe131f3d331a53b7203d9d1a2a4602c"
@@ -676,7 +657,7 @@ version = "0.9.5"
 [[deps.Downloads]]
 deps = ["ArgTools", "FileWatching", "LibCURL", "NetworkOptions"]
 uuid = "f43a241f-c20a-4ad4-852c-f6b1247861c6"
-version = "1.7.0"
+version = "1.7.1"
 
 [[deps.DynamicPPL]]
 deps = ["ADTypes", "AbstractMCMC", "AbstractPPL", "Accessors", "BangBang", "Bijectors", "Chairmarks", "Compat", "ConstructionBase", "DifferentiationInterface", "Distributions", "DocStringExtensions", "FillArrays", "InteractiveUtils", "LinearAlgebra", "LogDensityProblems", "MacroTools", "OrderedCollections", "PartitionedDistributions", "PrecompileTools", "Preferences", "Printf", "Random", "Statistics", "Test"]
@@ -1013,7 +994,7 @@ version = "1.0.0"
 [[deps.LibCURL_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "LibSSH2_jll", "Libdl", "OpenSSL_jll", "Zlib_jll", "Zstd_jll", "nghttp2_jll"]
 uuid = "deac9b47-8bc7-5906-a0fe-35ac56dc84c0"
-version = "8.23.0+0"
+version = "8.24.0+0"
 
 [[deps.LibGit2]]
 deps = ["LibGit2_jll", "NetworkOptions", "Printf", "SHA"]
@@ -1023,7 +1004,7 @@ version = "1.11.0"
 [[deps.LibGit2_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "LibSSH2_jll", "Libdl", "OpenSSL_jll", "PCRE2_jll", "Zlib_jll"]
 uuid = "e37daf67-58a4-590a-8e99-b0245dd2ffc5"
-version = "1.9.7+0"
+version = "1.9.8+0"
 
 [[deps.LibSSH2_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl", "OpenSSL_jll", "Zlib_jll"]
@@ -1233,7 +1214,7 @@ version = "0.8.7+0"
 [[deps.OpenSSL_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "458c3c95-2e84-50aa-8efc-19380b2a3a95"
-version = "3.5.10+0"
+version = "3.5.1001+0"
 
 [[deps.OpenSpecFun_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "JLLWrappers", "Libdl"]
@@ -1323,7 +1304,7 @@ version = "1.8.2"
 [[deps.PCRE2_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "efcefdf7-47ab-520b-bdef-62a2eaa19f15"
-version = "10.49.1+0"
+version = "10.50.0"
 
 [[deps.PDMats]]
 deps = ["LinearAlgebra", "SparseArrays", "SuiteSparse"]
@@ -1952,7 +1933,7 @@ version = "5.15.0+0"
 [[deps.nghttp2_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl"]
 uuid = "8e850ede-7688-5339-a07c-302acd2aaf8d"
-version = "1.70.0+0"
+version = "1.72.0+0"
 
 [[deps.p7zip_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl"]
@@ -1977,7 +1958,6 @@ uuid = "23338594-aafe-5451-b93e-139f81909106"
 # ╠═43c59e15-e9a0-436c-b947-7a4c06d35b1b
 # ╟─53a4727a-2167-4653-8185-1ca47a05413f
 # ╠═f0e66b34-6d10-429d-8579-31642c212074
-# ╟─5b2e8a51-3c7d-4f1e-9a62-0d4c8e7f1a01
 # ╠═195ad585-dcb6-4ff5-814a-b08454fa47bb
 # ╟─5b2e8a51-3c7d-4f1e-9a62-0d4c8e7f1a02
 # ╠═67d6b3b6-3b35-4328-8bd7-d54077fb78e5

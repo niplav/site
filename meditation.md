@@ -54,6 +54,7 @@ Appendix A: Interview Template for Experienced Meditators
 		1. "When did you start practicing?", prod if unclear
 		2. "Which retreats did you go on, at which time?", prod until they can't recall any more
 		3. "In between retreats, when did you practice, how much?", prod until they can't recall any more
+		4. "When did you take breaks, for how long?", same as above.
 4. Ask about attainments
 	1. "Do you have any meditative attainments?"
 		1. If "no" → "thank you for your answers, it's been very helpful already!"
